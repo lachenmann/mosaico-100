@@ -13,6 +13,9 @@ Para e,p positivos, el programa de código e emite p si y sólo si existe una as
 
 ## Lectura
 
+- [PDF español](paper/mosaico-100-es.pdf) · [English PDF](paper/mosaico-100-en.pdf).
+- [Borrador de divulgación para MA](outreach/JONES_100_ARTICLE_v2.0.md).
+
 - [Español v0.4, texto de referencia](es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md).
 - [English v0.2, manuscript and six supplements](en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md).
 - [Cotejo bilingüe y límites de la revisión](en/v0.2/REVISION-BILINGUE-en-v0.2.md).
@@ -52,4 +55,4 @@ La verificación de integridad, las comprobaciones editoriales y el cotejo de tr
 
 Primera traducción completa y cotejo del coordinador terminados; lectura crítica del inglés por revisores separados pendiente. Claude y Gemini ya no participan en próximas revisiones. Los informes y la contribución histórica de Claude se conservan y acreditan. El suplemento `ComposicionV1Claude.lean` está fuera del sello H100-3.
 
-Este repositorio se crea privado. No se ha fijado licencia del texto, código o datos ni destino de publicación. No se incorpora automáticamente una licencia a componentes históricos o de terceros. El correo público, las contribuciones detalladas y la declaración final de uso de IA siguen pendientes. La creación del repositorio no equivale a un envío científico ni a una publicación pública.
+El paper, sus suplementos y la documentación original se distribuyen bajo GNU FDL 1.3 o posterior, sin secciones invariantes ni textos de cubierta; véanse [aviso y alcance](LICENSE-DOCUMENTATION.md) y [texto completo](COPYING.FDL). Los PDF incluyen la licencia íntegra. La licencia de software y el tratamiento de datos se especificarán por separado; este aviso no relicencia componentes de terceros. El correo público, las contribuciones detalladas, la declaración final de uso de IA y el destino de publicación siguen pendientes. Compartir el repositorio y los borradores no equivale a un envío científico ni a arbitraje académico.

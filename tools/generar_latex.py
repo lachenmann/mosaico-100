@@ -56,6 +56,7 @@ def main():
 \\date{DATE\\\\\\small ORIGIN}
 \\begin{document}
 \\maketitle
+\\input{../shared/license-notice-LANG.tex}
 \\phantomsection\\label{main-start}
 \\begin{abstract}
 \\input{abstract.tex}
@@ -65,10 +66,10 @@ def main():
 % Mathematical supplements S1--S6 follow.
 '''.replace('TITLE',title).replace('LANG',lang).replace('AFFILIATION',affiliation).replace('DATE',date).replace('ORIGIN',origin).replace('SUPPLEMENTS',supplements)
         if lang=='es':main=main.replace('\\begin{document}', '\\renewcommand{\\abstractname}{Resumen}\n\\begin{document}')
-        main+=''.join('\\input{supplements/S'+str(i)+'.tex}\n' for i in range(1,7))+'\\end{document}\n'
+        main+=''.join('\\input{supplements/S'+str(i)+'.tex}\n' for i in range(1,7))+'\\input{../shared/license-full.tex}\n\\end{document}\n'
         outputs[LATEX/lang/'main.tex']=main
     version=subprocess.check_output(['pandoc','--version'],text=True).splitlines()[0]
-    report={'generated_sha256':{str(path.relative_to(LATEX)):hashlib.sha256(data.encode()).hexdigest() for path,data in outputs.items()},'layout_sha256':sha(LATEX/'shared/layout.lua'),'preamble_sha256':sha(LATEX/'shared/preamble.tex'),'date':'2026-11-28','pandoc':version,'scope':'Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.','sources':records}
+    report={'generated_sha256':{str(path.relative_to(LATEX)):hashlib.sha256(data.encode()).hexdigest() for path,data in outputs.items()},'layout_sha256':sha(LATEX/'shared/layout.lua'),'preamble_sha256':sha(LATEX/'shared/preamble.tex'),'license_files_sha256':{str(path.relative_to(ROOT)):sha(path) for path in [ROOT/'COPYING.FDL',*sorted((LATEX/'shared').glob('license-*.tex'))]},'date':'2026-11-28','pandoc':version,'scope':'Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.','sources':records}
     outputs[LATEX/'SOURCE-MAP.json']=json.dumps(report,ensure_ascii=False,indent=2)+'\n'
     for path,data in outputs.items():
         if args.check:

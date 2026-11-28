@@ -7,8 +7,8 @@
     {
       "language": "es",
       "pdf": "build/latex/es/mosaico-100-es.pdf",
-      "pages": 55,
-      "sha256": "33c57f20538331161eabb0e1f79f0858cfc69b476c0fe0fad3b2bc7dd77adf21",
+      "pages": 64,
+      "sha256": "4422cc2fe0d315e8250a9ebc02bea9af3bc40ce2633144a679e53bb916d544a5",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {
@@ -17,16 +17,17 @@
         "undefined_references": 0,
         "duplicate_labels": 0
       },
-      "visual_review": "Portrait constants definitions/digests and gate operations/dependencies inspected.",
+      "visual_review": "Title-page license notice and full-license ending inspected; portrait throughout.",
       "orientation": "portrait throughout",
       "hashes_preserved_in_pdf": 18,
-      "gate_identifiers_retained_in_both_tables": true
+      "gate_identifiers_retained_in_both_tables": true,
+      "license": "GFDL-1.3-or-later, no invariant sections or cover texts; full text appended"
     },
     {
       "language": "en",
       "pdf": "build/latex/en/mosaico-100-en.pdf",
-      "pages": 53,
-      "sha256": "107199e9d1cd5bfa2e4d222817d0877a4623edc85ce08707ba4e6f24c891d8a1",
+      "pages": 61,
+      "sha256": "b19e6b569a8404b1dab84a8cd5e871315a13d6a99d77da9b82e1008b41d892a6",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {
@@ -35,10 +36,11 @@
         "undefined_references": 0,
         "duplicate_labels": 0
       },
-      "visual_review": "Portrait constants definitions/digests and gate operations/dependencies inspected.",
+      "visual_review": "Title-page license notice and full-license ending inspected; portrait throughout.",
       "orientation": "portrait throughout",
       "hashes_preserved_in_pdf": 18,
-      "gate_identifiers_retained_in_both_tables": true
+      "gate_identifiers_retained_in_both_tables": true,
+      "license": "GFDL-1.3-or-later, no invariant sections or cover texts; full text appended"
     }
   ]
 }

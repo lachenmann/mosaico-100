@@ -8,7 +8,7 @@
     "es/supplements/S4.tex": "7856be2a700f9e631c6a6c00f99397ef4bbcd4c6ee98fa2d8fe293f2cd5fdda5",
     "es/supplements/S5.tex": "1852ebf6ecde508a5a1f602fd256f513dddf9d2c426cf564c9a30e7a1f5054ad",
     "es/supplements/S6.tex": "f1de3538fb385182edd9e0f50238d053aefd0aa83a8923a4efda6635cf7ea774",
-    "es/main.tex": "0e57df6f318b4528f2f7fa150bd4109c504ecb4dda237211f525378bb9e702ea",
+    "es/main.tex": "c47acb0c2cd48b73297c043e2eef43fc0fa24a1b5571cedc0f2c303fca5f3017",
     "en/abstract.tex": "0dd8913e8f8ac8f531923628f676f549e5491c3990f1021f9af51e06f7b4c78e",
     "en/body.tex": "f6badc46ac8370f889931f2b6c9f862040d783cb6063b7c966839f9417c6bb0b",
     "en/supplements/S1.tex": "e0b2934bb63ba0fabf30c1370285e015b3f3cea6efb9b13996a7553fa2fdded0",
@@ -17,10 +17,16 @@
     "en/supplements/S4.tex": "1499b39d964dee3c22e408670b4794a7c4e03063ebe382cbce5ed5a19fbd6184",
     "en/supplements/S5.tex": "33a6ecafc62135607b95d99ec483b6fcd3ba7f614d30f7ed2f8ea0ba29ec7483",
     "en/supplements/S6.tex": "9a4af696d63ef90793e1388a4eb9ceab1c5cdfa5f535d66c7855edd9ef8215fc",
-    "en/main.tex": "b015d263c26219c9c4e2651c878d018f93d66c0057b66218b0c332432c812c84"
+    "en/main.tex": "3b2e983988bad87f83add4500f47e790e2c213534c04738da8c5583c3d76807d"
   },
   "layout_sha256": "e1164536b8a6d99b3cb53015d09847d3f6de74054b77ed2b7d7152550819a9c5",
   "preamble_sha256": "266c72bd7e68002625a3a5f713aa7b2b09f04059bbc8b38aa6b7c1380a29f5e3",
+  "license_files_sha256": {
+    "COPYING.FDL": "f93f46e78cdb8ab03c80cf7744d9fcb47ff98461819987e171d6a85cc4b291b7",
+    "latex/shared/license-full.tex": "e5fc601203f07ab2f32d5318608c309aec204abc4fe5efdc547ae4749b22adf0",
+    "latex/shared/license-notice-en.tex": "93705557337874f2f1220295425082489f94cb74c0ccfdf64997dff605ac2814",
+    "latex/shared/license-notice-es.tex": "dbc710fda12a96712db2041a32ab2021995eba444dfeea5a1097eb8fe791f65d"
+  },
   "date": "2026-11-28",
   "pandoc": "pandoc 3.1.11.1",
   "scope": "Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.",
