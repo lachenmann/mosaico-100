@@ -7,8 +7,8 @@
     {
       "language": "es",
       "pdf": "build/latex/es/mosaico-100-es.pdf",
-      "pages": 56,
-      "sha256": "45fbfc78dd0b8d928d6b2ef2dd375f2d3eb59acdfc8122e8df9da7b71f7e73cf",
+      "pages": 55,
+      "sha256": "33c57f20538331161eabb0e1f79f0858cfc69b476c0fe0fad3b2bc7dd77adf21",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {
@@ -17,13 +17,16 @@
         "undefined_references": 0,
         "duplicate_labels": 0
       },
-      "visual_review": "Title, mathematics, witness table, landscape constants/gates and proof-map pages inspected."
+      "visual_review": "Portrait constants definitions/digests and gate operations/dependencies inspected.",
+      "orientation": "portrait throughout",
+      "hashes_preserved_in_pdf": 18,
+      "gate_identifiers_retained_in_both_tables": true
     },
     {
       "language": "en",
       "pdf": "build/latex/en/mosaico-100-en.pdf",
-      "pages": 54,
-      "sha256": "fe3c69ef7a02c1cf4d1e0ac422c1ac01e24b905676bb644791e74c5a4d32dc36",
+      "pages": 53,
+      "sha256": "107199e9d1cd5bfa2e4d222817d0877a4623edc85ce08707ba4e6f24c891d8a1",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {
@@ -32,7 +35,10 @@
         "undefined_references": 0,
         "duplicate_labels": 0
       },
-      "visual_review": "Title, mathematics, witness table, landscape constants/gates and proof-map pages inspected."
+      "visual_review": "Portrait constants definitions/digests and gate operations/dependencies inspected.",
+      "orientation": "portrait throughout",
+      "hashes_preserved_in_pdf": 18,
+      "gate_identifiers_retained_in_both_tables": true
     }
   ]
 }

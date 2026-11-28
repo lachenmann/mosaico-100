@@ -22,7 +22,7 @@ Produce build/latex/es/mosaico-100-es.pdf y build/latex/en/mosaico-100-en.pdf, c
 
 Alternativamente, abra latex/es/main.tex o latex/en/main.tex en TeXstudio y seleccione XeLaTeX. El comentario inicial indica ese motor. Compile desde la carpeta del archivo principal, dos veces. Los archivos auxiliares y PDF locales no se incorporan a Git.
 
-El estilo usa los paquetes fontspec, amsmath, amssymb, mathtools, graphicx, longtable, booktabs, array, calc, pdflscape, etoolbox, fvextra, xcolor, xurl, hyperref, bookmark y newunicodechar. Fuentes: Latin Modern; para código se usa DejaVu Sans Mono si está instalada y, en otro caso, Latin Modern Mono. No se necesita BibTeX: se preserva la bibliografía numerada del manuscrito. Los borradores no están adaptados todavía a una plantilla editorial específica.
+El estilo usa los paquetes fontspec, amsmath, amssymb, mathtools, graphicx, longtable, booktabs, array, calc, etoolbox, fvextra, xcolor, xurl, hyperref, bookmark y newunicodechar. Fuentes: Latin Modern; para código se usa DejaVu Sans Mono si está instalada y, en otro caso, Latin Modern Mono. No se necesita BibTeX: se preserva la bibliografía numerada del manuscrito. Los borradores no están adaptados todavía a una plantilla editorial específica.
 
 ## Regenerar desde Markdown
 
@@ -37,7 +37,7 @@ La primera orden regenera abstract.tex, body.tex, los seis suplementos y main.te
 
 Se puede editar el LaTeX para experimentar con el formato. La regeneración sobrescribe esos fragmentos derivados: para cambios científicos permanentes debe registrarse la corrección en las fuentes editoriales mediante una nueva versión y después actualizar la conversión. No se modifican los Markdown sellados durante la generación.
 
-Las tablas de constantes y de puertas usan páginas horizontales. Las tablas largas repiten sus encabezados; identificadores y huellas permiten saltos de línea. Los enlaces entre manuscrito y suplementos se resuelven dentro del PDF; los enlaces a artefactos y fuentes apuntan a la instantánea de GitHub de la importación original. El repositorio es privado, por lo que esos enlaces técnicos requieren acceso.
+Todas las páginas son verticales. Las tablas anchas se dividen en bloques enlazados por sus identificadores: definiciones y huellas de constantes, y operaciones y dependencias de puertas. Las tablas largas repiten sus encabezados; identificadores y huellas permiten saltos de línea. Los enlaces entre manuscrito y suplementos se resuelven dentro del PDF; los enlaces a artefactos y fuentes apuntan a la instantánea de GitHub de la importación original. El repositorio es privado, por lo que esos enlaces técnicos requieren acceso.
 
 ## Alcance de la validación
 

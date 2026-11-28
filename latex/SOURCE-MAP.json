@@ -1,7 +1,7 @@
 {
   "generated_sha256": {
     "es/abstract.tex": "79656c0503f5f7b7777e2c99fa91b4e381a402959d8c91b184a07c55102992e5",
-    "es/body.tex": "80c26fe3b5a8a53087b42374eeed87872ad13062b2295c1308bfb787578f6b4b",
+    "es/body.tex": "6f9f8681386c61bcd88d53f3024e7c159bf2a5d9a63210cb91f9e17364092a80",
     "es/supplements/S1.tex": "7525f0282717ff13e6f651f50ff23ad75b9fbaf5d304ccb82fc2a5b47bf7e575",
     "es/supplements/S2.tex": "966de5e848f033532b15c10b8e5c0edbcb5233e13f891727f59369655f40c93c",
     "es/supplements/S3.tex": "491ee14deab22d734a488e2a947c06e478bb88c5b395adf33b50af03bd2adcd9",
@@ -10,7 +10,7 @@
     "es/supplements/S6.tex": "f1de3538fb385182edd9e0f50238d053aefd0aa83a8923a4efda6635cf7ea774",
     "es/main.tex": "0e57df6f318b4528f2f7fa150bd4109c504ecb4dda237211f525378bb9e702ea",
     "en/abstract.tex": "0dd8913e8f8ac8f531923628f676f549e5491c3990f1021f9af51e06f7b4c78e",
-    "en/body.tex": "02ea040164a4b2bcbbde1f7346e295f9dbc284c641b0358b5013ded77b918ac2",
+    "en/body.tex": "f6badc46ac8370f889931f2b6c9f862040d783cb6063b7c966839f9417c6bb0b",
     "en/supplements/S1.tex": "e0b2934bb63ba0fabf30c1370285e015b3f3cea6efb9b13996a7553fa2fdded0",
     "en/supplements/S2.tex": "8fa504d7f1b0247ff52b1245e4b1a8fa97ca1ffaeb7e3619b8c1c6d8b4a1a4a9",
     "en/supplements/S3.tex": "26144699f64a4f67a3a0e5e10ab09a73d201e14059c4c9e8a435385e1eff48ed",
@@ -19,8 +19,8 @@
     "en/supplements/S6.tex": "9a4af696d63ef90793e1388a4eb9ceab1c5cdfa5f535d66c7855edd9ef8215fc",
     "en/main.tex": "b015d263c26219c9c4e2651c878d018f93d66c0057b66218b0c332432c812c84"
   },
-  "layout_sha256": "1bfe9f76f713d7d28fe1f40c49f30d0e9771174fea9362eaebcea9b59037e900",
-  "preamble_sha256": "ce873e2e6f5aa845c4bfc1bc6ba14e8cb867872690d53ff2a36991b46dd8a6b5",
+  "layout_sha256": "e1164536b8a6d99b3cb53015d09847d3f6de74054b77ed2b7d7152550819a9c5",
+  "preamble_sha256": "266c72bd7e68002625a3a5f713aa7b2b09f04059bbc8b38aa6b7c1380a29f5e3",
   "date": "2026-11-28",
   "pandoc": "pandoc 3.1.11.1",
   "scope": "Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.",

@@ -693,19 +693,19 @@ Sea \(t_j=(o_j,e'_j,n_j,s_j)\) la cuádrupla oeste, este, norte y sur en la posi
 
 Aquí \(a,b,c\) son constantes locales de esta fórmula; el testigo de transporte \(c\) se define en el anexo de ecuaciones. Por ejemplo, \(\Phi(M-o)\) denota \(\Phi(j\mapsto M-o_j)\). El entero \(K\) es una serie de \(q\) unos en base \(D\). Un dígito selector \(D^j\) desplaza los coeficientes de la ficha \(j\) a las posiciones \(q-1,3q-1,5q-1\). De ahí vienen las potencias utilizadas en los tres campos. Para \(K_o\) los dígitos \(D-1\) cubren completos los campos observados y para \(K_t\) los tres dígitos son \(1,M,M\).
 
-\begin{landscape}
+\medskip\noindent\textbf{Definiciones y tamaños}\par
+
 \begingroup
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.15}
 
 \begin{longtable}[]{@{}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0500}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0750}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.3000}}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0750}}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.4000}}@{}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0600}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.4800}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1600}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedleft
 Hilo
@@ -717,6 +717,40 @@ Definición exacta
 Bits
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
 Dígitos decimales
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+47 & \(1\) & \(1\) & 1 & 1 \\
+48 & \(2\) & \(2\) & 2 & 1 \\
+49 & \(\Theta\) & \(D^{6q}\) & 170149 & 51220 \\
+50 & \(K\) & \(\sum_{j=0}^{q-1}D^j\) & 28337 & 8530 \\
+51 & \(C_0\) & \(K+D^{2q}\Phi(M-o)+D^{4q}\Phi(M-n)\) & 141777 & 42680 \\
+52 & \(C_E\) & \(D^{2q}\Phi(e')\) & 85015 & 25593 \\
+53 & \(C_S\) & \(D^{4q}\Phi(s)\) & 141777 & 42680 \\
+54 & \(h\) & \(D-1\) & 22 & 7 \\
+55 & \(K_o\) & \((D-1)(a+b+c)\) & 141790 & 42684 \\
+56 & \(K_t\) & \(a+M(b+c)\) & 141777 & 42680 \\
+57 & \(4\) & \(4\) & 3 & 1 \\
+58 & \(3\) & \(3\) & 2 & 1 \\
+\end{longtable}
+
+\endgroup
+
+\medskip\noindent\textbf{Huellas SHA-256}\par
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.9000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+Hilo
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 SHA-256
 \end{minipage} \\
@@ -724,22 +758,21 @@ SHA-256
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-47 & \(1\) & \(1\) & 1 & 1 & \nolinkurl{6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b} \\
-48 & \(2\) & \(2\) & 2 & 1 & \nolinkurl{d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35} \\
-49 & \(\Theta\) & \(D^{6q}\) & 170149 & 51220 & \nolinkurl{9a133810ca9b7ad5f4be8ac19d00367e6b85fa0d884626fdfd645e46482251e4} \\
-50 & \(K\) & \(\sum_{j=0}^{q-1}D^j\) & 28337 & 8530 & \nolinkurl{301771848cd0e00532caf26e062a64f38527805f2bf1e121147cae65bcd9c5f0} \\
-51 & \(C_0\) & \(K+D^{2q}\Phi(M-o)+D^{4q}\Phi(M-n)\) & 141777 & 42680 & \nolinkurl{77b042b9097c40903ffb2014f67296f6337a100d5686da488727645da2936b45} \\
-52 & \(C_E\) & \(D^{2q}\Phi(e')\) & 85015 & 25593 & \nolinkurl{b2df26c1deb72f584d6fee74ca8b955d806d3dcc9c30bbe94d8d05b650d94c43} \\
-53 & \(C_S\) & \(D^{4q}\Phi(s)\) & 141777 & 42680 & \nolinkurl{27858084dd5c81e95cf1379326058261163e796fc901a5edb0033c6e633feaed} \\
-54 & \(h\) & \(D-1\) & 22 & 7 & \nolinkurl{5f06f5e95c8c81f42f04cfad5e9e5fe78cf8e6409e1613cc0ff8915864eaf492} \\
-55 & \(K_o\) & \((D-1)(a+b+c)\) & 141790 & 42684 & \nolinkurl{fba7a6a4c09771f055d4b6ac34e935d1a35238e97dca98476cd5fd0e90649b15} \\
-56 & \(K_t\) & \(a+M(b+c)\) & 141777 & 42680 & \nolinkurl{0fe28d66f1472873efcffff98936c2fe1bfa3d97a697c7de1cccaf904c8234c2} \\
-57 & \(4\) & \(4\) & 3 & 1 & \nolinkurl{4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a} \\
-58 & \(3\) & \(3\) & 2 & 1 & \nolinkurl{4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce} \\
+47 & \nolinkurl{6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b} \\
+48 & \nolinkurl{d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35} \\
+49 & \nolinkurl{9a133810ca9b7ad5f4be8ac19d00367e6b85fa0d884626fdfd645e46482251e4} \\
+50 & \nolinkurl{301771848cd0e00532caf26e062a64f38527805f2bf1e121147cae65bcd9c5f0} \\
+51 & \nolinkurl{77b042b9097c40903ffb2014f67296f6337a100d5686da488727645da2936b45} \\
+52 & \nolinkurl{b2df26c1deb72f584d6fee74ca8b955d806d3dcc9c30bbe94d8d05b650d94c43} \\
+53 & \nolinkurl{27858084dd5c81e95cf1379326058261163e796fc901a5edb0033c6e633feaed} \\
+54 & \nolinkurl{5f06f5e95c8c81f42f04cfad5e9e5fe78cf8e6409e1613cc0ff8915864eaf492} \\
+55 & \nolinkurl{fba7a6a4c09771f055d4b6ac34e935d1a35238e97dca98476cd5fd0e90649b15} \\
+56 & \nolinkurl{0fe28d66f1472873efcffff98936c2fe1bfa3d97a697c7de1cccaf904c8234c2} \\
+57 & \nolinkurl{4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a} \\
+58 & \nolinkurl{4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce} \\
 \end{longtable}
 
 \endgroup
-\end{landscape}
 
 La huella individual se toma sobre los bytes ASCII de la escritura decimal canónica del entero, sin prefijo, espacios ni terminador de línea. La huella de un fichero JSON se toma sobre sus bytes completos.
 
@@ -847,22 +880,21 @@ Contenido
 
 \endgroup
 
-\begin{landscape}
+\subsection{Listado en orden de evaluación}\label{main--listado-en-orden-de-evaluaciuxf3n}
+
+\medskip\noindent\textbf{Operaciones y operandos}\par
+
 \begingroup
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.15}
 
-\subsection{Listado en orden de evaluación}\label{main--listado-en-orden-de-evaluaciuxf3n}
-
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.0650}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.0800}}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.0800}}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.0800}}
-  >{\raggedleft\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.0900}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1900}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.4150}}@{}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1300}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2200}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2200}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.3000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Puerta
@@ -874,6 +906,129 @@ Operando 1
 Operando 2
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
 Hilo resultado
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+P001 & × & 48 & 12 & 59 \\
+P002 & − & 2 & 49 & 60 \\
+P003 & + & 0 & 1 & 61 \\
+P004 & × & 61 & 61 & 62 \\
+P005 & + & 62 & 0 & 63 \\
+P006 & − & 2 & 63 & 64 \\
+P007 & × & 2 & 7 & 65 \\
+P008 & × & 3 & 8 & 66 \\
+P009 & − & 2 & 47 & 67 \\
+P010 & × & 9 & 67 & 68 \\
+P011 & − & 3 & 47 & 69 \\
+P012 & × & 10 & 67 & 70 \\
+P013 & − & 4 & 47 & 71 \\
+P014 & − & 2 & 48 & 72 \\
+P015 & × & 72 & 12 & 73 \\
+P016 & + & 63 & 73 & 74 \\
+P017 & + & 11 & 13 & 75 \\
+P018 & + & 14 & 15 & 76 \\
+P019 & × & 50 & 10 & 77 \\
+P020 & × & 3 & 53 & 78 \\
+P021 & × & 2 & 52 & 79 \\
+P022 & + & 51 & 79 & 80 \\
+P023 & + & 80 & 78 & 81 \\
+P024 & × & 14 & 81 & 82 \\
+P025 & + & 10 & 4 & 83 \\
+P026 & × & 55 & 83 & 84 \\
+P027 & × & 56 & 10 & 85 \\
+P028 & + & 85 & 16 & 86 \\
+P029 & × & 4 & 16 & 87 \\
+P030 & + & 87 & 14 & 88 \\
+P031 & × & 4 & 88 & 89 \\
+P032 & + & 89 & 9 & 90 \\
+P033 & × & 4 & 84 & 91 \\
+P034 & + & 91 & 15 & 92 \\
+P035 & × & 4 & 92 & 93 \\
+P036 & + & 93 & 59 & 94 \\
+P037 & × & 54 & 11 & 95 \\
+P038 & + & 9 & 95 & 96 \\
+P039 & × & 3 & 46 & 97 \\
+P040 & + & 97 & 96 & 98 \\
+P041 & × & 48 & 94 & 99 \\
+P042 & + & 90 & 99 & 100 \\
+P043 & + & 48 & 100 & 101 \\
+P044 & × & 100 & 101 & 102 \\
+P045 & × & 17 & 17 & 103 \\
+P046 & × & 18 & 18 & 104 \\
+P047 & × & 102 & 104 & 105 \\
+P048 & × & 4 & 19 & 106 \\
+P049 & × & 100 & 106 & 107 \\
+P050 & − & 103 & 47 & 108 \\
+P051 & × & 20 & 20 & 109 \\
+P052 & × & 21 & 21 & 110 \\
+P053 & × & 108 & 110 & 111 \\
+P054 & + & 47 & 111 & 112 \\
+P055 & × & 100 & 22 & 113 \\
+P056 & + & 17 & 21 & 114 \\
+P057 & × & 114 & 114 & 115 \\
+P058 & − & 115 & 47 & 116 \\
+P059 & × & 23 & 23 & 117 \\
+P060 & × & 24 & 24 & 118 \\
+P061 & × & 116 & 118 & 119 \\
+P062 & + & 47 & 119 & 120 \\
+P063 & × & 21 & 25 & 121 \\
+P064 & × & 26 & 26 & 122 \\
+P065 & × & 27 & 27 & 123 \\
+P066 & × & 116 & 123 & 124 \\
+P067 & + & 47 & 124 & 125 \\
+P068 & − & 114 & 47 & 126 \\
+P069 & × & 126 & 124 & 127 \\
+P070 & − & 127 & 48 & 128 \\
+P071 & × & 127 & 128 & 129 \\
+P072 & × & 29 & 29 & 130 \\
+P073 & × & 30 & 30 & 131 \\
+P074 & × & 129 & 131 & 132 \\
+P075 & + & 47 & 132 & 133 \\
+P076 & × & 118 & 31 & 134 \\
+P077 & × & 26 & 34 & 135 \\
+P078 & + & 135 & 24 & 136 \\
+P079 & × & 24 & 35 & 137 \\
+P080 & + & 100 & 137 & 138 \\
+P081 & × & 36 & 36 & 139 \\
+P082 & × & 37 & 37 & 140 \\
+P083 & × & 116 & 140 & 141 \\
+P084 & + & 47 & 141 & 142 \\
+P085 & × & 100 & 38 & 143 \\
+P086 & + & 90 & 143 & 144 \\
+P087 & − & 23 & 37 & 145 \\
+P088 & − & 17 & 21 & 146 \\
+P089 & × & 146 & 146 & 147 \\
+P090 & − & 116 & 147 & 148 \\
+P091 & × & 146 & 37 & 149 \\
+P092 & + & 149 & 36 & 150 \\
+P093 & × & 148 & 41 & 151 \\
+P094 & × & 4 & 40 & 152 \\
+P095 & + & 151 & 152 & 153 \\
+P096 & × & 57 & 43 & 154 \\
+P097 & − & 154 & 58 & 155 \\
+P098 & × & 155 & 152 & 156 \\
+P099 & − & 148 & 156 & 157 \\
+P100 & − & 152 & 157 & 158 \\
+\end{longtable}
+
+\endgroup
+
+\medskip\noindent\textbf{Dependencias y comparaciones}\par
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5900}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Puerta
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Puertas de las que depende directamente
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
@@ -883,110 +1038,109 @@ Igualdades que lo usan
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-P001 & × & 48 & 12 & 59 & Sólo hojas & E12, E13, E15, E22, E24 \\
-P002 & − & 2 & 49 & 60 & Sólo hojas & E01 \\
-P003 & + & 0 & 1 & 61 & Sólo hojas & E02, E07 \\
-P004 & × & 61 & 61 & 62 & P003 & E02, E07 \\
-P005 & + & 62 & 0 & 63 & P004 & E02, E07 \\
-P006 & − & 2 & 63 & 64 & P005 & E02 \\
-P007 & × & 2 & 7 & 65 & Sólo hojas & E03 \\
-P008 & × & 3 & 8 & 66 & Sólo hojas & E04 \\
-P009 & − & 2 & 47 & 67 & Sólo hojas & E05, E06 \\
-P010 & × & 9 & 67 & 68 & P009 & E05 \\
-P011 & − & 3 & 47 & 69 & Sólo hojas & E05 \\
-P012 & × & 10 & 67 & 70 & P009 & E06 \\
-P013 & − & 4 & 47 & 71 & Sólo hojas & E06 \\
-P014 & − & 2 & 48 & 72 & Sólo hojas & E07 \\
-P015 & × & 72 & 12 & 73 & P014 & E07 \\
-P016 & + & 63 & 73 & 74 & P005, P015 & E07 \\
-P017 & + & 11 & 13 & 75 & Sólo hojas & E08 \\
-P018 & + & 14 & 15 & 76 & Sólo hojas & E09 \\
-P019 & × & 50 & 10 & 77 & Sólo hojas & E09 \\
-P020 & × & 3 & 53 & 78 & Sólo hojas & E10 \\
-P021 & × & 2 & 52 & 79 & Sólo hojas & E10 \\
-P022 & + & 51 & 79 & 80 & P021 & E10 \\
-P023 & + & 80 & 78 & 81 & P020, P022 & E10 \\
-P024 & × & 14 & 81 & 82 & P023 & E10 \\
-P025 & + & 10 & 4 & 83 & Sólo hojas & E12, E13, E15, E22, E24 \\
-P026 & × & 55 & 83 & 84 & P025 & E12, E13, E15, E22, E24 \\
-P027 & × & 56 & 10 & 85 & Sólo hojas & E10 \\
-P028 & + & 85 & 16 & 86 & P027 & E10 \\
-P029 & × & 4 & 16 & 87 & Sólo hojas & E12, E13, E15, E22, E24 \\
-P030 & + & 87 & 14 & 88 & P029 & E12, E13, E15, E22, E24 \\
-P031 & × & 4 & 88 & 89 & P030 & E12, E13, E15, E22, E24 \\
-P032 & + & 89 & 9 & 90 & P031 & E12, E13, E15, E22, E24 \\
-P033 & × & 4 & 84 & 91 & P026 & E12, E13, E15, E22, E24 \\
-P034 & + & 91 & 15 & 92 & P033 & E12, E13, E15, E22, E24 \\
-P035 & × & 4 & 92 & 93 & P034 & E12, E13, E15, E22, E24 \\
-P036 & + & 93 & 59 & 94 & P001, P035 & E12, E13, E15, E22, E24 \\
-P037 & × & 54 & 11 & 95 & Sólo hojas & E11 \\
-P038 & + & 9 & 95 & 96 & P037 & E11 \\
-P039 & × & 3 & 46 & 97 & Sólo hojas & E11 \\
-P040 & + & 97 & 96 & 98 & P038, P039 & E11 \\
-P041 & × & 48 & 94 & 99 & P036 & E12, E13, E15, E22, E24 \\
-P042 & + & 90 & 99 & 100 & P032, P041 & E12, E13, E15, E22, E24 \\
-P043 & + & 48 & 100 & 101 & P042 & E12 \\
-P044 & × & 100 & 101 & 102 & P042, P043 & E12 \\
-P045 & × & 17 & 17 & 103 & Sólo hojas & E12, E14 \\
-P046 & × & 18 & 18 & 104 & Sólo hojas & E12 \\
-P047 & × & 102 & 104 & 105 & P044, P046 & E12 \\
-P048 & × & 4 & 19 & 106 & Sólo hojas & E13 \\
-P049 & × & 100 & 106 & 107 & P042, P048 & E13 \\
-P050 & − & 103 & 47 & 108 & P045 & E12, E14 \\
-P051 & × & 20 & 20 & 109 & Sólo hojas & E14 \\
-P052 & × & 21 & 21 & 110 & Sólo hojas & E14 \\
-P053 & × & 108 & 110 & 111 & P050, P052 & E14 \\
-P054 & + & 47 & 111 & 112 & P053 & E14 \\
-P055 & × & 100 & 22 & 113 & P042 & E15 \\
-P056 & + & 17 & 21 & 114 & Sólo hojas & E16, E18, E19, E23, E26, E27, E28 \\
-P057 & × & 114 & 114 & 115 & P056 & E16, E18, E19, E23, E26, E27, E28 \\
-P058 & − & 115 & 47 & 116 & P057 & E16, E18, E19, E23, E26, E27, E28 \\
-P059 & × & 23 & 23 & 117 & Sólo hojas & E16 \\
-P060 & × & 24 & 24 & 118 & Sólo hojas & E16, E20 \\
-P061 & × & 116 & 118 & 119 & P058, P060 & E16 \\
-P062 & + & 47 & 119 & 120 & P061 & E16 \\
-P063 & × & 21 & 25 & 121 & Sólo hojas & E17 \\
-P064 & × & 26 & 26 & 122 & Sólo hojas & E18 \\
-P065 & × & 27 & 27 & 123 & Sólo hojas & E18, E19 \\
-P066 & × & 116 & 123 & 124 & P058, P065 & E18, E19 \\
-P067 & + & 47 & 124 & 125 & P066 & E18 \\
-P068 & − & 114 & 47 & 126 & P056 & E19 \\
-P069 & × & 126 & 124 & 127 & P066, P068 & E19 \\
-P070 & − & 127 & 48 & 128 & P069 & E19 \\
-P071 & × & 127 & 128 & 129 & P069, P070 & E19 \\
-P072 & × & 29 & 29 & 130 & Sólo hojas & E19 \\
-P073 & × & 30 & 30 & 131 & Sólo hojas & E19 \\
-P074 & × & 129 & 131 & 132 & P071, P073 & E19 \\
-P075 & + & 47 & 132 & 133 & P074 & E19 \\
-P076 & × & 118 & 31 & 134 & P060 & E20 \\
-P077 & × & 26 & 34 & 135 & Sólo hojas & E21 \\
-P078 & + & 135 & 24 & 136 & P077 & E21 \\
-P079 & × & 24 & 35 & 137 & Sólo hojas & E22 \\
-P080 & + & 100 & 137 & 138 & P042, P079 & E22 \\
-P081 & × & 36 & 36 & 139 & Sólo hojas & E23 \\
-P082 & × & 37 & 37 & 140 & Sólo hojas & E23 \\
-P083 & × & 116 & 140 & 141 & P058, P082 & E23 \\
-P084 & + & 47 & 141 & 142 & P083 & E23 \\
-P085 & × & 100 & 38 & 143 & P042 & E24 \\
-P086 & + & 90 & 143 & 144 & P032, P085 & E24 \\
-P087 & − & 23 & 37 & 145 & Sólo hojas & E25 \\
-P088 & − & 17 & 21 & 146 & Sólo hojas & E26, E27, E28 \\
-P089 & × & 146 & 146 & 147 & P088 & E26, E27, E28 \\
-P090 & − & 116 & 147 & 148 & P058, P089 & E26, E27, E28 \\
-P091 & × & 146 & 37 & 149 & P088 & E26 \\
-P092 & + & 149 & 36 & 150 & P091 & E26 \\
-P093 & × & 148 & 41 & 151 & P090 & E26 \\
-P094 & × & 4 & 40 & 152 & Sólo hojas & E26, E27, E28 \\
-P095 & + & 151 & 152 & 153 & P093, P094 & E26 \\
-P096 & × & 57 & 43 & 154 & Sólo hojas & E27, E28 \\
-P097 & − & 154 & 58 & 155 & P096 & E27, E28 \\
-P098 & × & 155 & 152 & 156 & P094, P097 & E27, E28 \\
-P099 & − & 148 & 156 & 157 & P090, P098 & E27, E28 \\
-P100 & − & 152 & 157 & 158 & P094, P099 & E28 \\
+P001 & Sólo hojas & E12, E13, E15, E22, E24 \\
+P002 & Sólo hojas & E01 \\
+P003 & Sólo hojas & E02, E07 \\
+P004 & P003 & E02, E07 \\
+P005 & P004 & E02, E07 \\
+P006 & P005 & E02 \\
+P007 & Sólo hojas & E03 \\
+P008 & Sólo hojas & E04 \\
+P009 & Sólo hojas & E05, E06 \\
+P010 & P009 & E05 \\
+P011 & Sólo hojas & E05 \\
+P012 & P009 & E06 \\
+P013 & Sólo hojas & E06 \\
+P014 & Sólo hojas & E07 \\
+P015 & P014 & E07 \\
+P016 & P005, P015 & E07 \\
+P017 & Sólo hojas & E08 \\
+P018 & Sólo hojas & E09 \\
+P019 & Sólo hojas & E09 \\
+P020 & Sólo hojas & E10 \\
+P021 & Sólo hojas & E10 \\
+P022 & P021 & E10 \\
+P023 & P020, P022 & E10 \\
+P024 & P023 & E10 \\
+P025 & Sólo hojas & E12, E13, E15, E22, E24 \\
+P026 & P025 & E12, E13, E15, E22, E24 \\
+P027 & Sólo hojas & E10 \\
+P028 & P027 & E10 \\
+P029 & Sólo hojas & E12, E13, E15, E22, E24 \\
+P030 & P029 & E12, E13, E15, E22, E24 \\
+P031 & P030 & E12, E13, E15, E22, E24 \\
+P032 & P031 & E12, E13, E15, E22, E24 \\
+P033 & P026 & E12, E13, E15, E22, E24 \\
+P034 & P033 & E12, E13, E15, E22, E24 \\
+P035 & P034 & E12, E13, E15, E22, E24 \\
+P036 & P001, P035 & E12, E13, E15, E22, E24 \\
+P037 & Sólo hojas & E11 \\
+P038 & P037 & E11 \\
+P039 & Sólo hojas & E11 \\
+P040 & P038, P039 & E11 \\
+P041 & P036 & E12, E13, E15, E22, E24 \\
+P042 & P032, P041 & E12, E13, E15, E22, E24 \\
+P043 & P042 & E12 \\
+P044 & P042, P043 & E12 \\
+P045 & Sólo hojas & E12, E14 \\
+P046 & Sólo hojas & E12 \\
+P047 & P044, P046 & E12 \\
+P048 & Sólo hojas & E13 \\
+P049 & P042, P048 & E13 \\
+P050 & P045 & E12, E14 \\
+P051 & Sólo hojas & E14 \\
+P052 & Sólo hojas & E14 \\
+P053 & P050, P052 & E14 \\
+P054 & P053 & E14 \\
+P055 & P042 & E15 \\
+P056 & Sólo hojas & E16, E18, E19, E23, E26, E27, E28 \\
+P057 & P056 & E16, E18, E19, E23, E26, E27, E28 \\
+P058 & P057 & E16, E18, E19, E23, E26, E27, E28 \\
+P059 & Sólo hojas & E16 \\
+P060 & Sólo hojas & E16, E20 \\
+P061 & P058, P060 & E16 \\
+P062 & P061 & E16 \\
+P063 & Sólo hojas & E17 \\
+P064 & Sólo hojas & E18 \\
+P065 & Sólo hojas & E18, E19 \\
+P066 & P058, P065 & E18, E19 \\
+P067 & P066 & E18 \\
+P068 & P056 & E19 \\
+P069 & P066, P068 & E19 \\
+P070 & P069 & E19 \\
+P071 & P069, P070 & E19 \\
+P072 & Sólo hojas & E19 \\
+P073 & Sólo hojas & E19 \\
+P074 & P071, P073 & E19 \\
+P075 & P074 & E19 \\
+P076 & P060 & E20 \\
+P077 & Sólo hojas & E21 \\
+P078 & P077 & E21 \\
+P079 & Sólo hojas & E22 \\
+P080 & P042, P079 & E22 \\
+P081 & Sólo hojas & E23 \\
+P082 & Sólo hojas & E23 \\
+P083 & P058, P082 & E23 \\
+P084 & P083 & E23 \\
+P085 & P042 & E24 \\
+P086 & P032, P085 & E24 \\
+P087 & Sólo hojas & E25 \\
+P088 & Sólo hojas & E26, E27, E28 \\
+P089 & P088 & E26, E27, E28 \\
+P090 & P058, P089 & E26, E27, E28 \\
+P091 & P088 & E26 \\
+P092 & P091 & E26 \\
+P093 & P090 & E26 \\
+P094 & Sólo hojas & E26, E27, E28 \\
+P095 & P093, P094 & E26 \\
+P096 & Sólo hojas & E27, E28 \\
+P097 & P096 & E27, E28 \\
+P098 & P094, P097 & E27, E28 \\
+P099 & P090, P098 & E27, E28 \\
+P100 & P094, P099 & E28 \\
 \end{longtable}
 
 \endgroup
-\end{landscape}
 
 \subsection{Verificación del recuento}\label{main--verificaciuxf3n-del-recuento}
 
