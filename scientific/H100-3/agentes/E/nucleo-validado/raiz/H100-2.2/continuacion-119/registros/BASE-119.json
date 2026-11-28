@@ -1,0 +1,14 @@
+{
+  "modelo": "6ffdbd65590ede72a7de5955e3afe0af96539a23f177c9d7d88d1fe303c88dde",
+  "archivos_historicos": 1123,
+  "biblioteca_anterior": "limpia-3jnzndqz",
+  "biblioteca_nueva": "limpia-g_pgaa0z",
+  "objetos_identicos": 180,
+  "compilaciones_con_salida_cero": 180,
+  "version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "log_sha256": "c44dfd5652de843615e74f16f0eb5adc7552d1271ab7a4b98f4fc2c9e6bd63d0",
+  "terminales": {
+    "H22.Certificado.certificado": "'H22.Certificado.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "H22.AuditoriaE.certificado119": "'H22.AuditoriaE.certificado119' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

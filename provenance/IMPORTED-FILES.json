@@ -1,0 +1,2610 @@
+{
+  "date": "2026-11-28",
+  "scope": "Exact byte-preserving source subset plus sealed editorial editions; not the full historical scientific distribution.",
+  "files": [
+    {
+      "path": "scientific/H100-2.4/auditores/D/Puente24.lean",
+      "sha256": "ed653c47d1f87a77f88769b61607ae0c3ad0ac9f8c60d4d2e9262d22ac9ced58",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-2.4/auditores/D/Puente24.lean",
+      "bytes": 13435
+    },
+    {
+      "path": "scientific/H100-3/agentes/A/formalizacion-lean/ExtremoA.lean",
+      "sha256": "028255bf7f916b8857f4816857f71c3c43823faf72b73918213424d43636ef99",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/A/formalizacion-lean/ExtremoA.lean",
+      "bytes": 3274
+    },
+    {
+      "path": "scientific/H100-3/agentes/A/formalizacion-lean/PuenteAM.lean",
+      "sha256": "ef9661caec4feb37901d34f693fbbb9065c7abb0a4e14de87dcd1dffdf768db9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/A/formalizacion-lean/PuenteAM.lean",
+      "bytes": 1013
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/AMAlgebra.lean",
+      "sha256": "2b239fb6cf9a4818cff00a86179909942d27b50bc5931a00ef7bd00d4e4f749c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/AMAlgebra.lean",
+      "bytes": 29724
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/AMCertificado.lean",
+      "sha256": "80ff97de2e2c5415804660d3a628951406f4d29d5abcc4ef9edfce32ed6b45ee",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/AMCertificado.lean",
+      "bytes": 328887
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/AMIndice.lean",
+      "sha256": "a7d81cdaaaa4c442f213e6e71582c791bceafcd86e208fe19f4f0f6394128300",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/AMIndice.lean",
+      "bytes": 1130
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/AMLiteral.lean",
+      "sha256": "0b353ab4120e8139334fb693b69085b27107d23f47c68d49f762f8d40965ff2f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/AMLiteral.lean",
+      "bytes": 4619
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/AMSignos.lean",
+      "sha256": "1f804836cc3e93ed1bd125ddd3943202b22deaa532e6bbe1d6a54d0d046e6729",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/AMSignos.lean",
+      "bytes": 15242
+    },
+    {
+      "path": "scientific/H100-3/agentes/B/MOSAICO-100-AM.json",
+      "sha256": "e42a0180c381e8583d445768d2868532f71aee34f1d068bbf1192c20750005e5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/B/MOSAICO-100-AM.json",
+      "bytes": 273905
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/AMVerificadorV1.lean",
+      "sha256": "8cedc8ed650be886356aa6cf00cfb07344bf22b8c070ac7ad76ccca5e813a9e1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/AMVerificadorV1.lean",
+      "bytes": 4805
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/ControlNucleoE.lean",
+      "sha256": "a80257c54cf8d029f0e64798ff5b14c5b078013500b87a42da2b31b3b110cc28",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/ControlNucleoE.lean",
+      "bytes": 3472
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/MOSAICO-100-AM-v1.json",
+      "sha256": "65bfceac85ba3704e9187156cf7cbe29eb4438b2f579d13bad73451228c2770f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/MOSAICO-100-AM-v1.json",
+      "bytes": 258570
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/MANIFIESTO.json",
+      "sha256": "037f2c3079031e2620a5079a2d9a48bd9bdcadde1a1801097c7b9e9a8b5b0cd2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/MANIFIESTO.json",
+      "bytes": 312656
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Base.lean",
+      "sha256": "a641ecbdc99a6d8d7b4db4268ea354f6860cb38009df89fc2c5ebd45591f40f2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Base.lean",
+      "bytes": 3154
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Foco.lean",
+      "sha256": "c1d1baeee711732b59d3b54ea03b41c918441653cb100b17530418b84e89822a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Foco.lean",
+      "bytes": 5317
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Historia.lean",
+      "sha256": "c835945b5aac9564d5e0e5b1d6b4123c005671acf25fb18555e296229bc44a92",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Historia.lean",
+      "bytes": 4848
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Marcas.lean",
+      "sha256": "48b9b88901835713d54b2cdb73129f00d3bd1f0c9e5d6f3d717310cbb17028ce",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Marcas.lean",
+      "bytes": 1872
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Paso.lean",
+      "sha256": "26f6787da128ac93e50d95f86f51633d557fc266886f3454b35e04519955b589",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Paso.lean",
+      "bytes": 5301
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A21Techo.lean",
+      "sha256": "5cf947a0147f4ceecf78462d7ca232b09d313738f95afdf18302f99f65cc3733",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A21Techo.lean",
+      "bytes": 5293
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A2Bits.lean",
+      "sha256": "eb077e52e677bcbf19da6d242eae2ce370ad877169d513d5b08b69b960e36268",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A2Bits.lean",
+      "bytes": 6684
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A2Campos.lean",
+      "sha256": "2937d4c736c78632c6315c1a01a1aef1510522f46253d2f5dc9630ef548f7542",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A2Campos.lean",
+      "bytes": 8010
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/A2Transporte.lean",
+      "sha256": "26b3fd268eb9a0b7bc8390b11ad112cfd998118840290b24b3e1f13a644e8966",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/A2Transporte.lean",
+      "bytes": 5776
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Ajuste117.lean",
+      "sha256": "56d6eba6ce74d642c5d26b322c750bd483c59588d5995c45be7cb9154279da57",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Ajuste117.lean",
+      "bytes": 3590
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Anchos104.lean",
+      "sha256": "a98eaf40fbaf0e3f3bba77f3b06c35cfc10649defd1f319e8dcfc05ef6c8d28e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Anchos104.lean",
+      "bytes": 9067
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Anexa23.lean",
+      "sha256": "ceadea58c956de08723e6c4ab9c92d695cf9cf631d038f3f25585625aaf08b66",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Anexa23.lean",
+      "bytes": 4408
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Aristas.lean",
+      "sha256": "7ed230c9f8cdf8c37fd144192a1906c2b4e9d58bd9d38f0c558cb10001a1c8d4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Aristas.lean",
+      "bytes": 12658
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasBordes.lean",
+      "sha256": "dabd99042a58ed7f8036004403e3aa75ddaac0a76331c7b6395c9ec7faa4fa0b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasBordes.lean",
+      "bytes": 3165
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasCamino.lean",
+      "sha256": "48e81da714b6fdae28ddaea014a75bc5fdf35710f806eb83e9d9913e2bf9e9cc",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasCamino.lean",
+      "bytes": 4284
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasDesdeJSON.lean",
+      "sha256": "361a6d8052678f2f05646a90040fb0431d0f504c06edb2075b6b85b2cafba1f1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasDesdeJSON.lean",
+      "bytes": 967
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasExtremos.lean",
+      "sha256": "fd4c2a8dd899889701ca11ae96b12bc689e26c5097b6ed91a84b82a9e9f44b6f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasExtremos.lean",
+      "bytes": 2332
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasLectura.lean",
+      "sha256": "883263cc041783cafb53af204e2f28133187bb1b50f0cc0c208065192a4157a9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasLectura.lean",
+      "bytes": 7424
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/AristasMascaras.lean",
+      "sha256": "867cfdd86eb3bbc81c20882fb3f09e728aa55e706e4d321a8bb621cfeec23097",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/AristasMascaras.lean",
+      "bytes": 8823
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Ahorros.lean",
+      "sha256": "f15e91f04629328be28b5569684b876a071598b84a25ac77951b6d9dcb34b59e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Ahorros.lean",
+      "bytes": 3350
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Desempate.lean",
+      "sha256": "18476e384677fecb8fa9336af7f3df147c249aff5ea03c141d82af28e0e45263",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Desempate.lean",
+      "bytes": 3066
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Guarda.lean",
+      "sha256": "c2180cfadf9a02ac136355d458567c003dd4a3506b5dd570f38ad90483e83b84",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Guarda.lean",
+      "bytes": 4297
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Indices.lean",
+      "sha256": "b4827c55aaebeb50ef0d4c8ed21e8d08e0a243f41d98a248ae6a26fa0e8a8931",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Indices.lean",
+      "bytes": 4405
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Literal32.lean",
+      "sha256": "a0b9e5faa0c0ef7ac19529b73de0f28cd59c0fd0f5920b6fde0031eeffddcb9e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Literal32.lean",
+      "bytes": 8158
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22LiteralNuevo.lean",
+      "sha256": "892fd8e2aadb726d9fecbdbe86b29ca5cd2f1725e93c4c4de50b34d0a0e4ac04",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22LiteralNuevo.lean",
+      "bytes": 6910
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Nuevo.lean",
+      "sha256": "c7311a30db44ed4d2ad565e084efcc2276d221dc4dbf89f0036dbe9195d5286d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Nuevo.lean",
+      "bytes": 1094
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Puerto.lean",
+      "sha256": "26cd9f0740b753da93e9ab9a69a1eb83178dbe43b0ae04af53d5125452821a11",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Puerto.lean",
+      "bytes": 5366
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Quinto.lean",
+      "sha256": "c304f35afb4eb87f25f68dee4d1cdff2d95664174dd02abb22122c58c4d50a6d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Quinto.lean",
+      "bytes": 5690
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B22Residuos.lean",
+      "sha256": "2c1d09c3c905bfce1d54cab32978337b9fbe3654d961a61441d63fd0957c206e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B22Residuos.lean",
+      "bytes": 3102
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B2Corte.lean",
+      "sha256": "f54d4703e348c34c6d8ea6ecee22d2cc010eb57d88d64c0f42f32e8856befe24",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B2Corte.lean",
+      "bytes": 6104
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B2Literal.lean",
+      "sha256": "adecfd14d6b0a7bbbd82bbe38275ac5835383323038b374cd074c09ed7616bfb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B2Literal.lean",
+      "bytes": 22007
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B2Nucleo.lean",
+      "sha256": "b19c72cf06f3c22a37a04c4c84c9018d70f75da2c8cc69de5a8deeed744ae990",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B2Nucleo.lean",
+      "bytes": 6042
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B2Pell.lean",
+      "sha256": "39bc7b19b9900ccfe9deb6cadd1fc7db7181c916e9c39d429bd5e431f24996f6",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B2Pell.lean",
+      "bytes": 7986
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B4.lean",
+      "sha256": "0ca7cd8ed8d3abd2ff38e088d5722b89b9fcb94dc22401ca630460bf1f568cc4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B4.lean",
+      "bytes": 25716
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/B4DAG.lean",
+      "sha256": "7c32910854243fcdee6db3f7b8629422b715f2289fa3f2bfe8a31fccd36001d8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/B4DAG.lean",
+      "bytes": 4411
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Balance.lean",
+      "sha256": "003d02ccc8f1f977d7e1bdb6a9868b20d532d8e7184d91aa0f58828fb0d0fef5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Balance.lean",
+      "bytes": 7512
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/BancosIniciales.lean",
+      "sha256": "26d053d55c373448f521540aa64d17613389ecf5e47b3d67d12ed9faea8b80c5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/BancosIniciales.lean",
+      "bytes": 446
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Bloques.lean",
+      "sha256": "0e6cb7134958b33a26f5d4dde4ce25c5e1a44ab09a225067fcd17f3093bcbbf0",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Bloques.lean",
+      "bytes": 3028
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C21Bordes.lean",
+      "sha256": "2f73f826d77439f30672c35c524cb7b474ec15f30b9c065201f312713f8448be",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C21Bordes.lean",
+      "bytes": 6118
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C21Mosaico.lean",
+      "sha256": "919de148df938d82878242b49fa318c7a7ce6a738856a7bb61d8c1fabeaf8220",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C21Mosaico.lean",
+      "bytes": 8489
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C21Observacion.lean",
+      "sha256": "3928079a84df8b3f4e82d3d96c3c231f9c8e68cc15f9c63deb800649af3e3488",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C21Observacion.lean",
+      "bytes": 6643
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C21Producto.lean",
+      "sha256": "ff4a16419e7e57e8265e4b79c602e11e841bef9488e1786d0e1011ca3db4c1e6",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C21Producto.lean",
+      "bytes": 6752
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C21Seleccion.lean",
+      "sha256": "2ef6545aed825db9721642a2b9f821a57ba6c157e08fafd20cba51c57027bb18",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C21Seleccion.lean",
+      "bytes": 6469
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Banco.lean",
+      "sha256": "d8c9862345fdff16fe7faf0d2321bd304e480dfa5145b028747cf33c42c49eb7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Banco.lean",
+      "bytes": 5438
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Campos.lean",
+      "sha256": "d86188a867e2345bf300d309a594e737eee768af08287017ddddbd317e294178",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Campos.lean",
+      "bytes": 4991
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Celdas.lean",
+      "sha256": "d4a6aab7e9d36ee09e60b18aa4dcf72b7d3d967e2902a0c9bf9076f0edeaee8a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Celdas.lean",
+      "bytes": 2948
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Filas.lean",
+      "sha256": "746e860b9f1ec40d4e8caa187bcf41d5db2c465cede7c155141e3ab01ccabf13",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Filas.lean",
+      "bytes": 3995
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Foco.lean",
+      "sha256": "36aea5c5a299a733ac8c00d0fdb8cde66ee90a3c9de113bafcbf18aec47191e8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Foco.lean",
+      "bytes": 3032
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Geometria.lean",
+      "sha256": "b5c8516abbf681ce261ee2be14754a9311122f3661bfaf4a48e7f56c2a6cee27",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Geometria.lean",
+      "bytes": 2393
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Historia.lean",
+      "sha256": "d4225f34378ec0c4afacbc0b2ebe3d8677aa2cb737a3aa548c0eca2c6d93fcf1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Historia.lean",
+      "bytes": 4447
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Paso.lean",
+      "sha256": "3184bc136777617707f5634840fd441fc1118db3d56a8772f17bf982de3693df",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Paso.lean",
+      "bytes": 5107
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Prefijo.lean",
+      "sha256": "b570740d17b5146d6bfc8c4660ba90aa4f783066671582b6e0bc5bfefd066deb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Prefijo.lean",
+      "bytes": 4652
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Recorte.lean",
+      "sha256": "9621bd669a281b4d247fdc661933231d866665f537f1b3c569a8575cb49ed1f9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Recorte.lean",
+      "bytes": 3000
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22Techo.lean",
+      "sha256": "10d8e53f8a85f01c213e054bdd2ed74a935df60a485c2f2206aed04ec94c01b7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22Techo.lean",
+      "bytes": 4794
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/C22TechoLectura.lean",
+      "sha256": "68975067e084b622927246a2dd97e0fb1c88142e70f7e9fd92cdfc615ce5a6fb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/C22TechoLectura.lean",
+      "bytes": 2011
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CabPre104.lean",
+      "sha256": "5782ec83146297da2302382d38cca2f9dbe2d84dc45cef531d5b70bf319c3f66",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CabPre104.lean",
+      "bytes": 4169
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Calendario.lean",
+      "sha256": "ea77938405f36188fc7d1eeb956212de4de3ac27690952117707a844b2e1071c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Calendario.lean",
+      "bytes": 3971
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Calendario115.lean",
+      "sha256": "9379d639ffc5dc274ba0eb5ca6862d690e08709fd6db0b5967b01c00928c7ad6",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Calendario115.lean",
+      "bytes": 2375
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Calendario22.lean",
+      "sha256": "f564e0391427a93ef0f6a0001db89cd3ea94f7210c8205d3b80bb7221c3c98e7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Calendario22.lean",
+      "bytes": 1755
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Campos104.lean",
+      "sha256": "58c1a67e47170cd4dbce842468e2d6429cfc62aa3566a2ddacda24ae6bbe68cb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Campos104.lean",
+      "bytes": 2679
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Campos23.lean",
+      "sha256": "0e0ddf8d243250ae699af40ff3eceecaa881544c73dd8159ee302ad8274d46ec",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Campos23.lean",
+      "bytes": 2708
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CargaDato23.lean",
+      "sha256": "0cda013a5f6ee1044e6f485ad9a638be4476f9fd0e2123e628a70c8f326be5a9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CargaDato23.lean",
+      "bytes": 6261
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CargaPos104.lean",
+      "sha256": "ef47138991bf7b77c32d0e889969facc0cce9e0ae1b13053578215e9dc0be098",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CargaPos104.lean",
+      "bytes": 5590
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CarreraPasadas.lean",
+      "sha256": "aeb8b31e91966b1baed4790fa34471f45aa2c4a93a35f75bfacaa38e6a8f056f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CarreraPasadas.lean",
+      "bytes": 1510
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CarreraPrograma.lean",
+      "sha256": "d187e9d978b9fdf9b04bdb2c00d87929fa96cb4b38d6e7e006a46379549a2ce3",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CarreraPrograma.lean",
+      "bytes": 3655
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Celdas104.lean",
+      "sha256": "dcb37cb188509ea0be0081dd1dd7a76366d36a7806f4de294167bbcbe659df3c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Celdas104.lean",
+      "bytes": 4301
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Celdas23.lean",
+      "sha256": "f6a47856ea27776f558d21a89a6a28d8d32103d73f1f7445380e0b49da21b79b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Celdas23.lean",
+      "bytes": 3153
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Certificado100.lean",
+      "sha256": "d6679a9277cc126a2619cf8e7a398af260930b4d7ac3aa0a016528a9585cd16e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Certificado100.lean",
+      "bytes": 4946
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Certificado117.lean",
+      "sha256": "0ea658a04d96196c9fa10fb50eddb89d46d9896501a4d1d51a600f84dbd614c7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Certificado117.lean",
+      "bytes": 4231
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Circuito.lean",
+      "sha256": "0f3402e93e37f2a0eb8d699a82c79d28bfdc81e6075f09c19fb2772076143c22",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Circuito.lean",
+      "bytes": 15404
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CircuitoBits.lean",
+      "sha256": "1bcce5815fa8fc437ba8f85ba5a08d3abcd6cd652e14a472511862039ac127bb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CircuitoBits.lean",
+      "bytes": 2892
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CircuitoCalendario.lean",
+      "sha256": "977952f08b6f317c1454d2c17c918db4312d1c12285c7413a455ff0d39549d67",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CircuitoCalendario.lean",
+      "bytes": 2925
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CircuitoSignos.lean",
+      "sha256": "ebfad34025614add5e871d64fdf306d36c61a772d4f754939e32e94e5e81c068",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CircuitoSignos.lean",
+      "bytes": 5842
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CircuitoSufijo.lean",
+      "sha256": "3f31584bcd2cf7d99b1436c52029f5c3a6607650766e1e2869ae6cc79d140e61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CircuitoSufijo.lean",
+      "bytes": 35541
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Clasifica104.lean",
+      "sha256": "276dd30caad99eb7d7cd4dcc7e0fde43ac7511b865035b3f942db788c48d3a87",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Clasifica104.lean",
+      "bytes": 1846
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CocientesA22.lean",
+      "sha256": "3b6ca4607d81fc5fa873d7699a0e1bc835cf4a0d86a8df27f708b9635058af08",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CocientesA22.lean",
+      "bytes": 1322
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Coeficientes104.lean",
+      "sha256": "32ee50cfd450ebaba0fa4b08e95e84bbfeac94b1762321e7911ce08b3ba21d38",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Coeficientes104.lean",
+      "bytes": 876
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Coeficientes23.lean",
+      "sha256": "fff46085d3ae78b5bd4138d6ba60a305b52ac32784c3553387e09cba6addd2fe",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Coeficientes23.lean",
+      "bytes": 854
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Cola103.lean",
+      "sha256": "9880208900e655226b6d8f8cb2ff31f3e368c1bf6260ef3d12e91b28b32cef70",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Cola103.lean",
+      "bytes": 2746
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/CompletaSem23.lean",
+      "sha256": "6d408679751daab236514e5d6e718f648e218c3bb1f4a2c8ea2ad3bf6600a304",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/CompletaSem23.lean",
+      "bytes": 9569
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Componentes22.lean",
+      "sha256": "642c0142cbe5f79a95fb257eada9b4168887c4ebc693a10f6abb4523fa6701a3",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Componentes22.lean",
+      "bytes": 3328
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ComposicionPasos.lean",
+      "sha256": "eea1941a5fa89d5c7921e61f4d324dbdcefd089ff9b96cb8a936e77a157b52da",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ComposicionPasos.lean",
+      "bytes": 5008
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Conservacion.lean",
+      "sha256": "098b70b7fd1eec32a799b88ee64a96270d3d182fc6a98e2f63e9da556e848058",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Conservacion.lean",
+      "bytes": 4842
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ConstFis104.lean",
+      "sha256": "3192a5fc334967b3a7950be5615f5afb95fb6072354827e726b245e2ab06951c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ConstFis104.lean",
+      "bytes": 962
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ConstFis23.lean",
+      "sha256": "5d151070a5bd244e1eeb8eaa59492a4eff523c27db90c4b7a7b2ec41ade7f388",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ConstFis23.lean",
+      "bytes": 930
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Constantes21.lean",
+      "sha256": "cef07f0d4fa4e96fc90cd281a84ff558241a1f2030d48a7788a3fabe037d4958",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Constantes21.lean",
+      "bytes": 2105
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Contra100.lean",
+      "sha256": "7e43e584bf04a9f7741e5e4113d9e27556ecd0960540942e44bd72d9e142132f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Contra100.lean",
+      "bytes": 1028
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ContraEjemplo23.lean",
+      "sha256": "6128f2735be746c4ea35e1b0a622beb18948761c5a1b5d2623f653191c25a0ee",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ContraEjemplo23.lean",
+      "bytes": 1921
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Coordenadas21.lean",
+      "sha256": "1db56043275e191593393ea63e7116b052234ccfce6c1c0ad4ecfa26dc5f9f30",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Coordenadas21.lean",
+      "bytes": 5229
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Corte.lean",
+      "sha256": "0792c236a8a089f72d5b86f5556ea09860e900f016b0590e735292370a31e444",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Corte.lean",
+      "bytes": 3234
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/D21Tres.lean",
+      "sha256": "acd2e978ba3220a67a1835b6e6838dd612baf24eb659f2a622d203696c13ee36",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/D21Tres.lean",
+      "bytes": 3079
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/D22Campo.lean",
+      "sha256": "8e3931af67c577c5f7199bd789810bea3dce5aa9ea7105aa121943c96202c6c9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/D22Campo.lean",
+      "bytes": 4153
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/D22Entrada.lean",
+      "sha256": "6e4049d4bd76fdc7eabc01c13ee536bb9da6f2e7aeda68ef9140f5641f96f700",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/D22Entrada.lean",
+      "bytes": 3310
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Datos104.lean",
+      "sha256": "f0afd684a45fef444665b10c4e5b4038f4fa442d88ee2bbc7a2cd79c08ba1919",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Datos104.lean",
+      "bytes": 3791
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/DatosSem23.lean",
+      "sha256": "60d42efaafe1db9ceca2cf023f47e069c0ff69fb7d66314c16e3a06f92c1875e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/DatosSem23.lean",
+      "bytes": 4934
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/DesdeRaster104.lean",
+      "sha256": "845218297c84f022d7ab7a1a6799827beece97227064e31e35be36eb4c5ac528",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/DesdeRaster104.lean",
+      "bytes": 1594
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/DesdeRaster23.lean",
+      "sha256": "c448f8a439d2b27c13f9e87278e0de5b80fa51b3bbe4a3c3ab0f6ea59018303e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/DesdeRaster23.lean",
+      "bytes": 1575
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/E21Puertos.lean",
+      "sha256": "297c6662036953bfafe3cf7868412daaedc36caf0c58cc6f69fd770c7df89d1e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/E21Puertos.lean",
+      "bytes": 4627
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/EXP01.lean",
+      "sha256": "cb853f57a8b6e165a170793509eb48b759d7e1073d25fad60ae3ec84c2f5e238",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/EXP01.lean",
+      "bytes": 9723
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Ecuaciones102.lean",
+      "sha256": "242ea9ea66242add531f658078d47cb3a338aa0adba4cfe54690d48af6e4c5a1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Ecuaciones102.lean",
+      "bytes": 1119
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Ecuaciones103.lean",
+      "sha256": "668fb9485bd91ff054c9c99d18da2ac3e1c250c3b2daec422f3908b05e88bbb4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Ecuaciones103.lean",
+      "bytes": 1119
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Emision23.lean",
+      "sha256": "e761d023d668ae988316ca3c5be9c63b5f805ae6fce87fa1937ece0f9e0f528b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Emision23.lean",
+      "bytes": 7660
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Enlace.lean",
+      "sha256": "ab555558dc04cf2dff5ff81b9c0a8169e9182bcf57af91f5510b7db8dbf1261a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Enlace.lean",
+      "bytes": 3340
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Entrada104.lean",
+      "sha256": "b680a13b96df7c359300230599d043d5dedf50edf9d23fd48340115730a28f27",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Entrada104.lean",
+      "bytes": 6915
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Entrada21.lean",
+      "sha256": "58586b33dcac0b82a2beb4e2914a3a387856fb4def1c7b35e2ea7955cb2599b1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Entrada21.lean",
+      "bytes": 3271
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Enunciado21.lean",
+      "sha256": "138075395f5cad88ac2d0763c9a3e89561dbb919982cef1e1eaf78b892d3cb6b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Enunciado21.lean",
+      "bytes": 3854
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Eqs117.lean",
+      "sha256": "7996833bbecd1cbfcb84d610322422135d90a9d7781b6520e4ff79a5d4073e54",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Eqs117.lean",
+      "bytes": 1247
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Especial.lean",
+      "sha256": "3c363d129445f4edbc82cade377c7446d2eaade301066fb9e03b1f44a3eb1ab0",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Especial.lean",
+      "bytes": 4703
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Filas104.lean",
+      "sha256": "65c294e882a86324e8485f6f42cbdf551a1e56591a671dfb127fbfb7368bb272",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Filas104.lean",
+      "bytes": 3165
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Fisico100.lean",
+      "sha256": "90e6e96fbb2cafccb3ba6b0a146adb17c8be7b8f51bdc4d3cf97dca58c5fb0a8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Fisico100.lean",
+      "bytes": 55397
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/FlujoSHR.lean",
+      "sha256": "42418f2f9a9c0309c6a61a3b7e9f0fc0f526cbc79c5a8a8a34d4c59954f9d15e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/FlujoSHR.lean",
+      "bytes": 2344
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Fuente.lean",
+      "sha256": "3bf84df41efbc98f55ef1c60863f4b3b112cd248ac724f4f69279719421beeb9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Fuente.lean",
+      "bytes": 3292
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/GeometriaFis100.lean",
+      "sha256": "66bd9c5f7990df0a1cc5f44b90e83419e0bce4b16e986e594461175f0ce8f60f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/GeometriaFis100.lean",
+      "bytes": 6660
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Guardas.lean",
+      "sha256": "464f5910dc21cb6ee113b01b1f558e7b7bd930d54c7ea278fc9e0b77f120d7da",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Guardas.lean",
+      "bytes": 2075
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Algebra.lean",
+      "sha256": "be3f122479336ea9d4751066d538be06a594b26d5146ae7be92fd193fe83df2d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Algebra.lean",
+      "bytes": 4452
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Banco40.lean",
+      "sha256": "2a493c52fa2216d676d863b6799d7041dc53de0308f0dd132ad144eae8b484b2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Banco40.lean",
+      "bytes": 4406
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2BloqueBits.lean",
+      "sha256": "5f6a7531bf7e379cedd55757993c1174d1ae3aebe164d2db43e58acafdc2f83c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2BloqueBits.lean",
+      "bytes": 3476
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Candidato.lean",
+      "sha256": "ea4b4300be21f8357305409eca56500995c0d4637f69474d58d6934dd6fa94d6",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Candidato.lean",
+      "bytes": 2958
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Carga.lean",
+      "sha256": "d9204337c5cd7a2440fc7c8d977ca0927bb20207ac2c2c89bd3521ec0ec2c4c5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Carga.lean",
+      "bytes": 5120
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Compara.lean",
+      "sha256": "2c9d739b380f2c6d7263c7ae8403ff5dc81d17d775d8b01b57fbb2c10fa3149f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Compara.lean",
+      "bytes": 3169
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Escaner.lean",
+      "sha256": "25feb75b3cca6cd50e47d9f73497296dec816dfb9cc03ee40ab0e4ddb1de95c0",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Escaner.lean",
+      "bytes": 8910
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2EspecialR.lean",
+      "sha256": "cd8816df32fd9642593ac0052a87787f04bcd4647607736989d38645ff77f652",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2EspecialR.lean",
+      "bytes": 4764
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Fichas.lean",
+      "sha256": "2004df48acc035689b4d8985378edd5f996d79f22a9a73eeaaa5f3a2ed8b48b6",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Fichas.lean",
+      "bytes": 3907
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2FilaBits.lean",
+      "sha256": "3d40b2e13a1dea01a1e4bfb009e65f4cb2daa09a4246f321638bbea3f88d4baf",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2FilaBits.lean",
+      "bytes": 12494
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Operacion.lean",
+      "sha256": "9549ca5155ee092f877aca8650869ded93883a296232d364bb65cf02ca09aab7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Operacion.lean",
+      "bytes": 7691
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2RegistroTabla.lean",
+      "sha256": "32ed406bf9c3bcf70f4f1ba0bbca20ee9230b0d3aee1f988d42e87482b8ee56b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2RegistroTabla.lean",
+      "bytes": 9470
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/H2Registros.lean",
+      "sha256": "fde8f6d75e154ffc58097d85251eaebd83e506454284cfb6f8e6b5d942e89263",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/H2Registros.lean",
+      "bytes": 7629
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Hileras104.lean",
+      "sha256": "96e2f659a1ccfe2d4ae2a8949c924d1857aa0372fe202131c408e956c4664e6d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Hileras104.lean",
+      "bytes": 3437
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Historia104.lean",
+      "sha256": "3dacb846893813a9e9ece4540c8369d84160d0acafa145c4c5a643cfee08e732",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Historia104.lean",
+      "bytes": 3597
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Historica104.lean",
+      "sha256": "f0d5027d055ae26b8897edd10030a17ba811cd45d5d546814f7f7d015a1d0041",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Historica104.lean",
+      "bytes": 3739
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Hojas521.lean",
+      "sha256": "b8045394cbfb0b8c5e56eb8cef515ccb303da49a569438da5202a5d3428481c8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Hojas521.lean",
+      "bytes": 4139
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Inicio104.lean",
+      "sha256": "d2dab0b4efb34ed390a7e96359c174b4c7d3e9815c6f79a78111768b66a3e177",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Inicio104.lean",
+      "bytes": 15181
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/InicioAnchos104.lean",
+      "sha256": "be0d8c127a6d2e5c44174988ca9c7a0ded4c291edfc0a934f113e1a8be19bbd4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/InicioAnchos104.lean",
+      "bytes": 4200
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Interprete.lean",
+      "sha256": "f1249a027481c866e50348e9ba0cd7067eeabadb66b5a42416c754eb412ccceb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Interprete.lean",
+      "bytes": 17256
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/InterpreteAcceso.lean",
+      "sha256": "9c6fe79f59a81a57c3415e64e8b83a6dcee85594a538394942c04f49378728f9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/InterpreteAcceso.lean",
+      "bytes": 8323
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/InterpreteMemoria.lean",
+      "sha256": "e68a0074b3205519c52b6c3521102f1c45cadbed0f0d2ac9ae0c6b95233d209e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/InterpreteMemoria.lean",
+      "bytes": 3886
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/InterpretePilas.lean",
+      "sha256": "babb96fe7f0808b26c0b6820a77796e099aeb21d168ff840be9573bade065851",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/InterpretePilas.lean",
+      "bytes": 9854
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/InterpreteSalida.lean",
+      "sha256": "f74f3cdd21fb546a41d1c89ec33a8341ada6d10a54192eb29d2aa8f015a12d09",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/InterpreteSalida.lean",
+      "bytes": 9029
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/LecturaC22.lean",
+      "sha256": "55fcae8712a7513301e15403cd8dd91477367c721aabe4d967c77355abf4d661",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/LecturaC22.lean",
+      "bytes": 3960
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/LecturaParticion23.lean",
+      "sha256": "f263e54952ba57c7d5759a1c48f9ac7b87a24c5d17768de6a1fbed4d6bc0ad51",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/LecturaParticion23.lean",
+      "bytes": 11457
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/LecturaSem23.lean",
+      "sha256": "41a3f630026918fe300035f9cc38a6f147de8f82e4aec6bea91cd64930390ef7",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/LecturaSem23.lean",
+      "bytes": 3941
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Lineas21.lean",
+      "sha256": "c9feb1bca0186a60ed9851a4f1ebd86b747e3ab70d754b88162415e252287845",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Lineas21.lean",
+      "bytes": 4112
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaBanco.lean",
+      "sha256": "ca636f9d61e7181c4b9227321aec44bf6454c67e7eb2786b6c491f586ea10f5d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaBanco.lean",
+      "bytes": 23158
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaCabecera.lean",
+      "sha256": "330fab0f8b017e3dbe95f76688f33265865c847b46d2ae67fd10288fcc315b94",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaCabecera.lean",
+      "bytes": 2793
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaCampos.lean",
+      "sha256": "b313685cd92866f7a5633eb2c8b595555c82ab790a8b6ec0ad29da6f9ee17087",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaCampos.lean",
+      "bytes": 2877
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaDespacho.lean",
+      "sha256": "7cda826005e566eff8d65ba5fbe0c7a23f3cd908576ec708c088fb2c0927bc7c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaDespacho.lean",
+      "bytes": 5265
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaDestinos.lean",
+      "sha256": "7fc2ce4c2bd5b98bf584e3484574e194836e99a539ae9945baa8f39b83ac9a99",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaDestinos.lean",
+      "bytes": 2364
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaInstruccion.lean",
+      "sha256": "79bcb945c15bd793c7d7f1cbf4c23709f56adf9a4c444f7ff50209a84ac56c54",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaInstruccion.lean",
+      "bytes": 10702
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaLista.lean",
+      "sha256": "fbfcefe5dd5c3d78d938161a5c59f8546cf314ba68c8fef362deca47b4ee4783",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaLista.lean",
+      "bytes": 12433
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaMovimientos.lean",
+      "sha256": "a3fabdf3d970660b1b519f154afa4e7fdd6267dde6154ccf4af5404b32eeba44",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaMovimientos.lean",
+      "bytes": 7512
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaRestauracion.lean",
+      "sha256": "b72613563c4af9620281e67be190ea08bc45bf78c580390e5129f239893ba6c8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaRestauracion.lean",
+      "bytes": 3374
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaSimulacion.lean",
+      "sha256": "53981257797ee3d3c25a75ecedb1dfc428c64eaa81c88e9407207e8f05bf3188",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaSimulacion.lean",
+      "bytes": 5558
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MaquinaTransporte.lean",
+      "sha256": "911a808964d7f9aa98444fee1e4245d7f5b8462024e34abecf3f26d5edd89717",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MaquinaTransporte.lean",
+      "bytes": 5247
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Marco.lean",
+      "sha256": "4456d82162b332495263d0497e6a7da08dea9642a4784037bdb9a49bed9fcf67",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Marco.lean",
+      "bytes": 2331
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ModeloC22.lean",
+      "sha256": "50e619f294e3997ac63edecf5488833a7ffd21d2eb9b67a3601d529218165b3a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ModeloC22.lean",
+      "bytes": 3894
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ModeloFis100.lean",
+      "sha256": "cc8722746aaff8471699da861a4c18b771bd3def21020b19794e6e51de5e8b40",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ModeloFis100.lean",
+      "bytes": 5395
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MontajeAritmetica.lean",
+      "sha256": "33f9364cd208371c2a085409ad210d62b1e2521acf53eb12a2c2f735e7c5f444",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MontajeAritmetica.lean",
+      "bytes": 3590
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MontajeCircuito.lean",
+      "sha256": "c9d8480a53214547c308fa52f17e2ade49b0f5065479fabdef7c4cbff75c2f06",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MontajeCircuito.lean",
+      "bytes": 1050
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MontajeHojas.lean",
+      "sha256": "97a826834cf528424f4709cd049a9cbc2706c2fa24449ceede728ca56127f342",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MontajeHojas.lean",
+      "bytes": 3267
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MontajePerfil.lean",
+      "sha256": "6ad04b8f2e4b97630d130aaddcfec870ceae422e1cecb56d93886c0f428d736c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MontajePerfil.lean",
+      "bytes": 5568
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Mosaico162.lean",
+      "sha256": "d634f3b43fd4f13090679835aa16c33f5dea9c1983ce14e2561d3cae59e1a771",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Mosaico162.lean",
+      "bytes": 2670
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/MosaicoLiteral.lean",
+      "sha256": "06c76dda4d69498dfc9a9809ba42e894f35b50a71aea3bd6feacd7f423cfb12b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/MosaicoLiteral.lean",
+      "bytes": 3956
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Objetivo.lean",
+      "sha256": "e5d7a825bdf25dcb94a241b4fea1d99e47e730e40385cfe1cf73d5fb5d107435",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Objetivo.lean",
+      "bytes": 766
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Operacion104.lean",
+      "sha256": "e807205eb965bc1231828e7920a2f6755f7b63df7e18af588ce418af1502656d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Operacion104.lean",
+      "bytes": 6696
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Paridad116.lean",
+      "sha256": "ab5381a88d972519534abe34fd6f979e2158ad5c0c3645348ce770d9945eb0fa",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Paridad116.lean",
+      "bytes": 3401
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/ParidadA22.lean",
+      "sha256": "145d353da21f9a617baea672f19742ed910e020ab48ab1dc57729feb612f2d06",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/ParidadA22.lean",
+      "bytes": 2623
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Pasos104.lean",
+      "sha256": "fa63dd3e678bead8072cf18ed36cb1da8c5cb4a4b240d732479bdb35d1937d4b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Pasos104.lean",
+      "bytes": 2303
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Pell117.lean",
+      "sha256": "40c0c40bb2a8a882514dece828f4dbc58394dab2c18effc782955c7289e14583",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Pell117.lean",
+      "bytes": 8885
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Poda.lean",
+      "sha256": "967a70a2a9b6669005eafb091f6d43d3ef5b65b0520d5dcc57cb7fa8f8927b83",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Poda.lean",
+      "bytes": 6125
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Prefijo.lean",
+      "sha256": "90f2bdab6530a69ba0807d7e776863afdd285c55a49a13373e31c9ed81ccd02d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Prefijo.lean",
+      "bytes": 897
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoBandas.lean",
+      "sha256": "312bb5d809308ccaa80d1c3ce0d96db0dca04e0f47dfa484c016a5ae4f431cc4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoBandas.lean",
+      "bytes": 6477
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoBase.lean",
+      "sha256": "abf5edfe791b638a0c554dd85d0022e6f37431c1a7f7a534214c984fc96ac545",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoBase.lean",
+      "bytes": 4674
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoCrudo.lean",
+      "sha256": "a7743223b440feaec3f6a66a9c5dbfc2d06b287fc1ff97949a7c4c268d70488b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoCrudo.lean",
+      "bytes": 3249
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoEnlace.lean",
+      "sha256": "5aaad0e94e55a0473905490ee8d9fa8b856391eecf4cec2c3b2abd0dc90ae063",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoEnlace.lean",
+      "bytes": 626
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoHorner.lean",
+      "sha256": "fbcd5ba51e6fe85952521907c2ad05a19115ef01a0db07b90ee59487a8902944",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoHorner.lean",
+      "bytes": 3456
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoLectura.lean",
+      "sha256": "35e9c68499088d683fdf7200a818d48ed1a0cb68dcdeda7f1e6c85e828ab4e31",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoLectura.lean",
+      "bytes": 7005
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/PrefijoRef.lean",
+      "sha256": "acea48daab6cb2fad40dd16e5bd1feeb6340f9a234813988a1c3d240d7cbb417",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/PrefijoRef.lean",
+      "bytes": 4411
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Preludio104.lean",
+      "sha256": "1f02fe25f31dcfdbaa5daf1c4aea0ee7a21cc46569f5274fc3cb721d1064e5be",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Preludio104.lean",
+      "bytes": 3829
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Proyeccion.lean",
+      "sha256": "216b5a2e834c8f51c1bd227695019048b94bbd342e6d55d238f3b976427bcc3c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Proyeccion.lean",
+      "bytes": 3095
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Puente23.lean",
+      "sha256": "b320eb22f5758dc0202be42999856480eb677197df853efa98647dfef3b1610d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Puente23.lean",
+      "bytes": 6668
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Puerto102.lean",
+      "sha256": "a48998380a2712e214edf1f6ae278a4b3821c3cf0b87e7e9aa3b6b36b3462f37",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Puerto102.lean",
+      "bytes": 7354
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Puerto103.lean",
+      "sha256": "db630ac6afbe6aa90573792b0a7fe1f98f9d994affb838f7a7f73492e556c1c1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Puerto103.lean",
+      "bytes": 5686
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/REGDigitos.lean",
+      "sha256": "f0643b6da5f0da45e14f96c3ab0519f90899ce3d2249880c7eff8b650fe681e0",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/REGDigitos.lean",
+      "bytes": 13338
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/REGSublistas.lean",
+      "sha256": "13e9a993edd5a4d121ab27e0201beeb664bf73f192dd035ba89a2bac065ab8db",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/REGSublistas.lean",
+      "bytes": 6768
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Rangos.lean",
+      "sha256": "c4e469255956b160cfc70b8b4527ac6ea8e38d65c6216c8a25f76f8889312dea",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Rangos.lean",
+      "bytes": 1830
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Rechazo.lean",
+      "sha256": "8d3e665af8d7a40c9719b2695c0e1cbce15449a8968caefc64dbfa0555b58e69",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Rechazo.lean",
+      "bytes": 4097
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Recorrido104.lean",
+      "sha256": "23ba294593edb69a7aeec7d4fe159721de04e109da141d090c05b65bb96262cb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Recorrido104.lean",
+      "bytes": 3910
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/RectPos115.lean",
+      "sha256": "83412a02c08d1f6c0e2b14add2f61fc352564c4fe670ea69a0a3c10ae052f149",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/RectPos115.lean",
+      "bytes": 805
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Rectangulo104.lean",
+      "sha256": "2a4d3b89bcf2f6786d748592334ff3658ccc1f39f237383371bae4b8ce624d87",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Rectangulo104.lean",
+      "bytes": 5515
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Rectangulo21.lean",
+      "sha256": "85c8982a6ce69b62dd374d8b227b18756e455507fe13b43d86a2310851a5961c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Rectangulo21.lean",
+      "bytes": 3997
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Residuo23.lean",
+      "sha256": "30ee8fea4cc0b7f57beed5e799651e51fcdc49e343c5de7b18c9d69f8235b8af",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Residuo23.lean",
+      "bytes": 1883
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Seleccion23.lean",
+      "sha256": "0f3ee60e0475bd7f672b1082bafac5296de5af0cd8a6e0313bef42a2354c2b35",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Seleccion23.lean",
+      "bytes": 7259
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/SemPre104.lean",
+      "sha256": "fc45c64e5190bbc45bea833ad25c5420df046282bca7741c5e4774922071cc5b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/SemPre104.lean",
+      "bytes": 2962
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Semilla23.lean",
+      "sha256": "e9aa190015b9b986949d9dc6db9255deed28fdc6ce83e5b16e2277d9440fa0e1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Semilla23.lean",
+      "bytes": 6657
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Separacion.lean",
+      "sha256": "b8759959756417d00471e64ce4eb544a8f09c1c3f0b47d6bd57bb81f13bfbbde",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Separacion.lean",
+      "bytes": 2336
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/SinCorte.lean",
+      "sha256": "dd53225f23577ffbf2229f59183d93506b376f63269cd10c3d11094a4a4020b4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/SinCorte.lean",
+      "bytes": 1179
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/SufijoPositivo.lean",
+      "sha256": "3444bd6eb56aa55961d52e726f484dab763f0a047a1f03a504649a70ae1526c3",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/SufijoPositivo.lean",
+      "bytes": 7307
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Tablas23.lean",
+      "sha256": "a6c3e735b8750584da577a0af2ecf8675d23d2c682359e7551de3affe233131d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Tablas23.lean",
+      "bytes": 1660
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Teorias22.lean",
+      "sha256": "66d3ec58a36ae6e931d30432e4172881e48fdf6779114a4cd5ba46c8db8070a0",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Teorias22.lean",
+      "bytes": 2845
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/TestigosNaturales.lean",
+      "sha256": "f87e77e0076f2da9adf24237c17eca5cc42331170240bf5a0fe683c5e2ed6cdf",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/TestigosNaturales.lean",
+      "bytes": 933
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Trama21.lean",
+      "sha256": "4bbfdf7b3383b3147561400c1bd0cd95515735a0ca6ccb1cd626af338a1d1ad4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Trama21.lean",
+      "bytes": 3386
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Transporte21.lean",
+      "sha256": "15753d7a5f02a73b4d6d3474e39d4cbc0def38da4463d14e59ba2bbd92b80ea9",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Transporte21.lean",
+      "bytes": 7345
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Trayecto104.lean",
+      "sha256": "88b671686dee8fefc649c11b6955bf20171f54141556bdb390d8f63102170d2f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Trayecto104.lean",
+      "bytes": 2430
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Trayectoria.lean",
+      "sha256": "097ff94bfd30bee0f5cfd40e007126b4711cd81886b2ade65b4f3c030929a23e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Trayectoria.lean",
+      "bytes": 3581
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/Universal.lean",
+      "sha256": "fbf177b19c357f390d5e3320b4a9f46d968c43df65e823ccd1e74e4ffbb4180d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/Universal.lean",
+      "bytes": 1377
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/VinculoCampos104.lean",
+      "sha256": "65001af1be8e36f3d1d6263294ed45ae2015c6bc68239819edb321626c6a811a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/VinculoCampos104.lean",
+      "bytes": 867
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/fuentes/VinculoCampos23.lean",
+      "sha256": "83523fa5a7ff2f86c89b6abed1f3122aa9ca9b60136f3cf757538b96506b7b9a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/fuentes/VinculoCampos23.lean",
+      "bytes": 851
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/circuito_testigo.json",
+      "sha256": "bc7a15bcca1ec2b62be45dc47368044cd523ca3d10bb08b74f5163ad43d2cba2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/circuito_testigo.json",
+      "bytes": 150668
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/cortes.json",
+      "sha256": "cd24910d866cdc2ed4072cde5baa27dd24207a60809ced0c3fc51e5cbd004036",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/cortes.json",
+      "bytes": 32
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-0-0.json.gz",
+      "sha256": "205ba095cbf36e54a9e7772bee08fd481531e559eabedcfafc92a27d431910cb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-0-0.json.gz",
+      "bytes": 400
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-0-1.json.gz",
+      "sha256": "88a1f53e08c4435bde0478722e87086500294a27d71c36be433be4609c02455b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-0-1.json.gz",
+      "bytes": 2908
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-1-0.json.gz",
+      "sha256": "ee44faadf57079971a498087574eab85d4ebeca55c94a36992279ba6c682320f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-1.1/experimentos/integracion-corte-1-0.json.gz",
+      "bytes": 4284
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/optimizacion/159/mosaico-pell-159.json",
+      "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/optimizacion/159/mosaico-pell-159.json",
+      "bytes": 279432
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/optimizacion/mosaico-pell-160.json",
+      "sha256": "9478d923701ef4d34a9db1d6ea2107c0e00e6588952b7d165a35a7393b27749a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/optimizacion/mosaico-pell-160.json",
+      "bytes": 279445
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/registros/preservacion.json",
+      "sha256": "a5a1f1e0cf95b0a7183c8a8ed183745192fd2cde1cf4c8388c836ca614fdd054",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.1/registros/preservacion.json",
+      "bytes": 76195
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/base/mosaico-pell-159.json",
+      "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/base/mosaico-pell-159.json",
+      "bytes": 279432
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-124-mapa.json",
+      "sha256": "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-124-mapa.json",
+      "bytes": 2400
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-124.json",
+      "sha256": "2ed9b45c79344413e1623269d92584344b572b7f8382a50e326437b517ba5273",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-124.json",
+      "bytes": 271184
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-138-mapa.json",
+      "sha256": "6999618c2f972706ab3cba246cf712cad5a9746686a4eeaae9b97c827fae6a9d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-138-mapa.json",
+      "bytes": 2719
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-138.json",
+      "sha256": "71a3d5ba0c1b82293c9bb92decebe72b25bbbda75fc933251c48bc0ef7d7a5cb",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/integracion/integrado-138.json",
+      "bytes": 279088
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/mosaico-149.json",
+      "sha256": "4d02ecc021bfefca9c08322ac94351283c043484158e28a9d8e9ba1baf62f24f",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/A/mosaico-149.json",
+      "bytes": 279284
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/base/mosaico-pell-159.json",
+      "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/base/mosaico-pell-159.json",
+      "bytes": 279432
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/mosaico-compartido.json",
+      "sha256": "e0debc28b0f65b167739163b330e13b82ce4a00db3b36a81f724dd73a3dccd0c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/mosaico-compartido.json",
+      "bytes": 279197
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/mosaico-nuevo.json",
+      "sha256": "df332aaa4c2e88adc5badafe084caa305f11a21d903360bb12d918c1938d33f5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/B/mosaico-nuevo.json",
+      "bytes": 279087
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/C/base/mosaico-pell-159.json",
+      "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/C/base/mosaico-pell-159.json",
+      "bytes": 279432
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/C/candidato-C.json",
+      "sha256": "cc5d20db2a8e52a102ebbff4a85dd9cdf54cd7cca40624619bd171e64c948712",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/C/candidato-C.json",
+      "bytes": 271528
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/E/base/mosaico-pell-159.json",
+      "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/agentes/E/base/mosaico-pell-159.json",
+      "bytes": 279432
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/RECUENTOS.json",
+      "sha256": "75da8f7ce2431a908d25329f68f868f526a596c3f5190f00f241aa1b8b1f1050",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/RECUENTOS.json",
+      "bytes": 17226
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-119.json",
+      "sha256": "05107d89a309dd7772709c665005b950abbf20f37b69ba1b32f943f5b54d0290",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-119.json",
+      "bytes": 271111
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-120.json",
+      "sha256": "c4ab466642d56e7f7a68d2287c4b79e8b0f2eb764888d471e9696a5e6d68e07b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-120.json",
+      "bytes": 271121
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-133.json",
+      "sha256": "6719ab163047eaba5df4acf121939bbd850ff242239af5cbed3c8a0f975eca2a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-133.json",
+      "bytes": 279015
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-134.json",
+      "sha256": "908d9f272d7a92f8aa83f1a417a6ff351035324a5995013c459ca4f2375e3e7c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/circuitos/mosaico-134.json",
+      "bytes": 279025
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/fisico/115/mosaico-115.json",
+      "sha256": "28c335bd5fd138611e54bad958ae81335fb87d7d07020a6a109def48e5cbb999",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/fisico/115/mosaico-115.json",
+      "bytes": 271046
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/fisico/mosaico-117.json",
+      "sha256": "e4ceb8db683e3206c6e434e1e2e9ef175539ba0ecdbd0e1f3e93c892b1dde24e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/fisico/mosaico-117.json",
+      "bytes": 271071
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/intento-100.json",
+      "sha256": "eff2b01cb069152070c1beb14b78d857087f46fcb06362ed642be965aa797333",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/intento-100.json",
+      "bytes": 299819
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/mosaico-116.json",
+      "sha256": "204f6d6b071d3af6d69803c5fe6d42680f1d157cae97fbbcdf5323f38bb76ad5",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/mosaico-116.json",
+      "bytes": 271058
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/mosaico-118.json",
+      "sha256": "d8bb9d54e8d10ad196176b296d275efa48c4d0c98185ab811d589a124726199e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/mosaico-118.json",
+      "bytes": 271098
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/pistas/candidato-104.json",
+      "sha256": "865cf555ab5b7f03e23b5832f741d75897afd52ecfff785e17b0608fa4f10638",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/pistas/candidato-104.json",
+      "bytes": 299874
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/pistas/fichas.json",
+      "sha256": "e9097aac3c3b836261921118b437bcf9c32f1c83913be1e21b75b46ffc515a4a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/prefijo/pistas/fichas.json",
+      "bytes": 18987
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/BASE-119.json",
+      "sha256": "5b796ef426e93e627209929d87dce4c3232459bcd64dadf0f0a2c5f84cd79cc8",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/BASE-119.json",
+      "bytes": 765
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/CERTIFICACION-NUEVA.json",
+      "sha256": "ea9c3753fcd6bde8b8cb02e29a8879d0f601a4b6b50268df12d1ee9ab21f84d2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/CERTIFICACION-NUEVA.json",
+      "bytes": 25153
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/CIRCUITOS.json",
+      "sha256": "4aeb4b12724fc06d30cc6065e61a8cbd75207af53fd1e9248ad6c03f337695c4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.2/continuacion-119/registros/CIRCUITOS.json",
+      "bytes": 2564
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/AUDITORIA.json",
+      "sha256": "50f33f0e3e216a8ce2d63100f9ddbcfc2d5e748c076fe198b6d02eac534019e1",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/AUDITORIA.json",
+      "bytes": 2750
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/CERTIFICACION-LIMPIA.json",
+      "sha256": "a82155fa2db395e132aa60adbc4d7cabc0e19b2ceeefaeeb1c18207031501fb2",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/CERTIFICACION-LIMPIA.json",
+      "bytes": 111805
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/REPLICA-NUEVA.json",
+      "sha256": "08eb1bf1e94cdc025b1678afcf5c6668d5fdfaa65cbb73375a415a4906551a6e",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/registros/REPLICA-NUEVA.json",
+      "bytes": 7755
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-a/fichas-102.json",
+      "sha256": "f7dd879d7a3d5f589ddd39e5090afffd3747c7aeeb45dc60d065fd10ffb5809c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-a/fichas-102.json",
+      "bytes": 19179
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-a/semilla-102.json",
+      "sha256": "22762b68a522a0fcaecf4d6ce61980807d24144e0e083cb971b5bc77506f50ef",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-a/semilla-102.json",
+      "bytes": 257634
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/candidato-102.json",
+      "sha256": "2ce2a3b7bf60a2fba14a267612d23bddf677ea2b36a86171eb04732187a6b080",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/candidato-102.json",
+      "bytes": 299847
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/candidato-103.json",
+      "sha256": "641a2e2dcbcbd80321ed97a02224326cfa5a2479f179c2f5fee0d717fda19051",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/candidato-103.json",
+      "bytes": 299861
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/combinado-100.json",
+      "sha256": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/combinado-100.json",
+      "bytes": 257613
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/combinado-101.json",
+      "sha256": "ad4bdf422076e03fe0ef513533ae9d78d69df45c0bddb68184b2bd7d9e337d8a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.3/via-b/combinado-101.json",
+      "bytes": 257627
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/CERTIFICACION24.json",
+      "sha256": "cc163e953f0d159c85776e4785fc07ea6a31dfd3f890bdc2d56b4f05ce9a6155",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/CERTIFICACION24.json",
+      "bytes": 4084
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/DECLARACIONES.json",
+      "sha256": "98d609eef43fa90a7baffb608ea2691b25feceeb006ca0775c9f82b34b1f9989",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/DECLARACIONES.json",
+      "bytes": 4408170
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/MODULOS.json",
+      "sha256": "234587696ba389f8071f4f96e0cd86bc518e0a25715d31841dbe1c75884a8142",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/MODULOS.json",
+      "bytes": 52934
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/replica.json",
+      "sha256": "66309af3641d894d20dbb6d0540ae2c960cdb97bb1213bf7e25e461e9d7a0bc3",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/C/evidencia/replica.json",
+      "bytes": 28337
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/E/INSUMOS-EXTRA.json",
+      "sha256": "e5f63dfa794d656d36bfcf63cc598670cc37da818abac602564163917206de53",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/E/INSUMOS-EXTRA.json",
+      "bytes": 1186
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/E/REPLICA-PILOTO.json",
+      "sha256": "caec043051e91e6859179a021546799639f868b2d07645055feac6376c31d421",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/auditores/E/REPLICA-PILOTO.json",
+      "bytes": 755
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/registros/CIRCUITOS-HISTORICOS.json",
+      "sha256": "8e1a5ff5858340ffc92976dd18b58de9213ec331c90e689920335bd1428f485d",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2.4/registros/CIRCUITOS-HISTORICOS.json",
+      "bytes": 18246
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/B/universal2769.json.gz",
+      "sha256": "19395478af4c4c73ea44cf03d1add7603ad3a419861f6035f188c49ed1a16763",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/B/universal2769.json.gz",
+      "bytes": 12719
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo0.json.gz",
+      "sha256": "bd4cb5f53e457805b4572b8542729cebcea2ff2b01bdd333eb429154ad3394df",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo0.json.gz",
+      "bytes": 11617
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo1.json.gz",
+      "sha256": "d957542c7d0da1c6a7c079fbccc62443f54af3361a67da9a4f654a50a4a40e1a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo1.json.gz",
+      "bytes": 11616
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo2.json.gz",
+      "sha256": "2f1b9a43d49b3f78aa8443b5d28c236340987e1dd564c71a2acc4f7ca362ae82",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo2.json.gz",
+      "bytes": 11618
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo3.json.gz",
+      "sha256": "d957542c7d0da1c6a7c079fbccc62443f54af3361a67da9a4f654a50a4a40e1a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/ensayo3.json.gz",
+      "bytes": 11616
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/h.json.gz",
+      "sha256": "0508973f85eea51f86b4d13523eccc3c8142a501ce0df9530692c307f5ce4f01",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/h.json.gz",
+      "bytes": 12292
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/original.json.gz",
+      "sha256": "aea807ac954ac59da4fdc21c7fd51b7986f709dad54eb74da507be754cba3a8b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/original.json.gz",
+      "bytes": 13145
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/s.json.gz",
+      "sha256": "69cab18ced7f4024b715962556c2afa0fdfb5c6521c66726098cc5c08ec8ab20",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/s.json.gz",
+      "bytes": 12138
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/sh.json.gz",
+      "sha256": "bd4cb5f53e457805b4572b8542729cebcea2ff2b01bdd333eb429154ad3394df",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/sh.json.gz",
+      "bytes": 11617
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/shr.json.gz",
+      "sha256": "18d0a518adb05a1be6af7ff6a4f1ad49646eb313fe8320e99cb2675219e2af1a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/shr.json.gz",
+      "bytes": 11494
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r-indices.json",
+      "sha256": "abffff50bed009ce89262f1a93f522a693fc102ecc2a6046f41f9ea585efb908",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r-indices.json",
+      "bytes": 13279
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r-reglas.json",
+      "sha256": "43333d69f2dd97ad019e5312a35571a2267f63411cb62af8c44bcc5f36cbdb4a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r-reglas.json",
+      "bytes": 5799
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r.json",
+      "sha256": "bbd740d7a327b66cd9f363870a26fb61b54cb1d942a7637f81eb0c3652117a45",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/C/uni02r.json",
+      "bytes": 35966
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/E/shr-cert.json",
+      "sha256": "53c909afdee0879520a28cd014f91d33ddf5f0f05f610ff8701391dd3d1f303b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/agentes/E/shr-cert.json",
+      "bytes": 93273
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/fichas-universales.json",
+      "sha256": "05d1ad353ea9e8ec4f9ec152426012603e00ed01b52952f0ecc4fb2f2699a7f4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/fichas-universales.json",
+      "bytes": 15710
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-sh.json",
+      "sha256": "024691ec4a5765f0406437b9e1f64cd79b4783499b60d3ec45a00949b7de36fe",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-sh.json",
+      "bytes": 38335
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-shr-mapa.json",
+      "sha256": "566b4bc4a5ee779f2ae4bb5fa02ee4b5da1bd3b34c5de39685c7f8cbc909aa47",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-shr-mapa.json",
+      "bytes": 13421
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-shr.json",
+      "sha256": "1360b70f4aae71fa45e444f79ac0a3f5208d5fedba3df2d68bbacabf484de768",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo-shr.json",
+      "bytes": 37735
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo.json",
+      "sha256": "5dcf252988822908872ef8f5e6bd53379cb7b5b7035332a57119d00e006558fa",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/flujo.json",
+      "bytes": 40848
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp-compacto.json",
+      "sha256": "3a2fd2dc17ec0f62da211ee8226210a6be385d6dbdf341f1252a6a812be0d9b4",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp-compacto.json",
+      "bytes": 280814
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp-conjunto.json",
+      "sha256": "82d2eeecf92209672bb96c8631d5c5ceb510b28d264fdc9c5c26eb1cef7fbc09",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp-conjunto.json",
+      "bytes": 280691
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp.json",
+      "sha256": "37564089f02da194bb8aef0aaed005c06dffef8621326145839825d770368644",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-exp.json",
+      "bytes": 281167
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-compacto.json",
+      "sha256": "09734fcba7cac0428dbfb427c6311c711c7659558807fe9cc321938fd518bd97",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-compacto.json",
+      "bytes": 279593
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-conjunto-testigos.json",
+      "sha256": "95c195049e96d073061b5aaad53d042d194d47c63c00dba707d1025659b52993",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-conjunto-testigos.json",
+      "bytes": 946
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-conjunto.json",
+      "sha256": "2a575cc6a6424fd494264c81fa515726536c871ef36b2f59fd48d9e290b8d474",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell-conjunto.json",
+      "bytes": 279470
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell.json",
+      "sha256": "87b4e4be99714bc1f23f046224559e381f163e36794f1f6cc77b6b50b53b16ef",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/mosaico-pell.json",
+      "bytes": 279890
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/uni02-extension.json",
+      "sha256": "791b158e399ab3399904c7f70bc4e1b5fe6343db74e8310e8a39c4a8790135bf",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/uni02-extension.json",
+      "bytes": 36442
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/uni02.json",
+      "sha256": "791b158e399ab3399904c7f70bc4e1b5fe6343db74e8310e8a39c4a8790135bf",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/circuitos/uni02.json",
+      "bytes": 36442
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/H100-2/experimentos/mosaico-pell-conjunto-cotejo.json",
+      "sha256": "e97c17f656dbf9269d8b00bd96d39b0c90c98191ab54e298720af6ab59fd3205",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/H100-2/experimentos/mosaico-pell-conjunto-cotejo.json",
+      "bytes": 4052
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/circuitos/testigos-universal.json.gz",
+      "sha256": "72cac362101ca78dd8e9a9adeac3a4fd96759805c5a6aacfb76e5f4807bc155c",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/circuitos/testigos-universal.json.gz",
+      "bytes": 1594
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/nucleo-validado/raiz/circuitos/universal.json.gz",
+      "sha256": "aea807ac954ac59da4fdc21c7fd51b7986f709dad54eb74da507be754cba3a8b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/nucleo-validado/raiz/circuitos/universal.json.gz",
+      "bytes": 13145
+    },
+    {
+      "path": "scientific/H100-3/agentes/E/replicar_nucleo_frio.py",
+      "sha256": "09320e2754604157d5db27925687d532955d88288e744cd66f62a70f1f9c532a",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/agentes/E/replicar_nucleo_frio.py",
+      "bytes": 5586
+    },
+    {
+      "path": "scientific/H100-3/formalizacion-lean/Control3.lean",
+      "sha256": "1de5b7672018b956a821bc16259ea6c2172e1f7d0ae70f969452efe318e26c2b",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/formalizacion-lean/Control3.lean",
+      "bytes": 378
+    },
+    {
+      "path": "scientific/H100-3/herramientas/reproducir_adicionales.py",
+      "sha256": "0544561dc008d96138901403cbf37da7b4bc1a2a34a96248b41113296c37af32",
+      "source": "H100-3-REPRODUCIBLE.zip",
+      "source_path": "H100-3/herramientas/reproducir_adicionales.py",
+      "bytes": 4690
+    },
+    {
+      "path": "es/v0.4/DISPONIBILIDAD-DATOS-Y-CODIGO.md",
+      "sha256": "191fb4f302d20dc2c7aace59c9fbd1f51a8d4c75b7856fed050403baa97f5901",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/DISPONIBILIDAD-DATOS-Y-CODIGO.md",
+      "bytes": 2610
+    },
+    {
+      "path": "es/v0.4/HOJA-EDITORIAL-v0.4.md",
+      "sha256": "ab6cee1b5db7dda3290159f3bf72e90e92b4b3aae8eec079d3a7ea36301776be",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/HOJA-EDITORIAL-v0.4.md",
+      "bytes": 657
+    },
+    {
+      "path": "es/v0.4/LEEME.md",
+      "sha256": "11f75a9bd5fbeee9b7c15b06a1d40b09165607c5588e3016cd615098b5580e10",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/LEEME.md",
+      "bytes": 1358
+    },
+    {
+      "path": "es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md",
+      "sha256": "ea86d934c8e974d5c48b7ea17bf58c126e28536606f1a7948f33e2437a0b6c0a",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/MOSAICO-100-MANUSCRITO-v0.4.md",
+      "bytes": 67852
+    },
+    {
+      "path": "es/v0.4/PROCEDENCIA-EDITORIAL.json",
+      "sha256": "8c6f6d8e9568534c961a4b854252abf28fdc0d7e9c758c017b416192ee1b4463",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/PROCEDENCIA-EDITORIAL.json",
+      "bytes": 1441
+    },
+    {
+      "path": "es/v0.4/SHA256SUMS.txt",
+      "sha256": "659a3725952e87610a5f2f301c347197c7b0a4b1c6ce1bd5423125e39c3d1777",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/SHA256SUMS.txt",
+      "bytes": 5331
+    },
+    {
+      "path": "es/v0.4/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "sha256": "69217ca5c2182d47f77b15a0587362c33319b7c6ba68ab1d0495c130a645dc5f",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "bytes": 28583
+    },
+    {
+      "path": "es/v0.4/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "sha256": "9f64974246199f0dc1b81db50f1c3b4851041ccd2fb3129518533fd8f3fa0513",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "bytes": 15421
+    },
+    {
+      "path": "es/v0.4/apendices/S3-PUENTE-EFECTIVO.md",
+      "sha256": "8d331c41addf73e0bea7be3472384a78a752600d9d75dc148d2dd32cd6a6e21a",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S3-PUENTE-EFECTIVO.md",
+      "bytes": 19963
+    },
+    {
+      "path": "es/v0.4/apendices/S4-ROM.md",
+      "sha256": "a39cb53158be474d04743a89e2e5ff5873dd035efad86b6423ef36ca6366cfd2",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S4-ROM.md",
+      "bytes": 7352
+    },
+    {
+      "path": "es/v0.4/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "sha256": "e1f10ba270403a8e5a1c5b22e0be80e96a3930e23e05674306a92f7d03ea8c57",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "bytes": 4290
+    },
+    {
+      "path": "es/v0.4/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "sha256": "42a3f910c487663703e9722f5c7b6115472a4ac78d057a47f73c9b980409011b",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "bytes": 6274
+    },
+    {
+      "path": "es/v0.4/artefactos/MOSAICO-100-AM-v1.json",
+      "sha256": "65bfceac85ba3704e9187156cf7cbe29eb4438b2f579d13bad73451228c2770f",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/artefactos/MOSAICO-100-AM-v1.json",
+      "bytes": 258570
+    },
+    {
+      "path": "es/v0.4/artefactos/MOSAICO-100-AM.json",
+      "sha256": "e42a0180c381e8583d445768d2868532f71aee34f1d068bbf1192c20750005e5",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/artefactos/MOSAICO-100-AM.json",
+      "bytes": 273905
+    },
+    {
+      "path": "es/v0.4/artefactos/combinado-100.json",
+      "sha256": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/artefactos/combinado-100.json",
+      "bytes": 257613
+    },
+    {
+      "path": "es/v0.4/artefactos/fichas-102.json",
+      "sha256": "f7dd879d7a3d5f589ddd39e5090afffd3747c7aeeb45dc60d065fd10ffb5809c",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/artefactos/fichas-102.json",
+      "bytes": 19179
+    },
+    {
+      "path": "es/v0.4/certificados/AMAlgebra.lean",
+      "sha256": "2b239fb6cf9a4818cff00a86179909942d27b50bc5931a00ef7bd00d4e4f749c",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMAlgebra.lean",
+      "bytes": 29724
+    },
+    {
+      "path": "es/v0.4/certificados/AMCertificado.lean",
+      "sha256": "80ff97de2e2c5415804660d3a628951406f4d29d5abcc4ef9edfce32ed6b45ee",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMCertificado.lean",
+      "bytes": 328887
+    },
+    {
+      "path": "es/v0.4/certificados/AMIndice.lean",
+      "sha256": "a7d81cdaaaa4c442f213e6e71582c791bceafcd86e208fe19f4f0f6394128300",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMIndice.lean",
+      "bytes": 1130
+    },
+    {
+      "path": "es/v0.4/certificados/AMLiteral.lean",
+      "sha256": "0b353ab4120e8139334fb693b69085b27107d23f47c68d49f762f8d40965ff2f",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMLiteral.lean",
+      "bytes": 4619
+    },
+    {
+      "path": "es/v0.4/certificados/AMSignos.lean",
+      "sha256": "1f804836cc3e93ed1bd125ddd3943202b22deaa532e6bbe1d6a54d0d046e6729",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMSignos.lean",
+      "bytes": 15242
+    },
+    {
+      "path": "es/v0.4/certificados/AMVerificadorV1.lean",
+      "sha256": "8cedc8ed650be886356aa6cf00cfb07344bf22b8c070ac7ad76ccca5e813a9e1",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/AMVerificadorV1.lean",
+      "bytes": 4805
+    },
+    {
+      "path": "es/v0.4/certificados/Certificado100.lean",
+      "sha256": "6a58e9d4768eb9d1d0ea1c76f183ec0547f1411f63405b4cf3819c17c5531afa",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/Certificado100.lean",
+      "bytes": 1239
+    },
+    {
+      "path": "es/v0.4/certificados/ComposicionV1Claude.lean",
+      "sha256": "cff8fbbba949450f530c85511a552c998f4a124f9a29e1845e7032a2afc08fb1",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/ComposicionV1Claude.lean",
+      "bytes": 35245
+    },
+    {
+      "path": "es/v0.4/certificados/ExtremoA.lean",
+      "sha256": "028255bf7f916b8857f4816857f71c3c43823faf72b73918213424d43636ef99",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/ExtremoA.lean",
+      "bytes": 3274
+    },
+    {
+      "path": "es/v0.4/certificados/Fuente.lean",
+      "sha256": "3bf84df41efbc98f55ef1c60863f4b3b112cd248ac724f4f69279719421beeb9",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/Fuente.lean",
+      "bytes": 3292
+    },
+    {
+      "path": "es/v0.4/certificados/Puente24.lean",
+      "sha256": "ed653c47d1f87a77f88769b61607ae0c3ad0ac9f8c60d4d2e9262d22ac9ced58",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/Puente24.lean",
+      "bytes": 13435
+    },
+    {
+      "path": "es/v0.4/certificados/PuenteAM.lean",
+      "sha256": "ef9661caec4feb37901d34f693fbbb9065c7abb0a4e14de87dcd1dffdf768db9",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/certificados/PuenteAM.lean",
+      "bytes": 1013
+    },
+    {
+      "path": "es/v0.4/material-tecnico/ComposicionV1Claude.salida.txt",
+      "sha256": "0ea1b411418a7c4318b915a65f2e23183d59cd6d7668e10c34bfb8fa61186ca6",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/ComposicionV1Claude.salida.txt",
+      "bytes": 176
+    },
+    {
+      "path": "es/v0.4/material-tecnico/REGISTRO-COMPOSICION-V1.md",
+      "sha256": "2241042c48d3ce9f0a643da94033fc34ef1d3edbb02cfbb9da160ff66e232b7d",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/REGISTRO-COMPOSICION-V1.md",
+      "bytes": 2050
+    },
+    {
+      "path": "es/v0.4/material-tecnico/REPRODUCIR-AM-V1.md",
+      "sha256": "b09713b131ef0f22500773de6db2d95873a09f41de98c802d5b64eacca92e7d6",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/REPRODUCIR-AM-V1.md",
+      "bytes": 3132
+    },
+    {
+      "path": "es/v0.4/material-tecnico/RESULTADOS-VALIDACION.json",
+      "sha256": "a29d70b5eb7ea5f1885130532875a6d52838d343ed9ddb670fb5b90e2b51c739",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/RESULTADOS-VALIDACION.json",
+      "bytes": 477
+    },
+    {
+      "path": "es/v0.4/material-tecnico/probar_validacion.py",
+      "sha256": "a4e3edcd0be5500ae4107948082c232ef0ee2a809399e555a1eae8904c24e5c8",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/probar_validacion.py",
+      "bytes": 3105
+    },
+    {
+      "path": "es/v0.4/material-tecnico/reproducir_am_v1.py",
+      "sha256": "3a2318a5cd0bb119c3b612b1e8e8d626662e8c863b77b6edc73fd4838a919721",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/reproducir_am_v1.py",
+      "bytes": 3702
+    },
+    {
+      "path": "es/v0.4/material-tecnico/validar_replica.py",
+      "sha256": "6486f9478d58face05d4552bd85b9ed4a1ec498e8eec6cb3403c1187f4045d8c",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/material-tecnico/validar_replica.py",
+      "bytes": 3068
+    },
+    {
+      "path": "es/v0.4/revision/CLAUDE-EVIDENCIAS-COMPLETAS.zip",
+      "sha256": "fa056d094503c9f5699fb125a81fac497070f585bd35cca7059e525cb5201666",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/CLAUDE-EVIDENCIAS-COMPLETAS.zip",
+      "bytes": 893649
+    },
+    {
+      "path": "es/v0.4/revision/COMPROBACIONES-MATEMATICAS.py",
+      "sha256": "9ba2277442a965083d64be6bae53ea4ef82b4ec84853f5071a9fc9110e66a802",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/COMPROBACIONES-MATEMATICAS.py",
+      "bytes": 2287
+    },
+    {
+      "path": "es/v0.4/revision/ComposicionV1Claude.salida.txt",
+      "sha256": "0ea1b411418a7c4318b915a65f2e23183d59cd6d7668e10c34bfb8fa61186ca6",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/ComposicionV1Claude.salida.txt",
+      "bytes": 176
+    },
+    {
+      "path": "es/v0.4/revision/DIFF-MANUSCRITO-v01-v02.patch",
+      "sha256": "8bcd2ff770589c8413a7d64cec756851e3676e4eb16ed774c726d32ea2261952",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/DIFF-MANUSCRITO-v01-v02.patch",
+      "bytes": 13589
+    },
+    {
+      "path": "es/v0.4/revision/DIFF-v02-v03.patch",
+      "sha256": "f9b263be615a7bab7a90f89cf099f7df90bb5d4a89fa4c4752acca868dd1409e",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/DIFF-v02-v03.patch",
+      "bytes": 16422
+    },
+    {
+      "path": "es/v0.4/revision/DIFF-v03-v04.patch",
+      "sha256": "ea73efcf0d836fb39a045ce388ca0d1433815c87e38e869f02ad24f5362a42e6",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/DIFF-v03-v04.patch",
+      "bytes": 12897
+    },
+    {
+      "path": "es/v0.4/revision/INCIDENCIAS-v0.2.md",
+      "sha256": "5d726a73b36fb6b82c2d79ec6257739ad14fc531c34b1e63f6feaca62bea082f",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/INCIDENCIAS-v0.2.md",
+      "bytes": 6171
+    },
+    {
+      "path": "es/v0.4/revision/RECOMPILACION-PENDIENTE.md",
+      "sha256": "cdc0a8841aa73dd3d6d3c8db422636eb9fe65a95fd0b9db5ea701ddfdf7ba459",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/RECOMPILACION-PENDIENTE.md",
+      "bytes": 1591
+    },
+    {
+      "path": "es/v0.4/revision/REFERENCIAS-VERIFICADAS.md",
+      "sha256": "b9cf6105fe8aae9fa657179cb0daaf7cfbbab316b3043939b1808dc4c8b85fa3",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/REFERENCIAS-VERIFICADAS.md",
+      "bytes": 2032
+    },
+    {
+      "path": "es/v0.4/revision/REGISTRO-COMPOSICION-V1.md",
+      "sha256": "2241042c48d3ce9f0a643da94033fc34ef1d3edbb02cfbb9da160ff66e232b7d",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/REGISTRO-COMPOSICION-V1.md",
+      "bytes": 2050
+    },
+    {
+      "path": "es/v0.4/revision/REPRODUCIR-AM-V1.md",
+      "sha256": "ca87e4e95e1fe9d172bb2d4cdc19074084105925ca2945823f32eeeb6b1efc9a",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/REPRODUCIR-AM-V1.md",
+      "bytes": 2608
+    },
+    {
+      "path": "es/v0.4/revision/RESPUESTA-CLAUDE-v0.3.md",
+      "sha256": "3bb6e6b8a940ff83c1ec5925e41bfa794755ef35179dc560b384a40867d2f1ae",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/RESPUESTA-CLAUDE-v0.3.md",
+      "bytes": 4512
+    },
+    {
+      "path": "es/v0.4/revision/RESPUESTA-CRITICA-v0.4.md",
+      "sha256": "71bedfc4089323e5713faf04053385e7b30bb49db4e64c46d9a801cd0a6fc4b1",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/RESPUESTA-CRITICA-v0.4.md",
+      "bytes": 2979
+    },
+    {
+      "path": "es/v0.4/revision/RESULTADOS-MATEMATICOS.json",
+      "sha256": "f8a93bffa45db019c8115c0411b46c44177c24e00795f3099c4d426d0152e614",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/RESULTADOS-MATEMATICOS.json",
+      "bytes": 330
+    },
+    {
+      "path": "es/v0.4/revision/REVISION-CLAUDE-MOSAICO-100-v0.2.md",
+      "sha256": "73236f1e87715e054f79572b7505c2cb5ab708f4f19c6cbc544cbe6cd82c4784",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/REVISION-CLAUDE-MOSAICO-100-v0.2.md",
+      "bytes": 23856
+    },
+    {
+      "path": "es/v0.4/revision/REVISION-CRITICA-CLAUDE-v0.3.md",
+      "sha256": "a46d3aeb503886347a164a4a1c84545ae84f7faae96344a966f3f844e61957a1",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/REVISION-CRITICA-CLAUDE-v0.3.md",
+      "bytes": 15244
+    },
+    {
+      "path": "es/v0.4/revision/VALIDACION-v0.3.json",
+      "sha256": "13e8d5a26b3457301d53b215986bb0a98992bd7124e81235b0f619d6079513af",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/VALIDACION-v0.3.json",
+      "bytes": 405
+    },
+    {
+      "path": "es/v0.4/revision/VALIDACION-v0.4.json",
+      "sha256": "7fa2cbbffe57b55af9f225c1a733edb400833ffd7d64a16ee803ccc16792b4c1",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/VALIDACION-v0.4.json",
+      "bytes": 119
+    },
+    {
+      "path": "es/v0.4/revision/reproducir_am_v1.py",
+      "sha256": "10537f5fff920e8311b8addceab8694153db59741a23bc1a408137c2f0be4fff",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/revision/reproducir_am_v1.py",
+      "bytes": 4254
+    },
+    {
+      "path": "es/v0.4/verificar_manuscrito.py",
+      "sha256": "a04ff7bcd40417af007b67a89b6fc1815f4fdf9f5fa2bdd18ddcbc051dd8f210",
+      "source": "MOSAICO-100-MANUSCRITO-v0.4-PAQUETE.zip",
+      "source_path": "manuscrito-h100-v0.4/verificar_manuscrito.py",
+      "bytes": 3920
+    },
+    {
+      "path": "en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "sha256": "fb301abd26d51a94a7af447f96ee8bcce3d530a1f4d4a6b18c0648145ece4422",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "bytes": 65749
+    },
+    {
+      "path": "en/v0.2/README-TRANSLATION.md",
+      "sha256": "eb48a789e36d7114f7b2886362f358e4110c1832a690de6b2d6323a48ec905fd",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/README-TRANSLATION.md",
+      "bytes": 5000
+    },
+    {
+      "path": "en/v0.2/REVISION-BILINGUE-en-v0.2.md",
+      "sha256": "d2c2f607eec6fb313ae209d27868d70dd7bec185560af05f2d4036edd8f9f9df",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/REVISION-BILINGUE-en-v0.2.md",
+      "bytes": 4931
+    },
+    {
+      "path": "en/v0.2/SHA256SUMS.txt",
+      "sha256": "7fba806e0c8a5525572c2e4952abfaa8e73c9d0c59427a0898bb7d60c7ca5e86",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/SHA256SUMS.txt",
+      "bytes": 1055
+    },
+    {
+      "path": "en/v0.2/TRANSLATION-CHECKS.json",
+      "sha256": "077ab767963c2eb97c11311d0f6305561bd3c0125e6e0f6ff52e42ed6c09bf61",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/TRANSLATION-CHECKS.json",
+      "bytes": 7220
+    },
+    {
+      "path": "en/v0.2/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "sha256": "209ddf15e3661c8008baaa5a30c7edc3a4f788c74b5b4e816353dac8735e106e",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "bytes": 26548
+    },
+    {
+      "path": "en/v0.2/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "sha256": "a336379631a87afe077a4d9b7d1d8bfc3ed75cd9aa062395c26f2c861d018793",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "bytes": 14922
+    },
+    {
+      "path": "en/v0.2/apendices/S3-PUENTE-EFECTIVO.md",
+      "sha256": "394eb2f2d89fbd2a9e1d7302e4ae973c7716b0a20f473aab8030d782c2906356",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S3-PUENTE-EFECTIVO.md",
+      "bytes": 17865
+    },
+    {
+      "path": "en/v0.2/apendices/S4-ROM.md",
+      "sha256": "2083536cd3d442c559214b8d23cb5e21b6b698ed04727545558c7caec4340871",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S4-ROM.md",
+      "bytes": 7451
+    },
+    {
+      "path": "en/v0.2/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "sha256": "2d9e0576bcfa1583b3fd2a6b98e8ccbf81bb7264432c285b0d3e8c7fc386fa57",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "bytes": 4041
+    },
+    {
+      "path": "en/v0.2/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "sha256": "a5c6161e2346290989bf9f0f5a5139f139d4443be0fb5c21a82110baa9c865b4",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "bytes": 6019
+    },
+    {
+      "path": "en/v0.2/check_translation.py",
+      "sha256": "d271b181a3fb7539042926d8fcc911a9f826a9f76b0c343b1199148ea2ad4f16",
+      "source": "MOSAICO-100-EN-v0.2-LECTURA.zip",
+      "source_path": "en/v0.2/check_translation.py",
+      "bytes": 3839
+    }
+  ]
+}

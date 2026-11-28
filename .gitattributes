@@ -1,0 +1,2 @@
+# Preserve sealed source bytes, including historical CRLF files, on every platform.
+* -text

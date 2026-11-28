@@ -1,0 +1,11 @@
+{
+  "version": "0.3",
+  "json_y_11_fuentes_anteriores_identicos": true,
+  "fuente_Claude_literal": true,
+  "apendices_A_D_conservados": true,
+  "sintaxis_python_verificada": true,
+  "ayuda_lanzador_verificada": true,
+  "Lean_ejecutado_en_edicion": false,
+  "compilacion_externa": "Claude, registros recibidos Lean 4.36.0",
+  "limite": "El lanzador nuevo no fue ejecutado hasta compilar en este entorno"
+}

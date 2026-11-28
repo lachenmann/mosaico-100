@@ -1,0 +1,41 @@
+{
+  "circuitos/universal.json.gz": {
+    "lee": [
+      "Circuito",
+      "PrefijoRef",
+      "H2Carga"
+    ],
+    "sha256": "aea807ac954ac59da4fdc21c7fd51b7986f709dad54eb74da507be754cba3a8b"
+  },
+  "circuitos/testigos-universal.json.gz": {
+    "lee": [
+      "Circuito",
+      "H2Carga"
+    ],
+    "sha256": "72cac362101ca78dd8e9a9adeac3a4fd96759805c5a6aacfb76e5f4807bc155c"
+  },
+  "H100-2/agentes/C/shr.json.gz": {
+    "lee": [
+      "H2Candidato"
+    ],
+    "sha256": "18d0a518adb05a1be6af7ff6a4f1ad49646eb313fe8320e99cb2675219e2af1a"
+  },
+  "H100-2/circuitos/mosaico-pell-conjunto.json": {
+    "lee": [
+      "MosaicoLiteral en Mosaico162"
+    ],
+    "sha256": "2a575cc6a6424fd494264c81fa515726536c871ef36b2f59fd48d9e290b8d474"
+  },
+  "H100-2/circuitos/mosaico-pell-conjunto-testigos.json": {
+    "lee": [
+      "MosaicoLiteral en Mosaico162"
+    ],
+    "sha256": "95c195049e96d073061b5aaad53d042d194d47c63c00dba707d1025659b52993"
+  },
+  "H100-2/experimentos/mosaico-pell-conjunto-cotejo.json": {
+    "lee": [
+      "MosaicoLiteral en Mosaico162"
+    ],
+    "sha256": "e97c17f656dbf9269d8b00bd96d39b0c90c98191ab54e298720af6ab59fd3205"
+  }
+}

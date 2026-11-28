@@ -1,0 +1,1773 @@
+{
+  "A21Base": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Base.lean",
+    "sha256": "a641ecbdc99a6d8d7b4db4268ea354f6860cb38009df89fc2c5ebd45591f40f2",
+    "importa": [
+      "BancosIniciales",
+      "H2Banco40"
+    ]
+  },
+  "A21Foco": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Foco.lean",
+    "sha256": "c1d1baeee711732b59d3b54ea03b41c918441653cb100b17530418b84e89822a",
+    "importa": [
+      "A21Base"
+    ]
+  },
+  "A21Historia": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Historia.lean",
+    "sha256": "c835945b5aac9564d5e0e5b1d6b4123c005671acf25fb18555e296229bc44a92",
+    "importa": [
+      "A21Paso",
+      "MaquinaSimulacion"
+    ]
+  },
+  "A21Marcas": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Marcas.lean",
+    "sha256": "48b9b88901835713d54b2cdb73129f00d3bd1f0c9e5d6f3d717310cbb17028ce",
+    "importa": [
+      "A21Historia"
+    ]
+  },
+  "A21Paso": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Paso.lean",
+    "sha256": "26f6787da128ac93e50d95f86f51633d557fc266886f3454b35e04519955b589",
+    "importa": [
+      "A21Foco"
+    ]
+  },
+  "A21Techo": {
+    "fuente": "H100-2.1/formalizacion-lean/A21Techo.lean",
+    "sha256": "5cf947a0147f4ceecf78462d7ca232b09d313738f95afdf18302f99f65cc3733",
+    "importa": [
+      "A21Base",
+      "REGDigitos"
+    ]
+  },
+  "A2Bits": {
+    "fuente": "H100-2/agentes/A/A2Bits.lean",
+    "sha256": "eb077e52e677bcbf19da6d242eae2ce370ad877169d513d5b08b69b960e36268",
+    "importa": [
+      "EXP01"
+    ]
+  },
+  "A2Campos": {
+    "fuente": "H100-2/agentes/A/A2Campos.lean",
+    "sha256": "2937d4c736c78632c6315c1a01a1aef1510522f46253d2f5dc9630ef548f7542",
+    "importa": [
+      "REGDigitos"
+    ]
+  },
+  "A2Transporte": {
+    "fuente": "H100-2/agentes/A/A2Transporte.lean",
+    "sha256": "26b3fd268eb9a0b7bc8390b11ad112cfd998118840290b24b3e1f13a644e8966",
+    "importa": [
+      "REGDigitos"
+    ]
+  },
+  "Ajuste117": {
+    "fuente": "H100-2.2/continuacion-119/fisico/Ajuste117.lean",
+    "sha256": "56d6eba6ce74d642c5d26b322c750bd483c59588d5995c45be7cb9154279da57",
+    "importa": [
+      "Eqs117"
+    ]
+  },
+  "Anchos104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Anchos104.lean",
+    "sha256": "a98eaf40fbaf0e3f3bba77f3b06c35cfc10649defd1f319e8dcfc05ef6c8d28e",
+    "importa": [
+      "A21Paso"
+    ]
+  },
+  "Anexa23": {
+    "fuente": "H100-2.3/via-a/Anexa23.lean",
+    "sha256": "ceadea58c956de08723e6c4ab9c92d695cf9cf631d038f3f25585625aaf08b66",
+    "importa": [
+      "Semilla23"
+    ]
+  },
+  "Aristas": {
+    "fuente": "H100-1.2/formalizacion-lean/Aristas.lean",
+    "sha256": "7ed230c9f8cdf8c37fd144192a1906c2b4e9d58bd9d38f0c558cb10001a1c8d4",
+    "importa": [
+      "Interprete",
+      "Trayectoria"
+    ]
+  },
+  "AristasBordes": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasBordes.lean",
+    "sha256": "dabd99042a58ed7f8036004403e3aa75ddaac0a76331c7b6395c9ec7faa4fa0b",
+    "importa": [
+      "AristasCamino"
+    ]
+  },
+  "AristasCamino": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasCamino.lean",
+    "sha256": "48e81da714b6fdae28ddaea014a75bc5fdf35710f806eb83e9d9913e2bf9e9cc",
+    "importa": [
+      "Aristas",
+      "REGSublistas"
+    ]
+  },
+  "AristasDesdeJSON": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasDesdeJSON.lean",
+    "sha256": "361a6d8052678f2f05646a90040fb0431d0f504c06edb2075b6b85b2cafba1f1",
+    "importa": [
+      "AristasExtremos",
+      "PrefijoEnlace"
+    ]
+  },
+  "AristasExtremos": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasExtremos.lean",
+    "sha256": "fd4c2a8dd899889701ca11ae96b12bc689e26c5097b6ed91a84b82a9e9f44b6f",
+    "importa": [
+      "AristasLectura",
+      "CircuitoCalendario",
+      "Corte",
+      "PrefijoBandas"
+    ]
+  },
+  "AristasLectura": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasLectura.lean",
+    "sha256": "883263cc041783cafb53af204e2f28133187bb1b50f0cc0c208065192a4157a9",
+    "importa": [
+      "AristasBordes",
+      "PrefijoBase"
+    ]
+  },
+  "AristasMascaras": {
+    "fuente": "H100-1.2/formalizacion-lean/AristasMascaras.lean",
+    "sha256": "867cfdd86eb3bbc81c20882fb3f09e728aa55e706e4d321a8bb621cfeec23097",
+    "importa": [
+      "AristasCamino"
+    ]
+  },
+  "Arma104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Arma104.lean",
+    "sha256": "070a111558080e766a0bf4ac77f1f3a18625a3ea52eb4e7997360cd245c29ba7",
+    "importa": [
+      "D22Campo",
+      "Geometria104"
+    ]
+  },
+  "B21Bloques": {
+    "fuente": "H100-2.1/formalizacion-lean/B21Bloques.lean",
+    "sha256": "e8f7eccb5408046db2fc7b9b5410eff1f0a2fd9d2508316bffb3fefc5000e3b8",
+    "importa": [
+      "B21Geometria",
+      "REGDigitos"
+    ]
+  },
+  "B21Geometria": {
+    "fuente": "H100-2.1/formalizacion-lean/B21Geometria.lean",
+    "sha256": "f04b3d531f5674e8de3af4f44b9f4e56db93c684b8b4719e4552e8177f3a8cc2",
+    "importa": [
+      "E21Modelo",
+      "Marco"
+    ]
+  },
+  "B21Puente": {
+    "fuente": "H100-2.1/formalizacion-lean/B21Puente.lean",
+    "sha256": "4b046ee99c1cc37751a60afd50bba3807ad3142bdb95d6bbcc9d3e41836bf5ad",
+    "importa": [
+      "B21Bloques",
+      "C21Fisico"
+    ]
+  },
+  "B22Ahorros": {
+    "fuente": "H100-2.2/agentes/B/B22Ahorros.lean",
+    "sha256": "f15e91f04629328be28b5569684b876a071598b84a25ac77951b6d9dcb34b59e",
+    "importa": [
+      "B22LiteralNuevo"
+    ]
+  },
+  "B22Desempate": {
+    "fuente": "H100-2.2/agentes/B/B22Desempate.lean",
+    "sha256": "18476e384677fecb8fa9336af7f3df147c249aff5ea03c141d82af28e0e45263",
+    "importa": [
+      "B22Ahorros"
+    ]
+  },
+  "B22Guarda": {
+    "fuente": "H100-2.2/agentes/B/B22Guarda.lean",
+    "sha256": "c2180cfadf9a02ac136355d458567c003dd4a3506b5dd570f38ad90483e83b84",
+    "importa": [
+      "B22Puerto"
+    ]
+  },
+  "B22Indices": {
+    "fuente": "H100-2.2/agentes/B/B22Indices.lean",
+    "sha256": "b4827c55aaebeb50ef0d4c8ed21e8d08e0a243f41d98a248ae6a26fa0e8a8931",
+    "importa": [
+      "B2Nucleo"
+    ]
+  },
+  "B22Literal32": {
+    "fuente": "H100-2.2/agentes/B/B22Literal32.lean",
+    "sha256": "a0b9e5faa0c0ef7ac19529b73de0f28cd59c0fd0f5920b6fde0031eeffddcb9e",
+    "importa": [
+      "B22Puerto"
+    ]
+  },
+  "B22LiteralNuevo": {
+    "fuente": "H100-2.2/agentes/B/B22LiteralNuevo.lean",
+    "sha256": "892fd8e2aadb726d9fecbdbe86b29ca5cd2f1725e93c4c4de50b34d0a0e4ac04",
+    "importa": [
+      "B22Literal32",
+      "B22Nuevo"
+    ]
+  },
+  "B22Nuevo": {
+    "fuente": "H100-2.2/agentes/B/B22Nuevo.lean",
+    "sha256": "c7311a30db44ed4d2ad565e084efcc2276d221dc4dbf89f0036dbe9195d5286d",
+    "importa": [
+      "B22Guarda",
+      "Calendario22"
+    ]
+  },
+  "B22Puerto": {
+    "fuente": "H100-2.2/agentes/B/B22Puerto.lean",
+    "sha256": "26cd9f0740b753da93e9ab9a69a1eb83178dbe43b0ae04af53d5125452821a11",
+    "importa": [
+      "B22Residuos"
+    ]
+  },
+  "B22Quinto": {
+    "fuente": "H100-2.2/agentes/B/B22Quinto.lean",
+    "sha256": "c304f35afb4eb87f25f68dee4d1cdff2d95664174dd02abb22122c58c4d50a6d",
+    "importa": [
+      "B22Desempate"
+    ]
+  },
+  "B22Residuos": {
+    "fuente": "H100-2.2/agentes/B/B22Residuos.lean",
+    "sha256": "2c1d09c3c905bfce1d54cab32978337b9fbe3654d961a61441d63fd0957c206e",
+    "importa": [
+      "B22Indices"
+    ]
+  },
+  "B2Corte": {
+    "fuente": "H100-2/agentes/B/B2Corte.lean",
+    "sha256": "f54d4703e348c34c6d8ea6ecee22d2cc010eb57d88d64c0f42f32e8856befe24",
+    "importa": [
+      "B2Pell",
+      "EXP01"
+    ]
+  },
+  "B2Literal": {
+    "fuente": "H100-2/agentes/B/B2Literal.lean",
+    "sha256": "adecfd14d6b0a7bbbd82bbe38275ac5835383323038b374cd074c09ed7616bfb",
+    "importa": [
+      "B2Nucleo"
+    ]
+  },
+  "B2Nucleo": {
+    "fuente": "H100-2/agentes/B/B2Nucleo.lean",
+    "sha256": "b19c72cf06f3c22a37a04c4c84c9018d70f75da2c8cc69de5a8deeed744ae990",
+    "importa": [
+      "B2Corte"
+    ]
+  },
+  "B2Pell": {
+    "fuente": "H100-2/agentes/B/B2Pell.lean",
+    "sha256": "39bc7b19b9900ccfe9deb6cadd1fc7db7181c916e9c39d429bd5e431f24996f6",
+    "importa": [
+      "B4"
+    ]
+  },
+  "B4": {
+    "fuente": "H100-1.1/formalizacion-lean/B4.lean",
+    "sha256": "0ca7cd8ed8d3abd2ff38e088d5722b89b9fcb94dc22401ca630460bf1f568cc4",
+    "importa": []
+  },
+  "B4DAG": {
+    "fuente": "H100-1.1/formalizacion-lean/B4DAG.lean",
+    "sha256": "7c32910854243fcdee6db3f7b8629422b715f2289fa3f2bfe8a31fccd36001d8",
+    "importa": [
+      "B4"
+    ]
+  },
+  "Balance": {
+    "fuente": "H100-1.1/formalizacion-lean/Balance.lean",
+    "sha256": "003d02ccc8f1f977d7e1bdb6a9868b20d532d8e7184d91aa0f58828fb0d0fef5",
+    "importa": []
+  },
+  "BancosIniciales": {
+    "fuente": "H100-1.2/formalizacion-lean/BancosIniciales.lean",
+    "sha256": "26d053d55c373448f521540aa64d17613389ecf5e47b3d67d12ed9faea8b80c5",
+    "importa": [
+      "Aristas",
+      "MaquinaBanco"
+    ]
+  },
+  "Bloques": {
+    "fuente": "H100-1.1/formalizacion-lean/Bloques.lean",
+    "sha256": "0e6cb7134958b33a26f5d4dde4ce25c5e1a44ab09a225067fcd17f3093bcbbf0",
+    "importa": []
+  },
+  "C21Bordes": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Bordes.lean",
+    "sha256": "2f73f826d77439f30672c35c524cb7b474ec15f30b9c065201f312713f8448be",
+    "importa": [
+      "C21Observacion",
+      "C21Seleccion"
+    ]
+  },
+  "C21Fisico": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Fisico.lean",
+    "sha256": "f151cc5c9fb36c24b1fffcf22f373c5e6a879c3b242b60f7d9b26c412ff810ef",
+    "importa": [
+      "C21Mosaico",
+      "C21PuertosConstantes"
+    ]
+  },
+  "C21Mosaico": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Mosaico.lean",
+    "sha256": "919de148df938d82878242b49fa318c7a7ce6a738856a7bb61d8c1fabeaf8220",
+    "importa": [
+      "C21Bordes"
+    ]
+  },
+  "C21Observacion": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Observacion.lean",
+    "sha256": "3928079a84df8b3f4e82d3d96c3c231f9c8e68cc15f9c63deb800649af3e3488",
+    "importa": [
+      "C21Producto"
+    ]
+  },
+  "C21Producto": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Producto.lean",
+    "sha256": "ff4a16419e7e57e8265e4b79c602e11e841bef9488e1786d0e1011ca3db4c1e6",
+    "importa": [
+      "A2Bits",
+      "A2Campos",
+      "H2Banco40"
+    ]
+  },
+  "C21PuertosConstantes": {
+    "fuente": "H100-2.1/formalizacion-lean/C21PuertosConstantes.lean",
+    "sha256": "8d25e90a80dde334ed790749799d4a0d8110fe277414052c6a79e9377f036c03",
+    "importa": [
+      "Constantes21",
+      "E21Modelo"
+    ]
+  },
+  "C21Seleccion": {
+    "fuente": "H100-2.1/formalizacion-lean/C21Seleccion.lean",
+    "sha256": "2ef6545aed825db9721642a2b9f821a57ba6c157e08fafd20cba51c57027bb18",
+    "importa": [
+      "C21Producto"
+    ]
+  },
+  "C22Banco": {
+    "fuente": "H100-2.2/agentes/C/C22Banco.lean",
+    "sha256": "d8c9862345fdff16fe7faf0d2321bd304e480dfa5145b028747cf33c42c49eb7",
+    "importa": [
+      "H2Banco40"
+    ]
+  },
+  "C22Campos": {
+    "fuente": "H100-2.2/agentes/C/C22Campos.lean",
+    "sha256": "d86188a867e2345bf300d309a594e737eee768af08287017ddddbd317e294178",
+    "importa": [
+      "C21Bordes",
+      "C22Prefijo"
+    ]
+  },
+  "C22Celdas": {
+    "fuente": "H100-2.2/agentes/C/C22Celdas.lean",
+    "sha256": "d4a6aab7e9d36ee09e60b18aa4dcf72b7d3d967e2902a0c9bf9076f0edeaee8a",
+    "importa": [
+      "C22Campos"
+    ]
+  },
+  "C22Construye": {
+    "fuente": "H100-2.2/agentes/C/C22Construye.lean",
+    "sha256": "2d993b3ebd525b7f96a268e2bbd3b48d1b7f9fea9d9af06321e0081aa5e6d160",
+    "importa": [
+      "C22Fisico"
+    ]
+  },
+  "C22Filas": {
+    "fuente": "H100-2.2/agentes/C/C22Filas.lean",
+    "sha256": "746e860b9f1ec40d4e8caa187bcf41d5db2c465cede7c155141e3ab01ccabf13",
+    "importa": [
+      "C22Banco",
+      "C22Prefijo",
+      "Lineas21"
+    ]
+  },
+  "C22Fisico": {
+    "fuente": "H100-2.2/agentes/C/C22Fisico.lean",
+    "sha256": "50baa32e01e168c739b72953fa7d937a33cf2d8e08d4fdc3f828c1445d7facdb",
+    "importa": [
+      "C21Fisico",
+      "C22Celdas"
+    ]
+  },
+  "C22Foco": {
+    "fuente": "H100-2.2/agentes/C/C22Foco.lean",
+    "sha256": "36aea5c5a299a733ac8c00d0fdb8cde66ee90a3c9de113bafcbf18aec47191e8",
+    "importa": [
+      "A21Foco",
+      "C22Banco"
+    ]
+  },
+  "C22Geometria": {
+    "fuente": "H100-2.2/agentes/C/C22Geometria.lean",
+    "sha256": "b5c8516abbf681ce261ee2be14754a9311122f3661bfaf4a48e7f56c2a6cee27",
+    "importa": [
+      "Marco"
+    ]
+  },
+  "C22Historia": {
+    "fuente": "H100-2.2/agentes/C/C22Historia.lean",
+    "sha256": "d4225f34378ec0c4afacbc0b2ebe3d8677aa2cb737a3aa548c0eca2c6d93fcf1",
+    "importa": [
+      "A21Historia",
+      "C22Filas",
+      "C22Paso",
+      "C22Techo"
+    ]
+  },
+  "C22Paso": {
+    "fuente": "H100-2.2/agentes/C/C22Paso.lean",
+    "sha256": "3184bc136777617707f5634840fd441fc1118db3d56a8772f17bf982de3693df",
+    "importa": [
+      "A21Paso",
+      "C22Foco"
+    ]
+  },
+  "C22Prefijo": {
+    "fuente": "H100-2.2/agentes/C/C22Prefijo.lean",
+    "sha256": "b570740d17b5146d6bfc8c4660ba90aa4f783066671582b6e0bc5bfefd066deb",
+    "importa": [
+      "H2FilaBits"
+    ]
+  },
+  "C22Techo": {
+    "fuente": "H100-2.2/agentes/C/C22Techo.lean",
+    "sha256": "10d8e53f8a85f01c213e054bdd2ed74a935df60a485c2f2206aed04ec94c01b7",
+    "importa": [
+      "A21Techo",
+      "Entrada21"
+    ]
+  },
+  "C22TechoLectura": {
+    "fuente": "H100-2.2/agentes/C/C22TechoLectura.lean",
+    "sha256": "68975067e084b622927246a2dd97e0fb1c88142e70f7e9fd92cdfc615ce5a6fb",
+    "importa": [
+      "C22Techo",
+      "H2Operacion"
+    ]
+  },
+  "CabPre104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/CabPre104.lean",
+    "sha256": "5782ec83146297da2302382d38cca2f9dbe2d84dc45cef531d5b70bf319c3f66",
+    "importa": [
+      "Filas104"
+    ]
+  },
+  "Calendario": {
+    "fuente": "H100-1.1/formalizacion-lean/Calendario.lean",
+    "sha256": "ea77938405f36188fc7d1eeb956212de4de3ac27690952117707a844b2e1071c",
+    "importa": []
+  },
+  "Calendario22": {
+    "fuente": "H100-2.2/formalizacion-lean/Calendario22.lean",
+    "sha256": "f564e0391427a93ef0f6a0001db89cd3ea94f7210c8205d3b80bb7221c3c98e7",
+    "importa": [
+      "B4",
+      "Marco"
+    ]
+  },
+  "Campos104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Campos104.lean",
+    "sha256": "58c1a67e47170cd4dbce842468e2d6429cfc62aa3566a2ddacda24ae6bbe68cb",
+    "importa": [
+      "C22Campos",
+      "H2Fichas"
+    ]
+  },
+  "Campos23": {
+    "fuente": "H100-2.3/direccion/Campos23.lean",
+    "sha256": "0e0ddf8d243250ae699af40ff3eceecaa881544c73dd8159ee302ad8274d46ec",
+    "importa": [
+      "C22Campos",
+      "H2Fichas"
+    ]
+  },
+  "CargaDato23": {
+    "fuente": "H100-2.3/via-a/CargaDato23.lean",
+    "sha256": "3c36d4ab3093153af573d68c1e9b1996dd6e41664831e79830763815547c22d0",
+    "importa": [
+      "Campos23",
+      "DatosSem23",
+      "Entrada104",
+      "Residuo23"
+    ]
+  },
+  "CargaPos104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/CargaPos104.lean",
+    "sha256": "f90f3127baf3d5ce6f5929d73e900991c2c921f9b3b9de5f0c8bdcb848ac7aa7",
+    "importa": [
+      "D22Entrada",
+      "Entrada104"
+    ]
+  },
+  "CarreraPasadas": {
+    "fuente": "H100-1.2/formalizacion-lean/CarreraPasadas.lean",
+    "sha256": "aeb8b31e91966b1baed4790fa34471f45aa2c4a93a35f75bfacaa38e6a8f056f",
+    "importa": [
+      "MaquinaLista"
+    ]
+  },
+  "CarreraPrograma": {
+    "fuente": "H100-1.2/formalizacion-lean/CarreraPrograma.lean",
+    "sha256": "d187e9d978b9fdf9b04bdb2c00d87929fa96cb4b38d6e7e006a46379549a2ce3",
+    "importa": [
+      "Fuente"
+    ]
+  },
+  "Celdas104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Celdas104.lean",
+    "sha256": "dcb37cb188509ea0be0081dd1dd7a76366d36a7806f4de294167bbcbe659df3c",
+    "importa": [
+      "Campos104"
+    ]
+  },
+  "Celdas23": {
+    "fuente": "H100-2.3/direccion/Celdas23.lean",
+    "sha256": "f6a47856ea27776f558d21a89a6a28d8d32103d73f1f7445380e0b49da21b79b",
+    "importa": [
+      "Campos23"
+    ]
+  },
+  "Certificado100": {
+    "fuente": "H100-2.3/direccion/Certificado100.lean",
+    "sha256": "6a58e9d4768eb9d1d0ea1c76f183ec0547f1411f63405b4cf3819c17c5531afa",
+    "importa": [
+      "CompletaSem23",
+      "Emision23",
+      "LecturaSem23",
+      "ModeloFis100"
+    ]
+  },
+  "Certificado117": {
+    "fuente": "H100-2.2/continuacion-119/fisico/Certificado117.lean",
+    "sha256": "c813971d29dc5ce15a81996c2c822ce4bbfcf3db01b29a1606b8176015214ccd",
+    "importa": [
+      "Certificado22",
+      "Modelo117",
+      "Pell117"
+    ]
+  },
+  "Certificado22": {
+    "fuente": "H100-2.2/formalizacion-lean/Certificado22.lean",
+    "sha256": "1fa58eaa9f0e129f5d0ed41364feb338d4d67d921afec306e0f79a407effddad",
+    "importa": [
+      "D22Completo",
+      "E22Modelo119",
+      "E22Modelo120",
+      "SonidoC22"
+    ]
+  },
+  "Cierre": {
+    "fuente": "H100-2/formalizacion-lean/Cierre.lean",
+    "sha256": "e1eeeeb858b527ad0f4c5d9c4bacb4f923b377c34c7f0fe028c22143ef2d2ae7",
+    "importa": [
+      "A2Bits",
+      "A2Campos",
+      "B2Literal",
+      "H2Banco40",
+      "H2Uni02R",
+      "Marco",
+      "Mosaico162",
+      "Separacion"
+    ]
+  },
+  "Circuito": {
+    "fuente": "H100-1.1/formalizacion-lean/Circuito.lean",
+    "sha256": "0f3402e93e37f2a0eb8d699a82c79d28bfdc81e6075f09c19fb2772076143c22",
+    "importa": []
+  },
+  "CircuitoBits": {
+    "fuente": "H100-1.1/formalizacion-lean/CircuitoBits.lean",
+    "sha256": "1bcce5815fa8fc437ba8f85ba5a08d3abcd6cd652e14a472511862039ac127bb",
+    "importa": [
+      "CircuitoSufijo",
+      "EXP01"
+    ]
+  },
+  "CircuitoCalendario": {
+    "fuente": "H100-1.1/formalizacion-lean/CircuitoCalendario.lean",
+    "sha256": "977952f08b6f317c1454d2c17c918db4312d1c12285c7413a455ff0d39549d67",
+    "importa": [
+      "CircuitoSignos",
+      "Enlace"
+    ]
+  },
+  "CircuitoSignos": {
+    "fuente": "H100-1.1/formalizacion-lean/CircuitoSignos.lean",
+    "sha256": "ebfad34025614add5e871d64fdf306d36c61a772d4f754939e32e94e5e81c068",
+    "importa": [
+      "CircuitoBits"
+    ]
+  },
+  "CircuitoSufijo": {
+    "fuente": "H100-1.1/formalizacion-lean/CircuitoSufijo.lean",
+    "sha256": "3f31584bcd2cf7d99b1436c52029f5c3a6607650766e1e2869ae6cc79d140e61",
+    "importa": [
+      "B4DAG",
+      "Circuito"
+    ]
+  },
+  "Clasifica104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Clasifica104.lean",
+    "sha256": "276dd30caad99eb7d7cd4dcc7e0fde43ac7511b865035b3f942db788c48d3a87",
+    "importa": [
+      "Campos104",
+      "Preludio104"
+    ]
+  },
+  "Coeficientes104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Coeficientes104.lean",
+    "sha256": "32ee50cfd450ebaba0fa4b08e95e84bbfeac94b1762321e7911ce08b3ba21d38",
+    "importa": [
+      "Campos104"
+    ]
+  },
+  "Coeficientes23": {
+    "fuente": "H100-2.3/direccion/Coeficientes23.lean",
+    "sha256": "fff46085d3ae78b5bd4138d6ba60a305b52ac32784c3553387e09cba6addd2fe",
+    "importa": [
+      "Campos23"
+    ]
+  },
+  "Cola103": {
+    "fuente": "H100-2.3/via-b/Cola103.lean",
+    "sha256": "9880208900e655226b6d8f8cb2ff31f3e368c1bf6260ef3d12e91b28b32cef70",
+    "importa": [
+      "B2Corte"
+    ]
+  },
+  "CompletaRaster104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/CompletaRaster104.lean",
+    "sha256": "679f32d43885e100f4665899667c9bde74c96ac5843f5947530bd73f3ac69ffe",
+    "importa": [
+      "Arma104",
+      "CargaPos104",
+      "Parcial104",
+      "Seleccion104",
+      "VinculoCampos104"
+    ]
+  },
+  "CompletaSem23": {
+    "fuente": "H100-2.3/via-a/CompletaSem23.lean",
+    "sha256": "93e19f2322bed99eb95e94d517a1153cc9c07f2740d1c9fdf6a274591a38988c",
+    "importa": [
+      "CargaPos104",
+      "D22Campo",
+      "DatosSem23",
+      "Puente23",
+      "Residuo23",
+      "Seleccion23",
+      "Tablas23",
+      "VinculoCampos23"
+    ]
+  },
+  "ComposicionPasos": {
+    "fuente": "H100-1.2/formalizacion-lean/ComposicionPasos.lean",
+    "sha256": "eea1941a5fa89d5c7921e61f4d324dbdcefd089ff9b96cb8a936e77a157b52da",
+    "importa": [
+      "Fuente",
+      "Interprete"
+    ]
+  },
+  "Conservacion": {
+    "fuente": "H100-2/formalizacion-lean/Conservacion.lean",
+    "sha256": "098b70b7fd1eec32a799b88ee64a96270d3d182fc6a98e2f63e9da556e848058",
+    "importa": [
+      "PrefijoEnlace"
+    ]
+  },
+  "ConstFis104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/ConstFis104.lean",
+    "sha256": "3192a5fc334967b3a7950be5615f5afb95fb6072354827e726b245e2ab06951c",
+    "importa": []
+  },
+  "ConstFis23": {
+    "fuente": "H100-2.3/direccion/ConstFis23.lean",
+    "sha256": "5d151070a5bd244e1eeb8eaa59492a4eff523c27db90c4b7a7b2ec41ade7f388",
+    "importa": []
+  },
+  "Constantes21": {
+    "fuente": "H100-2.1/formalizacion-lean/Constantes21.lean",
+    "sha256": "cef07f0d4fa4e96fc90cd281a84ff558241a1f2030d48a7788a3fabe037d4958",
+    "importa": [
+      "C21Producto",
+      "H2Fichas",
+      "Mosaico162"
+    ]
+  },
+  "Coordenadas21": {
+    "fuente": "H100-2.1/formalizacion-lean/Coordenadas21.lean",
+    "sha256": "1db56043275e191593393ea63e7116b052234ccfce6c1c0ad4ecfa26dc5f9f30",
+    "importa": [
+      "C21Bordes"
+    ]
+  },
+  "Corte": {
+    "fuente": "H100-1.2/formalizacion-lean/Corte.lean",
+    "sha256": "0792c236a8a089f72d5b86f5556ea09860e900f016b0590e735292370a31e444",
+    "importa": [
+      "CircuitoSufijo"
+    ]
+  },
+  "D22Arma": {
+    "fuente": "H100-2.2/agentes/D/D22Arma.lean",
+    "sha256": "71f4f40d487c43d13c9603b4e93035baa19b62b1970cd8ae0b0f9e6a928e7aed",
+    "importa": [
+      "C22Fisico",
+      "C22Techo",
+      "ModeloC22"
+    ]
+  },
+  "D22Campo": {
+    "fuente": "H100-2.2/agentes/D/D22Campo.lean",
+    "sha256": "7355ea8b4db40b89d2e8a86f6322a40df2ee7028fdb99146fae9abb703df7f4d",
+    "importa": [
+      "C22Fisico",
+      "ModeloC22"
+    ]
+  },
+  "D22Completo": {
+    "fuente": "H100-2.2/agentes/D/D22Completo.lean",
+    "sha256": "0c39363113aaf8e38735442c51331614653db39c2242c8c9c02deb7f007ee997",
+    "importa": [
+      "C22Construye",
+      "D22Arma",
+      "D22Campo",
+      "D22Entrada"
+    ]
+  },
+  "D22Entrada": {
+    "fuente": "H100-2.2/agentes/D/D22Entrada.lean",
+    "sha256": "6e4049d4bd76fdc7eabc01c13ee536bb9da6f2e7aeda68ef9140f5641f96f700",
+    "importa": [
+      "Entrada21",
+      "Rectangulo21"
+    ]
+  },
+  "Datos104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Datos104.lean",
+    "sha256": "1296f668b4d2dce0c3c375707c7613850d48a33391d9e09d5c4452d0e1214dce",
+    "importa": [
+      "ConstFis104",
+      "ModeloC22"
+    ]
+  },
+  "DatosSem23": {
+    "fuente": "H100-2.3/direccion/DatosSem23.lean",
+    "sha256": "36d097c072e8287cabda28ac580453527cf072aece8d6bf8f07d3e1783697050",
+    "importa": [
+      "ConstFis23",
+      "Datos104"
+    ]
+  },
+  "DesdeRaster104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/DesdeRaster104.lean",
+    "sha256": "845218297c84f022d7ab7a1a6799827beece97227064e31e35be36eb4c5ac528",
+    "importa": [
+      "Celdas104"
+    ]
+  },
+  "DesdeRaster23": {
+    "fuente": "H100-2.3/direccion/DesdeRaster23.lean",
+    "sha256": "c448f8a439d2b27c13f9e87278e0de5b80fa51b3bbe4a3c3ab0f6ea59018303e",
+    "importa": [
+      "Celdas23"
+    ]
+  },
+  "E21Fisico": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Fisico.lean",
+    "sha256": "8c5e0a8c045a3e0832004bfa8571748637859a06c05e7d27efe0682966c48c11",
+    "importa": [
+      "E21Puertos"
+    ]
+  },
+  "E21Modelo": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Modelo.lean",
+    "sha256": "c96ca580935e9b8662b3426abb08ebd6369520be9e8de41cb318cd51dd0ff3fb",
+    "importa": [
+      "E21Puertos"
+    ]
+  },
+  "E21Natural": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Natural.lean",
+    "sha256": "1de3f282c18a43641b3817147d117136f51f87373cbce36b5e4e85489f6151b6",
+    "importa": [
+      "E21Puertos"
+    ]
+  },
+  "E21Normal": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Normal.lean",
+    "sha256": "77d4ff59a6b1bbeff81d786dc9fca44023443984030f752e4c4609baf8669701",
+    "importa": [
+      "E21Modelo",
+      "E21Pell"
+    ]
+  },
+  "E21Pell": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Pell.lean",
+    "sha256": "fff1e0bc94ad7b3ef4053174c78d588a498a9f60998135de7a2e0edfd5bbb638",
+    "importa": [
+      "E21Fisico",
+      "E21Natural"
+    ]
+  },
+  "E21Puertos": {
+    "fuente": "H100-2.1/formalizacion-lean/E21Puertos.lean",
+    "sha256": "136e51e984e390e82b4ec2a992a2fa922ea99d963445f330f89796f69763c935",
+    "importa": [
+      "Cierre"
+    ]
+  },
+  "E22Fisico119": {
+    "fuente": "H100-2.2/agentes/E/E22Fisico119.lean",
+    "sha256": "0fc04a2006f57373f6dc401012a9c352670a65a58034b0b9419896cfbf443b01",
+    "importa": [
+      "B22Quinto",
+      "ModeloC22",
+      "Universal21"
+    ]
+  },
+  "E22Fisico120": {
+    "fuente": "H100-2.2/agentes/E/E22Fisico120.lean",
+    "sha256": "218924b6c6bda8f69c3ea6b0a4b61f73d81e9bb1bc3a5d2da5c7b50af75d83e7",
+    "importa": [
+      "B22Ahorros",
+      "ModeloC22",
+      "Universal21"
+    ]
+  },
+  "E22Modelo119": {
+    "fuente": "H100-2.2/agentes/E/E22Modelo119.lean",
+    "sha256": "189f0acb97605e598494e0f90f9c7d8744ce3e1dc3941067b409426c8b6e4917",
+    "importa": [
+      "E22Fisico119"
+    ]
+  },
+  "E22Modelo120": {
+    "fuente": "H100-2.2/agentes/E/E22Modelo120.lean",
+    "sha256": "a3b87c8b005166d9e4fceb7ca4e8ad37ba94a7844904e100f41c1932f8130813",
+    "importa": [
+      "E22Fisico120"
+    ]
+  },
+  "EXP01": {
+    "fuente": "H100-1.1/formalizacion-lean/EXP01.lean",
+    "sha256": "cb853f57a8b6e165a170793509eb48b759d7e1073d25fad60ae3ec84c2f5e238",
+    "importa": []
+  },
+  "Ecuaciones102": {
+    "fuente": "H100-2.3/via-b/Ecuaciones102.lean",
+    "sha256": "242ea9ea66242add531f658078d47cb3a338aa0adba4cfe54690d48af6e4c5a1",
+    "importa": [
+      "Eqs117"
+    ]
+  },
+  "Ecuaciones103": {
+    "fuente": "H100-2.3/via-b/Ecuaciones103.lean",
+    "sha256": "668fb9485bd91ff054c9c99d18da2ac3e1c250c3b2daec422f3908b05e88bbb4",
+    "importa": [
+      "Eqs117"
+    ]
+  },
+  "Emision23": {
+    "fuente": "H100-2.3/via-a/Emision23.lean",
+    "sha256": "ba6b8d045bcd59f2c1641bfef088c47299ee7e891309bc681ba36407f1086a72",
+    "importa": [
+      "Anexa23",
+      "Historia104",
+      "Historica104",
+      "Junta104"
+    ]
+  },
+  "Enlace": {
+    "fuente": "H100-1.1/formalizacion-lean/Enlace.lean",
+    "sha256": "ab555558dc04cf2dff5ff81b9c0a8169e9182bcf57af91f5510b7db8dbf1261a",
+    "importa": [
+      "B4DAG",
+      "Bloques",
+      "Calendario",
+      "EXP01"
+    ]
+  },
+  "Entrada104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Entrada104.lean",
+    "sha256": "a78a0c62b671d7805b701fbc5ff0d2d93ffc57a111ecc5aeb5c107b6df32a680",
+    "importa": [
+      "A2Transporte",
+      "LecturaC22"
+    ]
+  },
+  "Entrada21": {
+    "fuente": "H100-2.1/formalizacion-lean/Entrada21.lean",
+    "sha256": "58586b33dcac0b82a2beb4e2914a3a387856fb4def1c7b35e2ea7955cb2599b1",
+    "importa": [
+      "A21Marcas",
+      "A21Techo",
+      "Lineas21",
+      "Transporte21"
+    ]
+  },
+  "Enunciado21": {
+    "fuente": "H100-2.1/formalizacion-lean/Enunciado21.lean",
+    "sha256": "aa2b4e59ddadd3d445b5c67b8ce35aead76599908b503f6e0e98ca3799169bac",
+    "importa": [
+      "Cierre"
+    ]
+  },
+  "Eqs117": {
+    "fuente": "H100-2.2/continuacion-119/fisico/Eqs117.lean",
+    "sha256": "7996833bbecd1cbfcb84d610322422135d90a9d7781b6520e4ff79a5d4073e54",
+    "importa": [
+      "B22Quinto"
+    ]
+  },
+  "Especial": {
+    "fuente": "H100-2/formalizacion-lean/Especial.lean",
+    "sha256": "3c363d129445f4edbc82cade377c7446d2eaade301066fb9e03b1f44a3eb1ab0",
+    "importa": [
+      "Poda",
+      "Rechazo"
+    ]
+  },
+  "Filas104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Filas104.lean",
+    "sha256": "65c294e882a86324e8485f6f42cbdf551a1e56591a671dfb127fbfb7368bb272",
+    "importa": [
+      "Clasifica104",
+      "H2Banco40"
+    ]
+  },
+  "Fisico100": {
+    "fuente": "H100-2.3/via-b/Fisico100.lean",
+    "sha256": "6f36784c2b62222d6e933db5ecf55d506632f6cad955f6a48028f8481f03c481",
+    "importa": [
+      "DatosSem23",
+      "Ecuaciones102",
+      "Universal21"
+    ]
+  },
+  "Fisico104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Fisico104.lean",
+    "sha256": "ff2c5857234cd40ea6de570e655980a6024e71f729d074d12411852d6acfd70a",
+    "importa": [
+      "Datos104",
+      "Eqs117",
+      "Universal21"
+    ]
+  },
+  "Fisico117": {
+    "fuente": "H100-2.2/continuacion-119/fisico/Fisico117.lean",
+    "sha256": "6ebaca49f711a5dd4d47c8c71690e92046cb195994b3672d43c4df3b65b66f08",
+    "importa": [
+      "Eqs117",
+      "ModeloC22",
+      "Universal21"
+    ]
+  },
+  "FlujoSHR": {
+    "fuente": "H100-2/formalizacion-lean/FlujoSHR.lean",
+    "sha256": "42418f2f9a9c0309c6a61a3b7e9f0fc0f526cbc79c5a8a8a34d4c59954f9d15e",
+    "importa": [
+      "H2Candidato",
+      "Poda"
+    ]
+  },
+  "Fuente": {
+    "fuente": "H100-1.1/formalizacion-lean/Fuente.lean",
+    "sha256": "3bf84df41efbc98f55ef1c60863f4b3b112cd248ac724f4f69279719421beeb9",
+    "importa": []
+  },
+  "Geometria104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Geometria104.lean",
+    "sha256": "9ad529665895cd43207600cb64b25e93c9cec1a0cb18af49378c644174de18b7",
+    "importa": [
+      "Datos104"
+    ]
+  },
+  "GeometriaFis100": {
+    "fuente": "H100-2.3/via-b/GeometriaFis100.lean",
+    "sha256": "d21164db229ca4d68ec47f84e6c79b765b4a91b8276e78ce8e573faf654c2912",
+    "importa": [
+      "DatosSem23",
+      "Puente23",
+      "Puerto102"
+    ]
+  },
+  "Guardas": {
+    "fuente": "H100-1.1/formalizacion-lean/Guardas.lean",
+    "sha256": "464f5910dc21cb6ee113b01b1f558e7b7bd930d54c7ea278fc9e0b77f120d7da",
+    "importa": []
+  },
+  "H2Algebra": {
+    "fuente": "H100-2/agentes/E/H2Algebra.lean",
+    "sha256": "be3f122479336ea9d4751066d538be06a594b26d5146ae7be92fd193fe83df2d",
+    "importa": [
+      "Circuito"
+    ]
+  },
+  "H2Banco40": {
+    "fuente": "H100-2/agentes/E/H2Banco40.lean",
+    "sha256": "2a493c52fa2216d676d863b6799d7041dc53de0308f0dd132ad144eae8b484b2",
+    "importa": [
+      "H2Operacion"
+    ]
+  },
+  "H2BloqueBits": {
+    "fuente": "H100-2/agentes/E/H2BloqueBits.lean",
+    "sha256": "5f6a7531bf7e379cedd55757993c1174d1ae3aebe164d2db43e58acafdc2f83c",
+    "importa": []
+  },
+  "H2Candidato": {
+    "fuente": "H100-2/agentes/E/H2Candidato.lean",
+    "sha256": "ea4b4300be21f8357305409eca56500995c0d4637f69474d58d6934dd6fa94d6",
+    "importa": [
+      "H2Carga"
+    ]
+  },
+  "H2Carga": {
+    "fuente": "H100-2/agentes/E/H2Carga.lean",
+    "sha256": "d9204337c5cd7a2440fc7c8d977ca0927bb20207ac2c2c89bd3521ec0ec2c4c5",
+    "importa": [
+      "H2Compara",
+      "Universal"
+    ]
+  },
+  "H2Compara": {
+    "fuente": "H100-2/agentes/E/H2Compara.lean",
+    "sha256": "2c9d739b380f2c6d7263c7ae8403ff5dc81d17d775d8b01b57fbb2c10fa3149f",
+    "importa": [
+      "H2Algebra"
+    ]
+  },
+  "H2Escaner": {
+    "fuente": "H100-2/agentes/E/H2Escaner.lean",
+    "sha256": "25feb75b3cca6cd50e47d9f73497296dec816dfb9cc03ee40ab0e4ddb1de95c0",
+    "importa": [
+      "H2FilaBits"
+    ]
+  },
+  "H2EspecialR": {
+    "fuente": "H100-2/agentes/C/H2EspecialR.lean",
+    "sha256": "cd8816df32fd9642593ac0052a87787f04bcd4647607736989d38645ff77f652",
+    "importa": [
+      "Especial",
+      "H2Registros"
+    ]
+  },
+  "H2Fichas": {
+    "fuente": "H100-2/agentes/E/H2Fichas.lean",
+    "sha256": "2004df48acc035689b4d8985378edd5f996d79f22a9a73eeaaa5f3a2ed8b48b6",
+    "importa": [
+      "Interprete"
+    ]
+  },
+  "H2FilaBits": {
+    "fuente": "H100-2/agentes/E/H2FilaBits.lean",
+    "sha256": "3d40b2e13a1dea01a1e4bfb009e65f4cb2daa09a4246f321638bbea3f88d4baf",
+    "importa": [
+      "H2BloqueBits",
+      "H2Fichas"
+    ]
+  },
+  "H2Operacion": {
+    "fuente": "H100-2/agentes/E/H2Operacion.lean",
+    "sha256": "9549ca5155ee092f877aca8650869ded93883a296232d364bb65cf02ca09aab7",
+    "importa": [
+      "H2Escaner"
+    ]
+  },
+  "H2RegistroTabla": {
+    "fuente": "H100-2/agentes/C/H2RegistroTabla.lean",
+    "sha256": "32ed406bf9c3bcf70f4f1ba0bbca20ee9230b0d3aee1f988d42e87482b8ee56b",
+    "importa": [
+      "AristasDesdeJSON"
+    ]
+  },
+  "H2Registros": {
+    "fuente": "H100-2/agentes/C/H2Registros.lean",
+    "sha256": "fde8f6d75e154ffc58097d85251eaebd83e506454284cfb6f8e6b5d942e89263",
+    "importa": [
+      "H2RegistroTabla"
+    ]
+  },
+  "H2Uni02R": {
+    "fuente": "H100-2/agentes/C/H2Uni02R.lean",
+    "sha256": "c2613cf002c7a9ae9332e517062c027fabe1165709cd7a3fd410110914af7ba5",
+    "importa": [
+      "FlujoSHR",
+      "H2EspecialR"
+    ]
+  },
+  "Hileras104": {
+    "fuente": "H100-2.2/continuacion-119/pistas-direccion/Hileras104.lean",
+    "sha256": "96e2f659a1ccfe2d4ae2a8949c924d1857aa0372fe202131c408e956c4664e6d",
+    "importa": [
+      "Celdas104",
+      "Filas104"
+    ]
+  },
+  "Historia104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Historia104.lean",
+    "sha256": "3dacb846893813a9e9ece4540c8369d84160d0acafa145c4c5a643cfee08e732",
+    "importa": [
+      "A21Historia",
+      "Operacion104",
+      "Pasos104",
+      "Recorrido104"
+    ]
+  },
+  "Historica104": {
+    "fuente": "H100-2.2/continuacion-119/pell/Historica104.lean",
+    "sha256": "f0d5027d055ae26b8897edd10030a17ba811cd45d5d546814f7f7d015a1d0041",
+    "importa": [
+      "A21Historia",
+      "Rectangulo104"
+    ]
+  },
+  "Hojas521": {
+    "fuente": "H100-1.2/formalizacion-lean/Hojas521.lean",
+    "sha256": "b8045394cbfb0b8c5e56eb8cef515ccb303da49a569438da5202a5d3428481c8",
+    "importa": []
+  },
+  "Inicio104": {
+    "fuente": "H100-2.2/continuacion-119/pell/Inicio104.lean",
+    "sha256": "d2dab0b4efb34ed390a7e96359c174b4c7d3e9815c6f79a78111768b66a3e177",
+    "importa": [
+      "A21Techo",
+      "Celdas104",
+      "Filas104"
+    ]
+  },
+  "InicioAnchos104": {
+    "fuente": "H100-2.2/continuacion-119/pell/InicioAnchos104.lean",
+    "sha256": "be0d8c127a6d2e5c44174988ca9c7a0ded4c291edfc0a934f113e1a8be19bbd4",
+    "importa": [
+      "Inicio104",
+      "Operacion104"
+    ]
+  },
+  "Interprete": {
+    "fuente": "H100-1.1/formalizacion-lean/Interprete.lean",
+    "sha256": "f1249a027481c866e50348e9ba0cd7067eeabadb66b5a42416c754eb412ccceb",
+    "importa": []
+  },
+  "InterpreteAcceso": {
+    "fuente": "H100-1.1/formalizacion-lean/InterpreteAcceso.lean",
+    "sha256": "9c6fe79f59a81a57c3415e64e8b83a6dcee85594a538394942c04f49378728f9",
+    "importa": [
+      "InterpretePilas",
+      "InterpreteSalida"
+    ]
+  },
+  "InterpreteMemoria": {
+    "fuente": "H100-1.1/formalizacion-lean/InterpreteMemoria.lean",
+    "sha256": "e68a0074b3205519c52b6c3521102f1c45cadbed0f0d2ac9ae0c6b95233d209e",
+    "importa": []
+  },
+  "InterpretePilas": {
+    "fuente": "H100-1.1/formalizacion-lean/InterpretePilas.lean",
+    "sha256": "babb96fe7f0808b26c0b6820a77796e099aeb21d168ff840be9573bade065851",
+    "importa": [
+      "Interprete",
+      "InterpreteMemoria"
+    ]
+  },
+  "InterpreteSalida": {
+    "fuente": "H100-1.1/formalizacion-lean/InterpreteSalida.lean",
+    "sha256": "f74f3cdd21fb546a41d1c89ec33a8341ada6d10a54192eb29d2aa8f015a12d09",
+    "importa": [
+      "Interprete",
+      "InterpreteMemoria"
+    ]
+  },
+  "Junta104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Junta104.lean",
+    "sha256": "abe3fe362af8f14383c3fc62e03441aaf6f16406209a72a9209d107b3dff096e",
+    "importa": [
+      "CompletaRaster104",
+      "InicioAnchos104",
+      "Trayecto104"
+    ]
+  },
+  "LecturaC22": {
+    "fuente": "H100-2.2/formalizacion-lean/LecturaC22.lean",
+    "sha256": "8d8208e3721ccbdf1402cfe3e0f8f96f514f2f198e01031f57e28c3964628fbf",
+    "importa": [
+      "C22Fisico",
+      "C22Techo",
+      "ModeloC22"
+    ]
+  },
+  "LecturaParticion23": {
+    "fuente": "H100-2.3/calendario/LecturaParticion23.lean",
+    "sha256": "716c067cdf6fef4ab0d66e71935f10f49061d88f12cbf3171f87fbe0795db231",
+    "importa": [
+      "C21Fisico",
+      "Campos23",
+      "CargaDato23",
+      "DatosSem23",
+      "Entrada104",
+      "Geometria104",
+      "Tablas23"
+    ]
+  },
+  "LecturaSem23": {
+    "fuente": "H100-2.3/direccion/LecturaSem23.lean",
+    "sha256": "9d6a35e0cce80cba7b2a74fb25b2787bc848fff7d2d61cebcc73284711f96eae",
+    "importa": [
+      "LecturaParticion23",
+      "VinculoCampos23"
+    ]
+  },
+  "Lineas21": {
+    "fuente": "H100-2.1/formalizacion-lean/Lineas21.lean",
+    "sha256": "c9feb1bca0186a60ed9851a4f1ebd86b747e3ab70d754b88162415e252287845",
+    "importa": [
+      "A21Base",
+      "H2FilaBits"
+    ]
+  },
+  "MaquinaBanco": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaBanco.lean",
+    "sha256": "ca636f9d61e7181c4b9227321aec44bf6454c67e7eb2786b6c491f586ea10f5d",
+    "importa": [
+      "Fuente",
+      "Interprete"
+    ]
+  },
+  "MaquinaCabecera": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaCabecera.lean",
+    "sha256": "330fab0f8b017e3dbe95f76688f33265865c847b46d2ae67fd10288fcc315b94",
+    "importa": [
+      "MaquinaTransporte"
+    ]
+  },
+  "MaquinaCampos": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaCampos.lean",
+    "sha256": "b313685cd92866f7a5633eb2c8b595555c82ab790a8b6ec0ad29da6f9ee17087",
+    "importa": [
+      "MaquinaTransporte"
+    ]
+  },
+  "MaquinaDespacho": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaDespacho.lean",
+    "sha256": "7cda826005e566eff8d65ba5fbe0c7a23f3cd908576ec708c088fb2c0927bc7c",
+    "importa": [
+      "MaquinaLista",
+      "MaquinaRestauracion"
+    ]
+  },
+  "MaquinaDestinos": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaDestinos.lean",
+    "sha256": "7fc2ce4c2bd5b98bf584e3484574e194836e99a539ae9945baa8f39b83ac9a99",
+    "importa": [
+      "MaquinaTransporte"
+    ]
+  },
+  "MaquinaInstruccion": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaInstruccion.lean",
+    "sha256": "79bcb945c15bd793c7d7f1cbf4c23709f56adf9a4c444f7ff50209a84ac56c54",
+    "importa": [
+      "MaquinaCampos",
+      "MaquinaDestinos"
+    ]
+  },
+  "MaquinaLista": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaLista.lean",
+    "sha256": "fbfcefe5dd5c3d78d938161a5c59f8546cf314ba68c8fef362deca47b4ee4783",
+    "importa": [
+      "MaquinaCabecera",
+      "MaquinaInstruccion"
+    ]
+  },
+  "MaquinaMovimientos": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaMovimientos.lean",
+    "sha256": "a3fabdf3d970660b1b519f154afa4e7fdd6267dde6154ccf4af5404b32eeba44",
+    "importa": [
+      "MaquinaBanco"
+    ]
+  },
+  "MaquinaRestauracion": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaRestauracion.lean",
+    "sha256": "b72613563c4af9620281e67be190ea08bc45bf78c580390e5129f239893ba6c8",
+    "importa": [
+      "InterpreteAcceso",
+      "MaquinaBanco"
+    ]
+  },
+  "MaquinaSimulacion": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaSimulacion.lean",
+    "sha256": "53981257797ee3d3c25a75ecedb1dfc428c64eaa81c88e9407207e8f05bf3188",
+    "importa": [
+      "CarreraPasadas",
+      "CarreraPrograma",
+      "ComposicionPasos",
+      "MaquinaDespacho"
+    ]
+  },
+  "MaquinaTransporte": {
+    "fuente": "H100-1.2/formalizacion-lean/MaquinaTransporte.lean",
+    "sha256": "911a808964d7f9aa98444fee1e4245d7f5b8462024e34abecf3f26d5edd89717",
+    "importa": [
+      "MaquinaMovimientos"
+    ]
+  },
+  "Marco": {
+    "fuente": "H100-2/formalizacion-lean/Marco.lean",
+    "sha256": "4456d82162b332495263d0497e6a7da08dea9642a4784037bdb9a49bed9fcf67",
+    "importa": [
+      "Bloques",
+      "Calendario"
+    ]
+  },
+  "Modelo104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Modelo104.lean",
+    "sha256": "eabcc7186ac0e834451b6c51dd08b6be2cfbc842805e21bdfc57a4d2ce8d5e54",
+    "importa": [
+      "Ajuste117",
+      "Fisico104",
+      "Paridad116"
+    ]
+  },
+  "Modelo117": {
+    "fuente": "H100-2.2/continuacion-119/fisico/Modelo117.lean",
+    "sha256": "723d785a6740225b6861e52fa78cbc37f0c71e27a7f65094d4aff439d0cc172c",
+    "importa": [
+      "Ajuste117",
+      "Fisico117"
+    ]
+  },
+  "ModeloC22": {
+    "fuente": "H100-2.2/formalizacion-lean/ModeloC22.lean",
+    "sha256": "fe7e99846771a91600fbb74a72ed90355a61b7f39788f490c6f244d25545bf77",
+    "importa": [
+      "B21Bloques",
+      "C21Mosaico",
+      "C22Geometria",
+      "Constantes21"
+    ]
+  },
+  "ModeloFis100": {
+    "fuente": "H100-2.3/via-b/ModeloFis100.lean",
+    "sha256": "d67f8251ad7b4d39191301897f3b8e211de9ac072008c253ad5c30b72a437d2f",
+    "importa": [
+      "Fisico100",
+      "GeometriaFis100"
+    ]
+  },
+  "MontajeAritmetica": {
+    "fuente": "H100-1.2/formalizacion-lean/MontajeAritmetica.lean",
+    "sha256": "33f9364cd208371c2a085409ad210d62b1e2521acf53eb12a2c2f735e7c5f444",
+    "importa": [
+      "MontajePerfil",
+      "PrefijoBandas",
+      "Proyeccion"
+    ]
+  },
+  "MontajeCircuito": {
+    "fuente": "H100-1.2/formalizacion-lean/MontajeCircuito.lean",
+    "sha256": "c9d8480a53214547c308fa52f17e2ade49b0f5065479fabdef7c4cbff75c2f06",
+    "importa": [
+      "MontajeAritmetica",
+      "PrefijoEnlace"
+    ]
+  },
+  "MontajeHojas": {
+    "fuente": "H100-1.2/formalizacion-lean/MontajeHojas.lean",
+    "sha256": "97a826834cf528424f4709cd049a9cbc2706c2fa24449ceede728ca56127f342",
+    "importa": [
+      "Corte",
+      "Hojas521",
+      "PrefijoBase"
+    ]
+  },
+  "MontajePerfil": {
+    "fuente": "H100-1.2/formalizacion-lean/MontajePerfil.lean",
+    "sha256": "6ad04b8f2e4b97630d130aaddcfec870ceae422e1cecb56d93886c0f428d736c",
+    "importa": [
+      "AristasMascaras",
+      "MontajeHojas"
+    ]
+  },
+  "Mosaico162": {
+    "fuente": "H100-2/formalizacion-lean/Mosaico162.lean",
+    "sha256": "d634f3b43fd4f13090679835aa16c33f5dea9c1983ce14e2561d3cae59e1a771",
+    "importa": [
+      "MosaicoLiteral"
+    ]
+  },
+  "MosaicoLiteral": {
+    "fuente": "H100-2/formalizacion-lean/MosaicoLiteral.lean",
+    "sha256": "06c76dda4d69498dfc9a9809ba42e894f35b50a71aea3bd6feacd7f423cfb12b",
+    "importa": [
+      "Circuito"
+    ]
+  },
+  "Objetivo": {
+    "fuente": "H100-1.1/formalizacion-lean/Objetivo.lean",
+    "sha256": "e5d7a825bdf25dcb94a241b4fea1d99e47e730e40385cfe1cf73d5fb5d107435",
+    "importa": [
+      "Circuito",
+      "Fuente"
+    ]
+  },
+  "Operacion104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Operacion104.lean",
+    "sha256": "e807205eb965bc1231828e7920a2f6755f7b63df7e18af588ce418af1502656d",
+    "importa": [
+      "SemPre104"
+    ]
+  },
+  "Parcial104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Parcial104.lean",
+    "sha256": "806a263414980d3170872ede80eb817870e63609e6d6182230b4242673d2c661",
+    "importa": [
+      "Certificado117",
+      "Modelo104"
+    ]
+  },
+  "Paridad116": {
+    "fuente": "H100-2.2/continuacion-119/pell/Paridad116.lean",
+    "sha256": "ab5381a88d972519534abe34fd6f979e2158ad5c0c3645348ce770d9945eb0fa",
+    "importa": [
+      "B22Quinto"
+    ]
+  },
+  "Pasos104": {
+    "fuente": "H100-2.2/continuacion-119/pistas-direccion/Pasos104.lean",
+    "sha256": "fa63dd3e678bead8072cf18ed36cb1da8c5cb4a4b240d732479bdb35d1937d4b",
+    "importa": [
+      "Preludio104"
+    ]
+  },
+  "Pell117": {
+    "fuente": "H100-2.2/continuacion-119/pell/Pell117.lean",
+    "sha256": "40c0c40bb2a8a882514dece828f4dbc58394dab2c18effc782955c7289e14583",
+    "importa": [
+      "B22Puerto"
+    ]
+  },
+  "Poda": {
+    "fuente": "H100-2/formalizacion-lean/Poda.lean",
+    "sha256": "967a70a2a9b6669005eafb091f6d43d3ef5b65b0520d5dcc57cb7fa8f8927b83",
+    "importa": [
+      "Conservacion",
+      "Universal"
+    ]
+  },
+  "Prefijo": {
+    "fuente": "H100-1.2/formalizacion-lean/Prefijo.lean",
+    "sha256": "90f2bdab6530a69ba0807d7e776863afdd285c55a49a13373e31c9ed81ccd02d",
+    "importa": [
+      "PrefijoCrudo"
+    ]
+  },
+  "PrefijoBandas": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoBandas.lean",
+    "sha256": "312bb5d809308ccaa80d1c3ce0d96db0dca04e0f47dfa484c016a5ae4f431cc4",
+    "importa": [
+      "PrefijoLectura",
+      "Rangos"
+    ]
+  },
+  "PrefijoBase": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoBase.lean",
+    "sha256": "abf5edfe791b638a0c554dd85d0022e6f37431c1a7f7a534214c984fc96ac545",
+    "importa": [
+      "Aristas",
+      "PrefijoHorner",
+      "PrefijoRef",
+      "REGSublistas"
+    ]
+  },
+  "PrefijoCrudo": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoCrudo.lean",
+    "sha256": "a7743223b440feaec3f6a66a9c5dbfc2d06b287fc1ff97949a7c4c268d70488b",
+    "importa": [
+      "PrefijoLectura"
+    ]
+  },
+  "PrefijoEnlace": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoEnlace.lean",
+    "sha256": "5aaad0e94e55a0473905490ee8d9fa8b856391eecf4cec2c3b2abd0dc90ae063",
+    "importa": [
+      "Prefijo",
+      "PrefijoLectura"
+    ]
+  },
+  "PrefijoHorner": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoHorner.lean",
+    "sha256": "4794ddd00c79734aef071a020e09e0784c3632df21f13c3c8e4fd6846f10de09",
+    "importa": [
+      "Bloques"
+    ]
+  },
+  "PrefijoLectura": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoLectura.lean",
+    "sha256": "35e9c68499088d683fdf7200a818d48ed1a0cb68dcdeda7f1e6c85e828ab4e31",
+    "importa": [
+      "PrefijoBase",
+      "PrefijoHorner"
+    ]
+  },
+  "PrefijoRef": {
+    "fuente": "H100-1.2/formalizacion-lean/PrefijoRef.lean",
+    "sha256": "acea48daab6cb2fad40dd16e5bd1feeb6340f9a234813988a1c3d240d7cbb417",
+    "importa": [
+      "Circuito"
+    ]
+  },
+  "Preludio104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Preludio104.lean",
+    "sha256": "1f02fe25f31dcfdbaa5daf1c4aea0ee7a21cc46569f5274fc3cb721d1064e5be",
+    "importa": []
+  },
+  "Proyeccion": {
+    "fuente": "H100-1.2/formalizacion-lean/Proyeccion.lean",
+    "sha256": "216b5a2e834c8f51c1bd227695019048b94bbd342e6d55d238f3b976427bcc3c",
+    "importa": [
+      "SufijoPositivo"
+    ]
+  },
+  "Puente23": {
+    "fuente": "H100-2.3/calendario/Puente23.lean",
+    "sha256": "a97d75b4ff5a0bce24087fbfbb4c9ec36a35900ab1f078bda7465f24f19ef8ee",
+    "importa": [
+      "Geometria104"
+    ]
+  },
+  "Puerto102": {
+    "fuente": "H100-2.3/via-b/Puerto102.lean",
+    "sha256": "83bb7ce08e28e29a21c3d1890e3eee8b2b77efd1d0ccfe7fd29539ab704c35de",
+    "importa": [
+      "Ecuaciones102",
+      "Paridad116",
+      "Puerto103"
+    ]
+  },
+  "Puerto103": {
+    "fuente": "H100-2.3/via-b/Puerto103.lean",
+    "sha256": "560ed061eb0920ab12c6e5842ccd990e0ffd48769980f5f4ae561e1f73935b0e",
+    "importa": [
+      "Certificado117",
+      "Cola103",
+      "Ecuaciones103"
+    ]
+  },
+  "REGDigitos": {
+    "fuente": "H100-1.1/formalizacion-lean/REGDigitos.lean",
+    "sha256": "f0643b6da5f0da45e14f96c3ab0519f90899ce3d2249880c7eff8b650fe681e0",
+    "importa": [
+      "Balance",
+      "Bloques",
+      "Guardas"
+    ]
+  },
+  "REGSublistas": {
+    "fuente": "H100-1.1/formalizacion-lean/REGSublistas.lean",
+    "sha256": "13e9a993edd5a4d121ab27e0201beeb664bf73f192dd035ba89a2bac065ab8db",
+    "importa": [
+      "REGDigitos",
+      "Trayectoria"
+    ]
+  },
+  "Rangos": {
+    "fuente": "H100-1.1/formalizacion-lean/Rangos.lean",
+    "sha256": "c4e469255956b160cfc70b8b4527ac6ea8e38d65c6216c8a25f76f8889312dea",
+    "importa": []
+  },
+  "Rechazo": {
+    "fuente": "H100-2/formalizacion-lean/Rechazo.lean",
+    "sha256": "8d3e665af8d7a40c9719b2695c0e1cbce15449a8968caefc64dbfa0555b58e69",
+    "importa": [
+      "AristasDesdeJSON"
+    ]
+  },
+  "Recorrido104": {
+    "fuente": "H100-2.2/continuacion-119/pistas-direccion/Recorrido104.lean",
+    "sha256": "23ba294593edb69a7aeec7d4fe159721de04e109da141d090c05b65bb96262cb",
+    "importa": [
+      "Hileras104"
+    ]
+  },
+  "Rectangulo104": {
+    "fuente": "H100-2.2/continuacion-119/pell/Rectangulo104.lean",
+    "sha256": "2a4d3b89bcf2f6786d748592334ff3658ccc1f39f237383371bae4b8ce624d87",
+    "importa": [
+      "Celdas104",
+      "Filas104"
+    ]
+  },
+  "Rectangulo21": {
+    "fuente": "H100-2.1/formalizacion-lean/Rectangulo21.lean",
+    "sha256": "85c8982a6ce69b62dd374d8b227b18756e455507fe13b43d86a2310851a5961c",
+    "importa": [
+      "Coordenadas21",
+      "Trama21"
+    ]
+  },
+  "Residuo23": {
+    "fuente": "H100-2.3/via-a/Residuo23.lean",
+    "sha256": "30ee8fea4cc0b7f57beed5e799651e51fcdc49e343c5de7b18c9d69f8235b8af",
+    "importa": [
+      "A21Techo",
+      "C21Seleccion"
+    ]
+  },
+  "Seleccion104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Seleccion104.lean",
+    "sha256": "e35d148b35f7e94c0503f04337ba8ec67663f1f991e06b68c565690d0d979db1",
+    "importa": [
+      "DesdeRaster104",
+      "ModeloC22"
+    ]
+  },
+  "Seleccion23": {
+    "fuente": "H100-2.3/direccion/Seleccion23.lean",
+    "sha256": "069c0034dcdf04ac04393184898ca762f1ded47843fbb3d22b1d09056b9ec441",
+    "importa": [
+      "DesdeRaster23",
+      "ModeloC22"
+    ]
+  },
+  "SemPre104": {
+    "fuente": "H100-2.2/continuacion-119/prefijo/pistas/SemPre104.lean",
+    "sha256": "fc45c64e5190bbc45bea833ad25c5420df046282bca7741c5e4774922071cc5b",
+    "importa": [
+      "Anchos104",
+      "CabPre104"
+    ]
+  },
+  "Semilla23": {
+    "fuente": "H100-2.3/via-a/Semilla23.lean",
+    "sha256": "e9aa190015b9b986949d9dc6db9255deed28fdc6ce83e5b16e2277d9440fa0e1",
+    "importa": [
+      "Celdas104"
+    ]
+  },
+  "Separacion": {
+    "fuente": "H100-2/agentes/D/Separacion.lean",
+    "sha256": "b8759959756417d00471e64ce4eb544a8f09c1c3f0b47d6bd57bb81f13bfbbde",
+    "importa": [
+      "A2Transporte"
+    ]
+  },
+  "SonidoC22": {
+    "fuente": "H100-2.2/formalizacion-lean/SonidoC22.lean",
+    "sha256": "1ba893372d3186b33882aa0ff64397064f9f555e9488c3094063ff9895ccce66",
+    "importa": [
+      "C22Historia",
+      "C22TechoLectura",
+      "LecturaC22"
+    ]
+  },
+  "SufijoPositivo": {
+    "fuente": "H100-1.2/formalizacion-lean/SufijoPositivo.lean",
+    "sha256": "3444bd6eb56aa55961d52e726f484dab763f0a047a1f03a504649a70ae1526c3",
+    "importa": [
+      "CircuitoSignos",
+      "Corte",
+      "Enlace"
+    ]
+  },
+  "Tablas23": {
+    "fuente": "H100-2.3/direccion/Tablas23.lean",
+    "sha256": "a6c3e735b8750584da577a0af2ecf8675d23d2c682359e7551de3affe233131d",
+    "importa": [
+      "Celdas23",
+      "Semilla23"
+    ]
+  },
+  "TestigosNaturales": {
+    "fuente": "H100-1.2/formalizacion-lean/TestigosNaturales.lean",
+    "sha256": "f87e77e0076f2da9adf24237c17eca5cc42331170240bf5a0fe683c5e2ed6cdf",
+    "importa": [
+      "Circuito"
+    ]
+  },
+  "Trama21": {
+    "fuente": "H100-2.1/formalizacion-lean/Trama21.lean",
+    "sha256": "4bbfdf7b3383b3147561400c1bd0cd95515735a0ca6ccb1cd626af338a1d1ad4",
+    "importa": [
+      "A21Marcas",
+      "Lineas21"
+    ]
+  },
+  "Transporte21": {
+    "fuente": "H100-2.1/formalizacion-lean/Transporte21.lean",
+    "sha256": "15753d7a5f02a73b4d6d3474e39d4cbc0def38da4463d14e59ba2bbd92b80ea9",
+    "importa": [
+      "Separacion"
+    ]
+  },
+  "Trayecto104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/Trayecto104.lean",
+    "sha256": "88b671686dee8fefc649c11b6955bf20171f54141556bdb390d8f63102170d2f",
+    "importa": [
+      "Operacion104",
+      "Pasos104",
+      "Rectangulo104"
+    ]
+  },
+  "Trayectoria": {
+    "fuente": "H100-1.1/formalizacion-lean/Trayectoria.lean",
+    "sha256": "097ff94bfd30bee0f5cfd40e007126b4711cd81886b2ade65b4f3c030929a23e",
+    "importa": [
+      "Balance"
+    ]
+  },
+  "Universal": {
+    "fuente": "H100-1.2/formalizacion-lean/Universal.lean",
+    "sha256": "fbf177b19c357f390d5e3320b4a9f46d968c43df65e823ccd1e74e4ffbb4180d",
+    "importa": [
+      "AristasDesdeJSON",
+      "BancosIniciales",
+      "MaquinaSimulacion",
+      "MontajeCircuito",
+      "Objetivo",
+      "TestigosNaturales"
+    ]
+  },
+  "Universal21": {
+    "fuente": "H100-2.1/formalizacion-lean/Universal21.lean",
+    "sha256": "e3dd2fba3fb5bc46f5bf28a20c29c1aa94850138677000b8aad66deb50c760a2",
+    "importa": [
+      "B21Puente",
+      "E21Normal",
+      "Entrada21",
+      "Enunciado21",
+      "Rectangulo21"
+    ]
+  },
+  "VinculoCampos104": {
+    "fuente": "H100-2.2/continuacion-119/fisico/104/VinculoCampos104.lean",
+    "sha256": "65001af1be8e36f3d1d6263294ed45ae2015c6bc68239819edb321626c6a811a",
+    "importa": [
+      "Coeficientes104",
+      "ConstFis104"
+    ]
+  },
+  "VinculoCampos23": {
+    "fuente": "H100-2.3/direccion/VinculoCampos23.lean",
+    "sha256": "83523fa5a7ff2f86c89b6abed1f3122aa9ca9b60136f3cf757538b96506b7b9a",
+    "importa": [
+      "Coeficientes23",
+      "ConstFis23"
+    ]
+  }
+}

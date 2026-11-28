@@ -1,0 +1,112 @@
+--- v0.2
++++ v0.3
+@@ -1,10 +1,10 @@
+ # Un verificador diofántico universal de cien operaciones aritméticas mediante mosaicos
+ 
+-Versión de trabajo 0.2 · 26 de noviembre de 2026
++Versión de trabajo 0.3 · 27 de noviembre de 2026
+ 
+ ## Resumen
+ 
+-Presentamos un sistema diofántico fijo que representa la relación de emisión de una máquina de registros con numeración explícita. Para cualesquiera enteros positivos $e,p$, el programa de código $e$ emite $p$ si y sólo si existe una asignación de 45 testigos positivos que satisface 28 igualdades. La evaluación de sus dos lados, con reutilización de resultados, requiere 28 sumas, 16 restas y 56 multiplicaciones. Construimos además una presentación equivalente con 145 testigos positivos y 128 igualdades, cuya comprobación requiere exactamente 44 sumas y 56 multiplicaciones, sin restas ni reutilización de resultados calculados entre ecuaciones. La construcción codifica ejecuciones mediante una tabla fija de 1.289 fichas; un producto entero comprueba la selección y las adyacencias, y un sistema basado en ecuaciones de Pell impone una escala potencia de dos y restricciones de soporte binario. La equivalencia con emisión, el enlace con los artefactos físicos y el recuento aritmético cuentan con certificados Lean. Un corolario para cálculos finitarios efectivamente presentados cubre el alcance de la afirmación de cien operaciones anunciada por Jones; su traductor general conserva una prueba matemática escrita que todavía no está íntegramente formalizada. No se establece optimalidad ni prioridad histórica de las técnicas empleadas.
++Presentamos un sistema diofántico fijo que representa la relación de emisión de una máquina de registros con numeración explícita. Para cualesquiera enteros positivos $e,p$, el programa de código $e$ emite $p$ si y sólo si existe una asignación de 45 testigos positivos que satisface 28 igualdades. La evaluación de sus dos lados, con reutilización de resultados, utiliza 28 sumas, 16 restas y 56 multiplicaciones. Construimos además una presentación equivalente con 145 testigos positivos y 128 igualdades, cuya comprobación utiliza exactamente 44 sumas y 56 multiplicaciones, sin restas ni reutilización de resultados calculados entre ecuaciones. La construcción codifica ejecuciones mediante una tabla fija de 1.289 fichas; un producto entero comprueba la selección y las adyacencias, y un sistema basado en ecuaciones de Pell impone una escala potencia de dos y restricciones de soporte binario. La equivalencia con emisión, el enlace con los artefactos físicos y el recuento aritmético cuentan con certificados Lean. Un corolario extiende esta representación a la demostrabilidad en cálculos finitarios efectivamente presentados; su compilador general conserva una justificación matemática escrita fuera del kernel. La cota se refiere al modelo declarado, con constantes enteras fijas de tamaño arbitrario como hojas gratuitas. No se establece la misma cota si se cobra su construcción ni se identifica este contrato con todos los detalles del usado históricamente por Jones. No se establece optimalidad ni prioridad histórica de las técnicas empleadas.
+ 
+ **Palabras clave:** representación diofántica universal; complejidad aritmética; máquinas de registros; mosaicos; ecuaciones de Pell; certificación formal.
+ 
+@@ -45,7 +45,24 @@
+ 
+ Las constantes y las listas se fijan antes de elegir las entradas. La cuantificación existencial restringe los testigos a $\mathbb N_{>0}$. La lectura de hojas, las comparaciones de igualdad y el dominio se declaran separadamente del presupuesto aritmético. No se dispone de divisiones, potencias de exponente variable, accesos a bits o búsquedas como primitivas del verificador.
+ 
++El presupuesto cuenta operaciones aritméticas de un verificador explícito; no expresa un mínimo. Las doce constantes pueden tener cualquier tamaño finito; $\Theta$ tiene 170.149 bits. No se cobra su construcción o lectura, ni se acota el tamaño de parámetros y testigos. El sistema original utiliza cien puertas con reutilización; expandir cada ocurrencia en árboles da 232 operaciones, y compartir sólo dentro de cada igualdad da 191. La presentación AM utiliza cien operaciones sin compartir resultados calculados entre ecuaciones.
++
+ Usaremos $a\mathbin{\&}b$ para la intersección de los soportes binarios de dos naturales. Este símbolo aparece en las pruebas que interpretan las ecuaciones; no designa una operación primitiva del circuito.
++
++### 2.3. Notación y ámbitos
++
++| Símbolo | Ámbito y significado |
++|---|---|
++| $e,p$ | Parámetros: código de programa y valor emitido. |
++| $q=1289$, $M=461$, $D=2^{22}$ | Tabla fija: número de fichas, cota de colores y base de campos. |
++| $R,W,J$; $w,N$ | Radio y potencias exteriores $W=R^w$, $J=R^N$. |
++| $d=(e+p)^2+e$, $c$ | Dato inicial y testigo de transporte de §5.3. |
++| $H_o$ | Máscara exterior $K_o(G+J)$. |
++| $t,u$ en el apéndice A | Cocientes exteriores $Rt=W$, $Wu=J$. |
++| $t=s_0$, $Y=s_4$, $B=2t$, $s=t+Y$ | Notación local del puerto de Pell en §6 y S2. |
++| $n=L$, $m=L+2P$, $a=L-1$, $b=P$ | Parámetros e índices locales de S2. |
++| $H$ en S2 | Resto de margen: $\mu-(4z_{26}-3)T$; distinto de $H_o$. |
++| $q$ como cociente en un lema local | No designa el número de fichas; prevalece la definición del lema. |
+ 
+ ## 3. Enunciados principales
+ 
+@@ -170,6 +187,8 @@
+ 
+ ### 5.3. El enlace con la entrada
+ 
++Esta lectura se aplica después de establecer en §7.1 las cotas exteriores, en particular $2c<W$, y la escala potencia de dos. Aquí se explica el mecanismo del residuo; no se usan esas cotas como premisas todavía no demostradas de la escala.
++
+ Las ecuaciones exteriores incluyen
+ 
+ $$I=d+(R-2)c,\qquad I+I_b=G_w,$$
+@@ -200,8 +219,9 @@
+ 
+ **Lema 5 — Sistema de Pell.** Sean $L,P,J$ enteros con $L\ge3$, $P>0$ y $1<J\le L$. Considérense las igualdades E12–E28 con $n=L$ y $m=L+2P$, y sus 29 coordenadas internas estrictamente positivas. Entonces:
+ 
+-1. Si existen esas coordenadas, $J$ es potencia de dos y $(L-1)\mathbin{\&}P=0$.
+-2. Si además $P$ es par, la condición de ser $J$ potencia de dos y la disjunción anterior garantizan la existencia de esas coordenadas.
++Existen esas coordenadas si y sólo si $J$ es potencia de dos, $(L-1)\mathbin{\&}P=0$ y $P$ es par.
++
++La necesidad adicional de paridad se prueba en S2, P5: para $P$ impar el primer término omitido es positivo y domina la cola, mientras los márgenes fuerzan un error no positivo. Esta precisión pertenece a la prueba escrita; los terminales Lean citados mantienen su lectura sin hipótesis de paridad y su construcción bajo paridad.
+ 
+ La condición $L\ge3$ permite aplicar la dirección constructiva formalizada con $a=L-1\ge2$. En el sistema exterior se cumple incluso $L>J\ge R>\Theta>4$. No se utiliza la paridad de $P$ antes de obtener la escala en la dirección de lectura. La prueba completa y la correspondencia con sus tipos formales están en S2 y S6.
+ 
+@@ -311,6 +331,8 @@
+ 
+ $$T\vdash P\iff\exists w\in\mathbb N_{>0}^{145}\ M_{\mathrm{AM}}(e_T,\ulcorner P\urcorner,w).$$
+ 
++Los códigos $\ulcorner P\urcorner$ son positivos. Si la presentación original usa códigos $k\in\mathbb N$, se transportan mediante $k\mapsto k+1$ y se recuperan mediante la inversa sobre positivos; no se aplica el teorema 2 con salida cero.
++
+ Retenida la presentación, una asignación aceptada permite recuperar efectivamente una derivación de $P$.
+ 
+ **Demostración.** Enumeremos por etapas los axiomas y las instancias de reglas publicadas. En la etapa $s$ se vuelven a considerar las instancias anteriores y las derivaciones finitas disponibles. Cada regla tiene finitas premisas; el máximo de las etapas en que aparecen sus justificaciones garantiza que toda derivación finita termina siendo incorporada. La inducción en las líneas certificadas da corrección y la inducción en el árbol de derivación da completitud.
+@@ -318,6 +340,8 @@
+ En cada etapa se conserva una derivación concreta junto a cada conclusión, y se vuelven a considerar todas las instancias publicadas hasta entonces, no sólo las nuevas. Una premisa aparecida tarde no hace perder una regla publicada antes. Se emiten pares derivación/conclusión. Un algoritmo efectivo de simulación por cintas, pilas y macros de registros produce un programa v1; una proyección conserva sólo el canal público de conclusiones. Su código es $e_T$, calculado antes de recibir la proposición. Se transporta $P$ mediante su texto binario, sin consultar su demostrabilidad. Aplicar el teorema 2 da la equivalencia.
+ 
+ Si una asignación es aceptada, la corrección garantiza una emisión pública de $\ulcorner P\urcorner$. Reenumerar las derivaciones de la presentación hasta ese evento termina y devuelve una prueba. Esta recuperación puede ignorar los valores de los testigos después de comprobarlos. Su tiempo y su salida no están acotados por las cien operaciones del verificador. $\square$
++
++La comprobación AM usa cien operaciones aritméticas y 128 comparaciones de igualdad. El dominio contiene 145 testigos positivos y dos parámetros positivos: 147 condiciones de dominio, declaradas aparte y no contadas como puertas. Para el sistema original son 28 comparaciones y 47 condiciones de dominio. Ni generar el enumerador, ni buscar testigos, ni recuperar la derivación pertenecen a esas cien operaciones.
+ 
+ La efectividad pertenece a la hipótesis de presentación: cuantificar en Lean sobre funciones abstractas que publican listas no demuestra que esas funciones sean computables. La prueba matemática del compilador general y sus invariantes se conserva en el dossier; su mecanización completa no forma parte del certificado terminal actual. El suplemento S3 precisa el argumento escrito y sus extremos formalizados.
+ 
+@@ -335,12 +359,15 @@
+ | `H100AM.certificadoAM` | Emisión, 44 sumas, 56 productos y 128 igualdades. |
+ | `H100AM.indice_exacto` | Índice exacto del segundo punto de Pell. |
+ | `H100AMV1E.equivalencia` | Sistema AM↔materialización de su verificador. |
++| `RevisorClaude.certificado_v1` | Emisión↔existencia positiva para AM-v1, constantes del JSON y recuento. |
+ 
+ Los terminales semánticos declaran únicamente `propext`, `Classical.choice` y `Quot.sound`. Los contadores y algunas comprobaciones elementales tienen dependencias menores. El control de los bytes usados por el elaborador y el de los tipos comprobados por el kernel son obligaciones complementarias.
+ 
+ La distribución H100-3 documenta 207 módulos del núcleo consolidado: 184 de base y 23 copias reducidas a declaraciones necesarias. Conserva una adaptación explícita de una táctica en `PrefijoHorner`. No se presenta esa consolidación como una recompilación fría de los 300 módulos históricos. Los diez módulos adicionales cuentan con recibos de compilación satisfactorios. La receta distribuida reconstruye los 207 y después los diez desde bibliotecas nuevas.
+ 
+-La auditoría externa que acompaña este borrador comprobó integridad, transformaciones algebraicas, referencias, fuentes y recibos. No ejecutó Lean 4.36.0 por ausencia del compilador. Por tanto, distingue la aceptación registrada por el proyecto de una futura reproducción fría independiente.
++La revisión externa de Claude documenta una reproducción fría en Linux con Lean 4.36.0: 207 módulos del núcleo y diez adicionales, todos con salida cero. Sus controles verifican 17 terminales; un módulo nuevo, [ComposicionV1Claude.lean](certificados/ComposicionV1Claude.lean), enlaza AM-v1 con la emisión y las constantes de su JSON. Su [registro de compilación](revision/REGISTRO-COMPOSICION-V1.md) documenta salida cero y los tres axiomas estándar para ambos terminales nuevos. El [informe completo](revision/REVISION-CLAUDE-MOSAICO-100-v0.2.md) distingue prueba escrita, compilación y ensayos finitos. La preparación editorial de v0.3 cotejó los recibos, los hashes de las fuentes y los 207 logs; no volvió a ejecutar Lean. No se reclama una recompilación de toda la cadena histórica en Lean 4.35.
++
++En esa réplica, dos intentos fallaron por memoria; el tercero terminó con un trabajador y swap. Se observaron unos 15 GB de memoria de trabajo para Circuito y 7.606 s para el núcleo, cifras específicas de ese entorno. 198 de 207 objetos coincidieron byte a byte con los distribuidos en Windows y nueve difirieron, pese a compilar satisfactoriamente las mismas fuentes. La [receta del suplemento](revision/REPRODUCIR-AM-V1.md) precisa versiones, memoria y separación de artefactos.
+ 
+ Tres huellas fijan los objetos matemáticos principales:
+ 
+@@ -350,13 +377,13 @@
+ | `MOSAICO-100-AM.json` | `e42a0180c381e8583d445768d2868532f71aee34f1d068bbf1192c20750005e5` |
+ | `MOSAICO-100-AM-v1.json` | `65bfceac85ba3704e9187156cf7cbe29eb4438b2f579d13bad73451228c2770f` |
+ 
+-El caso $e=501196$ decodifica INC, OUT y HALT: emite uno y se detiene. El dossier conserva la prueba positiva para $(501196,1)$ y la exclusión formal del par $(501196,4194305)$ en el circuito final. Este segundo par fue un contraejemplo a un recorte anterior que conservaba una suma de complementos pero había perdido una restricción de soporte. Su conservación como regresión permite distinguir artefactos del mismo coste con semánticas diferentes.
++El caso $e=501196$ decodifica INC, OUT y HALT: emite uno y se detiene. El dossier conserva la prueba positiva para $(501196,1)$ y la exclusión del par $(501196,4194305)$ en el circuito final, deducida de `ContraEjemplo23.espurio` y la equivalencia `H23.Terminal.emision`. Este segundo par fue un contraejemplo a un recorte anterior que conservaba una suma de complementos pero había perdido una restricción de soporte. Su conservación como regresión permite distinguir artefactos del mismo coste con semánticas diferentes.
+ 
+ ## 11. Relación con Jones y límites de la contribución
+ 
+ En [1, p. 338], la resta se cuenta como una forma de suma y se distingue el coste del sistema del de una ecuación única. En [2, p. 862], la medida comprende sumas, restas y productos para comprobar una solución propuesta. En [3, p. 553], la resta vuelve a describirse como suma con signo. Por ello, eliminar las restas no repara una prohibición histórica: proporciona una presentación positiva más restrictiva que la evaluación entera original.
+ 
+-Existe comparabilidad sustancial de la medida aritmética. No se ha identificado en los pasajes históricos un contrato idéntico al modelo v1 para todos los detalles de lectura, almacenamiento y constantes. La versión AM concreta la comprobación como cien operaciones independientes, pero no reconstruye el DAG histórico ni audita retrospectivamente el recuento de Jones.
++La comparación exige distinguir las convenciones. El teorema 1 cuenta puertas de un DAG con reutilización entre igualdades; sus expresiones expandidas no tienen coste cien. El teorema 2 proporciona cien operaciones independientes y elimina esta dependencia del almacenamiento de resultados calculados. Ambas versiones suministran gratuitamente constantes enteras fijas de tamaño arbitrario, que codifican la tabla del intérprete. No se establece una cota de cien si se exige construir esas constantes desde coeficientes pequeños. No se ha identificado un contrato histórico idéntico en todos estos detalles; la presentación AM no reconstruye el circuito histórico ni audita retrospectivamente el recuento de Jones.
+ 
+ La formalización de relaciones diofánticas tiene antecedentes que deben distinguirse de una cota operacional concreta. Carneiro [4] formaliza en Lean la representabilidad diofántica de la exponenciación, con resultados sobre Pell. Larchey-Wendling y Forster [5] mecanizan DPRM en Coq mediante una cadena que pasa por máquinas de Minsky y FRACTRAN. Bayer y David [6] formalizan en Isabelle/HOL una construcción cuantitativa de pares universales relativos al número de incógnitas y al grado, con un teorema de transferencia que parte de un par universal sobre los naturales. Estos objetos de certificación son diferentes del presupuesto de puertas de un verificador fijo. No se deriva de esta comparación una reivindicación de primera formalización de DPRM, de Pell o de representaciones universales, ni se cierra la prioridad de una certificación específica de cien operaciones.
+ 

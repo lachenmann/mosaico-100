@@ -1,0 +1,13 @@
+{
+  "ensayo": "Segundo ZIP provisional, previo al cierre de los capítulos D y C y a la firma final",
+  "manifiesto_sha256": "50887ed45694eae0ab8f966fe8d1ef490063e4436514cf572d236d2569c1a92e",
+  "archivos_cotejados": 566,
+  "objetos_recompilados_coincidentes": {
+    "Circuito": "e61c191d0ef0ef6c6292a37d833312829199823c4831650c2fa5cc983d23ca54",
+    "Mosaico162": "a0d037abc756069f02f9272dd6ace42852d2cc30a84541d1f2f22313b67fc6f1",
+    "MosaicoLiteral": "063f4826267ea913dfe826d0ca121773fb50730f9aedb65c110b4eb70863d67e",
+    "PrefijoRef": "9bb2215c864844a7661a11676cbfcb1af0ea89f7658be17f17e3acc73a2781ec"
+  },
+  "dag_final": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+  "cambio_de_serializacion_rechazado": true
+}

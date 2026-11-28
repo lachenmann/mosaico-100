@@ -1,0 +1,16 @@
+{
+  "pruebas": 10,
+  "resultados": [
+    "replica_sintetica_intacta_aceptada",
+    "objeto_nucleo_alterado_rechazado",
+    "objeto_adicional_alterado_rechazado",
+    "fuente_nucleo_alterada_rechazada",
+    "fuente_adicional_alterada_rechazada",
+    "axioma_no_permitido_rechazado",
+    "version_incompatible_rechazada",
+    "ambos_terminales_permitidos_aceptados",
+    "terminal_ausente_rechazado",
+    "axioma_terminal_no_permitido_rechazado"
+  ],
+  "Lean_ejecutado": false
+}

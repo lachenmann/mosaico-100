@@ -1,0 +1,679 @@
+{
+  "biblioteca": "continuacion-drvoxsuh",
+  "base": {
+    "biblioteca": "limpia-g_pgaa0z",
+    "manifiesto": "56bce5332a54c63a4c09e3336e11fc25452760d64ac66250ee0f5a92ff94834b"
+  },
+  "modulos": 72,
+  "objetos": {
+    "Contra100": {
+      "fuente": "Contra100.lean",
+      "sha256_fuente": "7e43e584bf04a9f7741e5e4113d9e27556ecd0960540942e44bd72d9e142132f",
+      "sha256_objeto": "ff14e48dfa5efa41fde2a4a0e1799b3d133845ee2d98482976ff04a9e4062532",
+      "importa": [
+        "Bloques"
+      ]
+    },
+    "Arma104": {
+      "fuente": "fisico/104/Arma104.lean",
+      "sha256_fuente": "070a111558080e766a0bf4ac77f1f3a18625a3ea52eb4e7997360cd245c29ba7",
+      "sha256_objeto": "25389b03acc8f0fe7701681b72e96f21f1adb3a05d3f19e416db3812e8095fd2",
+      "importa": [
+        "Geometria104",
+        "D22Campo"
+      ]
+    },
+    "CargaPos104": {
+      "fuente": "fisico/104/CargaPos104.lean",
+      "sha256_fuente": "f90f3127baf3d5ce6f5929d73e900991c2c921f9b3b9de5f0c8bdcb848ac7aa7",
+      "sha256_objeto": "4aec0956abf2b8c701966c5d4418e71225982f75de9700aedfd3c1ff9184c312",
+      "importa": [
+        "Entrada104",
+        "D22Entrada"
+      ]
+    },
+    "CompletaRaster104": {
+      "fuente": "fisico/104/CompletaRaster104.lean",
+      "sha256_fuente": "679f32d43885e100f4665899667c9bde74c96ac5843f5947530bd73f3ac69ffe",
+      "sha256_objeto": "f0e1172b58637a39435d09a9f2b6bf7a5ffc8f02488b997991bd2bad52dfa1cd",
+      "importa": [
+        "CargaPos104",
+        "Seleccion104",
+        "Arma104",
+        "VinculoCampos104",
+        "Parcial104"
+      ]
+    },
+    "CompletoGlobal104": {
+      "fuente": "fisico/104/CompletoGlobal104.lean",
+      "sha256_fuente": "f9a648d75f297061c53586be1095a5a7dfdbcd59f679364f1d44a715220c79ed",
+      "sha256_objeto": "3e3866c177190c770cdcbda7849206f76393b6f03b7fcd776c0c55f469c290b8",
+      "importa": [
+        "Junta104",
+        "Historica104"
+      ]
+    },
+    "ConstFis104": {
+      "fuente": "fisico/104/ConstFis104.lean",
+      "sha256_fuente": "3192a5fc334967b3a7950be5615f5afb95fb6072354827e726b245e2ab06951c",
+      "sha256_objeto": "7ca123e3b321a5439e43182212ed838cbf27cd7d885e9cfde8295fb7cb67ccd5",
+      "importa": [
+        "Lean"
+      ]
+    },
+    "Datos104": {
+      "fuente": "fisico/104/Datos104.lean",
+      "sha256_fuente": "1296f668b4d2dce0c3c375707c7613850d48a33391d9e09d5c4452d0e1214dce",
+      "sha256_objeto": "6223b059a5b779247592514190bfa510ccaf90a5a793f58b87186e6e8d41425c",
+      "importa": [
+        "ModeloC22",
+        "ConstFis104"
+      ]
+    },
+    "DesdeRaster104": {
+      "fuente": "fisico/104/DesdeRaster104.lean",
+      "sha256_fuente": "845218297c84f022d7ab7a1a6799827beece97227064e31e35be36eb4c5ac528",
+      "sha256_objeto": "387ac09fcb959fe98135817b47ee6e0132a8f62d2f57468af545257f02b07ac2",
+      "importa": [
+        "Celdas104"
+      ]
+    },
+    "Fisico104": {
+      "fuente": "fisico/104/Fisico104.lean",
+      "sha256_fuente": "ff2c5857234cd40ea6de570e655980a6024e71f729d074d12411852d6acfd70a",
+      "sha256_objeto": "2296bfb903da74ceb8c5e9d60686ab4015629498b70b939647c3b260fccc1f0b",
+      "importa": [
+        "Datos104",
+        "Eqs117",
+        "Universal21",
+        "Lean"
+      ]
+    },
+    "Geometria104": {
+      "fuente": "fisico/104/Geometria104.lean",
+      "sha256_fuente": "9ad529665895cd43207600cb64b25e93c9cec1a0cb18af49378c644174de18b7",
+      "sha256_objeto": "e5d3c10791cb39e1faf716fc165545dda73b9282ae67c5f1570cb4b97d3895bf",
+      "importa": [
+        "Datos104"
+      ]
+    },
+    "Junta104": {
+      "fuente": "fisico/104/Junta104.lean",
+      "sha256_fuente": "abe3fe362af8f14383c3fc62e03441aaf6f16406209a72a9209d107b3dff096e",
+      "sha256_objeto": "b60b3bfb949da03e44b365b9c88704f087cb5bee1330da9a9261383334f4a0b1",
+      "importa": [
+        "CompletaRaster104",
+        "Trayecto104",
+        "InicioAnchos104"
+      ]
+    },
+    "Lectura104": {
+      "fuente": "fisico/104/Lectura104.lean",
+      "sha256_fuente": "8885f7b8e6c781e3625d4445f1671d20e339e601f740d78d1c9edafa1c473e92",
+      "sha256_objeto": "573e1eebb783f1e4d16c673e3c7fa98210bfae7572044f4bbf0780db733c49b0",
+      "importa": [
+        "Geometria104",
+        "Entrada104"
+      ]
+    },
+    "Modelo104": {
+      "fuente": "fisico/104/Modelo104.lean",
+      "sha256_fuente": "eabcc7186ac0e834451b6c51dd08b6be2cfbc842805e21bdfc57a4d2ce8d5e54",
+      "sha256_objeto": "eae2659e0e6b17f191163b912d00d4a9400cbed9d0bc01aae59ee8826006e4d3",
+      "importa": [
+        "Fisico104",
+        "Paridad116",
+        "Ajuste117"
+      ]
+    },
+    "Parcial104": {
+      "fuente": "fisico/104/Parcial104.lean",
+      "sha256_fuente": "806a263414980d3170872ede80eb817870e63609e6d6182230b4242673d2c661",
+      "sha256_objeto": "d667144155fe3f853c5e8f824eeb872dc4c8c9a66d09c577f05fcf9de4b98a15",
+      "importa": [
+        "Modelo104",
+        "Certificado117"
+      ]
+    },
+    "Seleccion104": {
+      "fuente": "fisico/104/Seleccion104.lean",
+      "sha256_fuente": "e35d148b35f7e94c0503f04337ba8ec67663f1f991e06b68c565690d0d979db1",
+      "sha256_objeto": "bbc89259e6bb794eee03107e33ed9b203adcddab272e2ec3fd918c10c59bcc2b",
+      "importa": [
+        "DesdeRaster104",
+        "ModeloC22"
+      ]
+    },
+    "Trayecto104": {
+      "fuente": "fisico/104/Trayecto104.lean",
+      "sha256_fuente": "88b671686dee8fefc649c11b6955bf20171f54141556bdb390d8f63102170d2f",
+      "sha256_objeto": "e6ae0d5893f7c8a074d15d5d4fef56913a85ac24c2ff2629ebce52188e3ca3f7",
+      "importa": [
+        "Pasos104",
+        "Operacion104",
+        "Rectangulo104"
+      ]
+    },
+    "VinculoCampos104": {
+      "fuente": "fisico/104/VinculoCampos104.lean",
+      "sha256_fuente": "65001af1be8e36f3d1d6263294ed45ae2015c6bc68239819edb321626c6a811a",
+      "sha256_objeto": "23f0bcbfd8b71c76f8b9a343520d96ec29cdd7f99b9936b121d80743cba57c96",
+      "importa": [
+        "ConstFis104",
+        "Coeficientes104"
+      ]
+    },
+    "Arma115": {
+      "fuente": "fisico/115/Arma115.lean",
+      "sha256_fuente": "e95997565a541b20acf3e0938e3012e2abb374a0fff932e47736c2c84e37a633",
+      "sha256_objeto": "cb88f7c9f6e0335ae5906f441d02a3302038cb4ed5a952e0216e3fd761819fa3",
+      "importa": [
+        "C22Fisico",
+        "ModeloC22",
+        "C22Techo"
+      ]
+    },
+    "Certificado115": {
+      "fuente": "fisico/115/Certificado115.lean",
+      "sha256_fuente": "3d96a9afb286f4f6040a40c21f6dde3a22c693f0dd00b6ef14674d0d19c87557",
+      "sha256_objeto": "09f96e5c24595a0cf907d216cbbb56883bed2107eee5b73d3e3514f64db225a7",
+      "importa": [
+        "Modelo115",
+        "Completo115",
+        "Sonido115",
+        "Certificado117"
+      ]
+    },
+    "Completo115": {
+      "fuente": "fisico/115/Completo115.lean",
+      "sha256_fuente": "5b346bd17888bd82dd289ce86a19eabaf16126bbfed469ab6f50375e1bc1901c",
+      "sha256_objeto": "2537eda18839dcf06ccbd226c464393da3303aed4b7f13fdc402a08f2136ffa5",
+      "importa": [
+        "D22Entrada",
+        "D22Arma",
+        "D22Campo",
+        "C22Construye",
+        "RectPos115",
+        "Arma115",
+        "Grande115",
+        "EscalaTestigo115"
+      ]
+    },
+    "Datos115": {
+      "fuente": "fisico/115/Datos115.lean",
+      "sha256_fuente": "7da41b81aec080efe73cf25e909a871dac3057c475d25c4a3075c7da73c19f02",
+      "sha256_objeto": "e1b00641c8f48ee32be1944a92b7f789e83008bd60c1caa387beda5ca6d4675b",
+      "importa": [
+        "DatosEscala"
+      ]
+    },
+    "EscalaTestigo115": {
+      "fuente": "fisico/115/EscalaTestigo115.lean",
+      "sha256_fuente": "a8674f7e65d4ad7e8ac6ff35cf48663265c0a226eed01bfff80a3c7ce9ea5735",
+      "sha256_objeto": "e289b247ecf09ca874d49888eba82d138794b703265e6cd8ce4e76e468b73892",
+      "importa": [
+        "DatosEscala",
+        "Certificado22"
+      ]
+    },
+    "Fisico115": {
+      "fuente": "fisico/115/Fisico115.lean",
+      "sha256_fuente": "d5f37b6958ded85132c6b662bb8479f5b4fc4bec13f4e1e373765af0a38a27a4",
+      "sha256_objeto": "aae6fc0f727524d839dd65f9f9150f76e1631947f922ca694b8e7187a62d62c4",
+      "importa": [
+        "Datos115",
+        "Eqs117",
+        "Universal21",
+        "Lean"
+      ]
+    },
+    "Grande115": {
+      "fuente": "fisico/115/Grande115.lean",
+      "sha256_fuente": "8515a3a5abd8d33ae373dacd1d78d30c2d1041311156f4bbef36f6f4508b5792",
+      "sha256_objeto": "baeb19bf52815c4d4ea51f8c64cceebcb6f9a1276b777fff515e67f7ce8d4e8f",
+      "importa": [
+        "Datos115",
+        "Escala116"
+      ]
+    },
+    "Modelo115": {
+      "fuente": "fisico/115/Modelo115.lean",
+      "sha256_fuente": "8aa94edeccd04282a3f9899ce520868837b18f13c7e9ee7d5ba7f92f56292996",
+      "sha256_objeto": "421d2ff7e7ada1ee96c40131fb3ec9dfc4561b8c18926b00df4625264d335d9f",
+      "importa": [
+        "Fisico115",
+        "Paridad116",
+        "Ajuste117"
+      ]
+    },
+    "Parcial115": {
+      "fuente": "fisico/115/Parcial115.lean",
+      "sha256_fuente": "924cbfa38e1e9f8ad91a66f2a72882fc27e23274f4fa3608a4f452aed6b8aa67",
+      "sha256_objeto": "19d596dd754c594b3edcdff1ed6749de687b7a6e87ab99ea7542e9fa4e78b43e",
+      "importa": [
+        "Modelo115",
+        "Certificado117",
+        "Completo115"
+      ]
+    },
+    "RectPos115": {
+      "fuente": "fisico/115/RectPos115.lean",
+      "sha256_fuente": "83412a02c08d1f6c0e2b14add2f61fc352564c4fe670ea69a0a3c10ae052f149",
+      "sha256_objeto": "03a7111045a37d93322c5d13f1dbbae41eac6bc1db2441de7698cee7ac1af3ab",
+      "importa": [
+        "D22Entrada"
+      ]
+    },
+    "Certificado116": {
+      "fuente": "fisico/116/Certificado116.lean",
+      "sha256_fuente": "5f6e210d8e813110efa43dc28db59aef4ba878588cf982dd2b4d597372807240",
+      "sha256_objeto": "1c01a5171d19f618d271b7bc1779adf5e24fb4dcfbf839cfeca08faf9c7270b0",
+      "importa": [
+        "Modelo116",
+        "Certificado117",
+        "Escala116"
+      ]
+    },
+    "Fisico116": {
+      "fuente": "fisico/116/Fisico116.lean",
+      "sha256_fuente": "fe3f54a93ccfe458e77fef239431eec9f138edb9c6698edaa942064f6ee516c0",
+      "sha256_objeto": "bf354c3c0abb2edfce22658097024133c3e54472d2ae2aa9acb9adee2df3cb35",
+      "importa": [
+        "DatosEscala",
+        "Eqs117",
+        "Universal21",
+        "Lean"
+      ]
+    },
+    "Modelo116": {
+      "fuente": "fisico/116/Modelo116.lean",
+      "sha256_fuente": "9900377c9295cf1b253cee504ab6bdfa3af27b65ba304b0ea8574563e779f2a7",
+      "sha256_objeto": "346be8bd7131d28a3f8df2b74d04c80460d6cada1a201939cb6272b2ff6fc377",
+      "importa": [
+        "Fisico116",
+        "Paridad116",
+        "Ajuste117"
+      ]
+    },
+    "Ajuste117": {
+      "fuente": "fisico/Ajuste117.lean",
+      "sha256_fuente": "56d6eba6ce74d642c5d26b322c750bd483c59588d5995c45be7cb9154279da57",
+      "sha256_objeto": "a24853768be1022c6f56c393beaa05ec9e782f45a08a24eb7c2c27ae0d3054f1",
+      "importa": [
+        "Eqs117"
+      ]
+    },
+    "Certificado117": {
+      "fuente": "fisico/Certificado117.lean",
+      "sha256_fuente": "c813971d29dc5ce15a81996c2c822ce4bbfcf3db01b29a1606b8176015214ccd",
+      "sha256_objeto": "4815291d36364d1c8cd4df0e40b1bf369ebd44bb12eff46136d703c92da6dd8c",
+      "importa": [
+        "Modelo117",
+        "Certificado22",
+        "Pell117"
+      ]
+    },
+    "Eqs117": {
+      "fuente": "fisico/Eqs117.lean",
+      "sha256_fuente": "7996833bbecd1cbfcb84d610322422135d90a9d7781b6520e4ff79a5d4073e54",
+      "sha256_objeto": "a0600bb14a0db0760ebc6d564d0523e4fbe6e47c8d3524dc6b2c48aa49abada2",
+      "importa": [
+        "B22Quinto"
+      ]
+    },
+    "Fisico117": {
+      "fuente": "fisico/Fisico117.lean",
+      "sha256_fuente": "6ebaca49f711a5dd4d47c8c71690e92046cb195994b3672d43c4df3b65b66f08",
+      "sha256_objeto": "a333730b5b666b7ee4abfa1de731a5c599ba20beb92a614dc42596d30d6c7725",
+      "importa": [
+        "ModeloC22",
+        "Eqs117",
+        "Universal21",
+        "Lean"
+      ]
+    },
+    "Modelo117": {
+      "fuente": "fisico/Modelo117.lean",
+      "sha256_fuente": "723d785a6740225b6861e52fa78cbc37f0c71e27a7f65094d4aff439d0cc172c",
+      "sha256_objeto": "99015a3a270cbc69f3bab17aa30910d6a8f431e67a697f986873c3fd04a28a95",
+      "importa": [
+        "Fisico117",
+        "Ajuste117"
+      ]
+    },
+    "Calendario115": {
+      "fuente": "pell/Calendario115.lean",
+      "sha256_fuente": "9379d639ffc5dc274ba0eb5ca6862d690e08709fd6db0b5967b01c00928c7ad6",
+      "sha256_objeto": "1999f1fddd84d5be74ec7a95a55fab7b7640d66349294ff0a263dba85b0854fb",
+      "importa": [
+        "C22Geometria"
+      ]
+    },
+    "Historica104": {
+      "fuente": "pell/Historica104.lean",
+      "sha256_fuente": "f0d5027d055ae26b8897edd10030a17ba811cd45d5d546814f7f7d015a1d0041",
+      "sha256_objeto": "a19d775b5a5bcec037d3f9c066ee207c0bfb95e099bc2ab799defeccbed287a1",
+      "importa": [
+        "Rectangulo104",
+        "A21Historia"
+      ]
+    },
+    "Inicio104": {
+      "fuente": "pell/Inicio104.lean",
+      "sha256_fuente": "d2dab0b4efb34ed390a7e96359c174b4c7d3e9815c6f79a78111768b66a3e177",
+      "sha256_objeto": "e32e07a60b02c3bc558a05abc8a368a991bc28c4b744c2a641273d0bcf05e9ec",
+      "importa": [
+        "Filas104",
+        "Celdas104",
+        "A21Techo"
+      ]
+    },
+    "InicioAnchos104": {
+      "fuente": "pell/InicioAnchos104.lean",
+      "sha256_fuente": "be0d8c127a6d2e5c44174988ca9c7a0ded4c291edfc0a934f113e1a8be19bbd4",
+      "sha256_objeto": "dec59840fee53c57857cd8e9cba5bf8c833dd487e5d665bdcd6682442fecc543",
+      "importa": [
+        "Inicio104",
+        "Operacion104"
+      ]
+    },
+    "Lectura115": {
+      "fuente": "pell/Lectura115.lean",
+      "sha256_fuente": "2ff71c0181107fb00fb051d598a4739c73ff8ba895e7a8622320848f6383f026",
+      "sha256_objeto": "eee32c2913d6bacc7d53d509a05cdde009880a23e56cd7698877e85871b1a4cc",
+      "importa": [
+        "Datos115",
+        "Calendario115",
+        "LecturaC22"
+      ]
+    },
+    "Paridad116": {
+      "fuente": "pell/Paridad116.lean",
+      "sha256_fuente": "ab5381a88d972519534abe34fd6f979e2158ad5c0c3645348ce770d9945eb0fa",
+      "sha256_objeto": "9690c22f9281e89d5140534928e9ae7232105a9ec4ccb85dd07d0417c40bed01",
+      "importa": [
+        "B22Quinto"
+      ]
+    },
+    "Pell117": {
+      "fuente": "pell/Pell117.lean",
+      "sha256_fuente": "40c0c40bb2a8a882514dece828f4dbc58394dab2c18effc782955c7289e14583",
+      "sha256_objeto": "58d14dfb5398009a661e5cb2fee314d543965c48c8f0d1f4f2f4306df29e5d84",
+      "importa": [
+        "B22Puerto"
+      ]
+    },
+    "Rectangulo104": {
+      "fuente": "pell/Rectangulo104.lean",
+      "sha256_fuente": "2a4d3b89bcf2f6786d748592334ff3658ccc1f39f237383371bae4b8ce624d87",
+      "sha256_objeto": "1a01962a6f8c1dfb30bcb674fe3b7e3fff15b9466aeedb2969c6271ccb42282c",
+      "importa": [
+        "Filas104",
+        "Celdas104"
+      ]
+    },
+    "SinCorte": {
+      "fuente": "pell/SinCorte.lean",
+      "sha256_fuente": "dd53225f23577ffbf2229f59183d93506b376f63269cd10c3d11094a4a4020b4",
+      "sha256_objeto": "9d0e1da0d380b15606df474ea4f03eae9470d8016e03e7afe9e639a840bcba55",
+      "importa": [
+        "Pell117"
+      ]
+    },
+    "Certificado104": {
+      "fuente": "pistas-direccion/Certificado104.lean",
+      "sha256_fuente": "ab9510ad38f525c8bb341af4cafe92db56be1a5b15d6ecd417cfdf84eea17f9d",
+      "sha256_objeto": "4c99086fd81f4e724fd42e0ad03d6ad74e66ef4e6e9a04c588b5697c72221aa9",
+      "importa": [
+        "Sonido104",
+        "CompletoGlobal104",
+        "Parcial104"
+      ]
+    },
+    "Hileras104": {
+      "fuente": "pistas-direccion/Hileras104.lean",
+      "sha256_fuente": "96e2f659a1ccfe2d4ae2a8949c924d1857aa0372fe202131c408e956c4664e6d",
+      "sha256_objeto": "64e8142fe0b5469007de0249ac0dcce2fa1b02c6f4d9dde7c45606cf0235e44c",
+      "importa": [
+        "Filas104",
+        "Celdas104"
+      ]
+    },
+    "Pasos104": {
+      "fuente": "pistas-direccion/Pasos104.lean",
+      "sha256_fuente": "fa63dd3e678bead8072cf18ed36cb1da8c5cb4a4b240d732479bdb35d1937d4b",
+      "sha256_objeto": "1458b9c4800e355b1cf58e21dd63cbafb023d9edea506e69497e52325842aae5",
+      "importa": [
+        "Preludio104"
+      ]
+    },
+    "Recorrido104": {
+      "fuente": "pistas-direccion/Recorrido104.lean",
+      "sha256_fuente": "23ba294593edb69a7aeec7d4fe159721de04e109da141d090c05b65bb96262cb",
+      "sha256_objeto": "723046fb51415b73c66e10c4e1977cb1ce980b6b37debe7317e76733cad6968c",
+      "importa": [
+        "Hileras104"
+      ]
+    },
+    "DatosEscala": {
+      "fuente": "prefijo/DatosEscala.lean",
+      "sha256_fuente": "01ca5d5f623873927f8c30621a6a0c79139eb7eb0589add9a3764d8d09adda75",
+      "sha256_objeto": "0b42adcaa25c85fce8d161eee8373a5f353e571be1d5422b75f36bbada7891f0",
+      "importa": [
+        "ModeloC22"
+      ]
+    },
+    "Escala116": {
+      "fuente": "prefijo/Escala116.lean",
+      "sha256_fuente": "b36f481b5d8c71813c2a62ea3480c18fac90418fb9b71dea699a8ba76923ba70",
+      "sha256_objeto": "3d3970a4556da83db6238bbcbbe0d4a15fc37da953112d45cb52892f205e92d4",
+      "importa": [
+        "DatosEscala",
+        "Certificado22"
+      ]
+    },
+    "Anchos104": {
+      "fuente": "prefijo/pistas/Anchos104.lean",
+      "sha256_fuente": "a98eaf40fbaf0e3f3bba77f3b06c35cfc10649defd1f319e8dcfc05ef6c8d28e",
+      "sha256_objeto": "7af226fda5956e4c4be66bd9459338e5f1ddd3a5a479b4a9e38c6cfa3814d265",
+      "importa": [
+        "A21Paso"
+      ]
+    },
+    "CabPre104": {
+      "fuente": "prefijo/pistas/CabPre104.lean",
+      "sha256_fuente": "5782ec83146297da2302382d38cca2f9dbe2d84dc45cef531d5b70bf319c3f66",
+      "sha256_objeto": "050bd6a7c328ceb82c4702853fd326b0113d0103f537be36554e305a2c866ec8",
+      "importa": [
+        "Filas104"
+      ]
+    },
+    "Campos104": {
+      "fuente": "prefijo/pistas/Campos104.lean",
+      "sha256_fuente": "58c1a67e47170cd4dbce842468e2d6429cfc62aa3566a2ddacda24ae6bbe68cb",
+      "sha256_objeto": "134a148ecd9093f39dd74ac4d3e148af5c244c2fd0591b4361a030c34ada2ead",
+      "importa": [
+        "C22Campos",
+        "H2Fichas",
+        "Lean"
+      ]
+    },
+    "Celdas104": {
+      "fuente": "prefijo/pistas/Celdas104.lean",
+      "sha256_fuente": "dcb37cb188509ea0be0081dd1dd7a76366d36a7806f4de294167bbcbe659df3c",
+      "sha256_objeto": "b77fbf7382999e1bd8d5d43d1cad9e01a21ceebbe28b080b5e690d4a75f61662",
+      "importa": [
+        "Campos104"
+      ]
+    },
+    "Clasifica104": {
+      "fuente": "prefijo/pistas/Clasifica104.lean",
+      "sha256_fuente": "276dd30caad99eb7d7cd4dcc7e0fde43ac7511b865035b3f942db788c48d3a87",
+      "sha256_objeto": "3ea658a1ca35dd1b594e1f040a148a86c7cd0f1c9a2728e27f7138c2604dd0da",
+      "importa": [
+        "Campos104",
+        "Preludio104"
+      ]
+    },
+    "Coeficientes104": {
+      "fuente": "prefijo/pistas/Coeficientes104.lean",
+      "sha256_fuente": "32ee50cfd450ebaba0fa4b08e95e84bbfeac94b1762321e7911ce08b3ba21d38",
+      "sha256_objeto": "f15acbe5cff0f20cf1195b7e529ffdce6ee5c179f44824e1569557584d6120e8",
+      "importa": [
+        "Campos104"
+      ]
+    },
+    "Entrada104": {
+      "fuente": "prefijo/pistas/Entrada104.lean",
+      "sha256_fuente": "a78a0c62b671d7805b701fbc5ff0d2d93ffc57a111ecc5aeb5c107b6df32a680",
+      "sha256_objeto": "69bacd66593c8111ac36d0dac677416d2552a5ffbfc0b6854bb1a58b0d8a2db0",
+      "importa": [
+        "A2Transporte",
+        "LecturaC22"
+      ]
+    },
+    "Filas104": {
+      "fuente": "prefijo/pistas/Filas104.lean",
+      "sha256_fuente": "65c294e882a86324e8485f6f42cbdf551a1e56591a671dfb127fbfb7368bb272",
+      "sha256_objeto": "09190944b12c7143eb67602a5867cc6f4234012bc1c34ec191b211d4beaa8f95",
+      "importa": [
+        "Clasifica104",
+        "H2Banco40"
+      ]
+    },
+    "Historia104": {
+      "fuente": "prefijo/pistas/Historia104.lean",
+      "sha256_fuente": "3dacb846893813a9e9ece4540c8369d84160d0acafa145c4c5a643cfee08e732",
+      "sha256_objeto": "b51a1f7275bb379b3661e35bf9ba072b1a7765ffddc5582aa70cce989d23ca28",
+      "importa": [
+        "Operacion104",
+        "Recorrido104",
+        "Pasos104",
+        "A21Historia"
+      ]
+    },
+    "Operacion104": {
+      "fuente": "prefijo/pistas/Operacion104.lean",
+      "sha256_fuente": "e807205eb965bc1231828e7920a2f6755f7b63df7e18af588ce418af1502656d",
+      "sha256_objeto": "5e661807b1fc348983de9284ea807db1e691b2fe80bc5ca3386cd85c6613416e",
+      "importa": [
+        "SemPre104"
+      ]
+    },
+    "Preludio104": {
+      "fuente": "prefijo/pistas/Preludio104.lean",
+      "sha256_fuente": "1f02fe25f31dcfdbaa5daf1c4aea0ee7a21cc46569f5274fc3cb721d1064e5be",
+      "sha256_objeto": "954504dd94ab97997100c1baec01198e2473a7fd4cf01516ccec3dd7c1b82c59",
+      "importa": [
+        "Std"
+      ]
+    },
+    "RasterModelo104": {
+      "fuente": "prefijo/pistas/RasterModelo104.lean",
+      "sha256_fuente": "872ccf59fa4a7ed5f1f8c89ae5620027624611d442b8dce5aba7261b81e21bbe",
+      "sha256_objeto": "7eb4d48db60e67ef58235cea3903601982fa3a511320ff23a5db7b2676653e2c",
+      "importa": [
+        "Lectura104",
+        "VinculoCampos104",
+        "Celdas104",
+        "C21Fisico"
+      ]
+    },
+    "SemPre104": {
+      "fuente": "prefijo/pistas/SemPre104.lean",
+      "sha256_fuente": "fc45c64e5190bbc45bea833ad25c5420df046282bca7741c5e4774922071cc5b",
+      "sha256_objeto": "9945904d5d7218258fa7db8e061098e521f4acde9d37172f9bb07181fdaac456",
+      "importa": [
+        "CabPre104",
+        "Anchos104"
+      ]
+    },
+    "Sonido104": {
+      "fuente": "prefijo/pistas/Sonido104.lean",
+      "sha256_fuente": "0c5035282c4b507312cb066f8e51d95442cffeeb1ffbb885f6b1e7130bc9eddb",
+      "sha256_objeto": "d3885320248ce06e3f014a0602ee72ab850c005c52d1da663a1099622b9ae217",
+      "importa": [
+        "Historia104",
+        "InicioAnchos104",
+        "RasterModelo104",
+        "Parcial104"
+      ]
+    },
+    "Enlace115": {
+      "fuente": "tablero/Enlace115.lean",
+      "sha256_fuente": "2d4da9514e668e534c82f949b9d07958fbfc10ab5ce3a9795311b18edfcaa4b2",
+      "sha256_objeto": "ef681590f46ea5e31eb88ab25d7a1946dabe9a6757a315d3ebdaafe44b56e2c0",
+      "importa": [
+        "Exclusion115",
+        "Grande115",
+        "Lectura115"
+      ]
+    },
+    "Exclusion115": {
+      "fuente": "tablero/Exclusion115.lean",
+      "sha256_fuente": "fd9f36b8ea39ca3c9e959542e0bc87ab3391b235658af25c5862a17bff00fc5c",
+      "sha256_objeto": "419bef9f83777ffc2b703c2ec03b1f71d4a08d0ce6fc3378fec7470e7794c476",
+      "importa": [
+        "Techo115",
+        "RastroTipo115"
+      ]
+    },
+    "Frontera115": {
+      "fuente": "tablero/Frontera115.lean",
+      "sha256_fuente": "18d495b3fb0c9075b3f449888a37af0a2be6b0b7b40703470661bdb34394ae40",
+      "sha256_objeto": "242a1305e0e881c540e87f54523c9f99816d99ec0b2bc114e7248240931c0e37",
+      "importa": [
+        "C22Fisico"
+      ]
+    },
+    "Observacion115": {
+      "fuente": "tablero/Observacion115.lean",
+      "sha256_fuente": "06928de96baa89b1186ae56cafffa6b4e9264c38ca9d2c3e177093e3c764cabd",
+      "sha256_objeto": "47ca6222d75ffdd8ea264ac18185fd2aa921efcdc2f4a5ddc6a6a27bb98f8b92",
+      "importa": [
+        "C22Fisico"
+      ]
+    },
+    "Rastro115": {
+      "fuente": "tablero/Rastro115.lean",
+      "sha256_fuente": "d44e7520db8e898c83309437596b35f78dbe583a8e513f7e2956e2f639308744",
+      "sha256_objeto": "5bc5f3d363090882845384903e340bab3bc2d3e28e0c900f571e70f412f160e8",
+      "importa": [
+        "Observacion115",
+        "RastroTipo115"
+      ]
+    },
+    "RastroTipo115": {
+      "fuente": "tablero/RastroTipo115.lean",
+      "sha256_fuente": "8756706a00742f8297de850a481e697364df1d6e991afcdcb3b94b9b1c495e45",
+      "sha256_objeto": "0cfa0eec692bae1b555b271c3ec2f7acaa88caa5f2f926a365015d5238e38bbc",
+      "importa": [
+        "Frontera115"
+      ]
+    },
+    "Sonido115": {
+      "fuente": "tablero/Sonido115.lean",
+      "sha256_fuente": "6547857dcdac89739f2e1f127d8a6cc294358e8a8f385f8ec79a4658b88bc92f",
+      "sha256_objeto": "a376fe6bf17213d97375590801fc315ed5b5f816c0d7876f03b3c018217aedda",
+      "importa": [
+        "Enlace115",
+        "Rastro115"
+      ]
+    },
+    "Techo115": {
+      "fuente": "tablero/Techo115.lean",
+      "sha256_fuente": "f12f3a285e52987a79d9e2937e9b03b1b3b7fc9dd53635f0b32eb08e160bf0e7",
+      "sha256_objeto": "49b1bb6404e43ce26455b2ec99167f0ff7fe7b7da6dc1627fe536e2f3c9d2121",
+      "importa": [
+        "C22Fisico",
+        "A21Techo"
+      ]
+    }
+  },
+  "terminales": {
+    "Certificado117": "'H22.Certificado117.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Certificado116": "'H22.Certificado116.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Certificado115": "'H22.Certificado115.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Certificado104": "'H22.Certificado104.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+}

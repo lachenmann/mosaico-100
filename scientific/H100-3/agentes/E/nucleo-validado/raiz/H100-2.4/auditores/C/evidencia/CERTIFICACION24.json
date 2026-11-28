@@ -1,0 +1,119 @@
+{
+  "version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "historia": 300,
+  "objetos_historicos_identicos": 300,
+  "json100": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+  "declaraciones": 7804,
+  "modulos_importados_del_proyecto_incluido_terminal": 229,
+  "modulos_con_declaraciones_usadas": 212,
+  "declaraciones_en_Emite": 654,
+  "huellas": {
+    "DECLARACIONES.json": "98d609eef43fa90a7baffb608ea2691b25feceeb006ca0775c9f82b34b1f9989",
+    "MODULOS.json": "234587696ba389f8071f4f96e0cd86bc518e0a25715d31841dbe1c75884a8142",
+    "replica.json": "66309af3641d894d20dbb6d0540ae2c960cdb97bb1213bf7e25e461e9d7a0bc3"
+  },
+  "insumos_dinamicos": {
+    "circuitos/universal.json.gz": "aea807ac954ac59da4fdc21c7fd51b7986f709dad54eb74da507be754cba3a8b",
+    "circuitos/testigos-universal.json.gz": "72cac362101ca78dd8e9a9adeac3a4fd96759805c5a6aacfb76e5f4807bc155c",
+    "H100-2/agentes/C/shr.json.gz": "18d0a518adb05a1be6af7ff6a4f1ad49646eb313fe8320e99cb2675219e2af1a",
+    "H100-2/circuitos/mosaico-pell-conjunto.json": "2a575cc6a6424fd494264c81fa515726536c871ef36b2f59fd48d9e290b8d474",
+    "H100-2/circuitos/mosaico-pell-conjunto-testigos.json": "95c195049e96d073061b5aaad53d042d194d47c63c00dba707d1025659b52993",
+    "H100-2/experimentos/mosaico-pell-conjunto-cotejo.json": "e97c17f656dbf9269d8b00bd96d39b0c90c98191ab54e298720af6ab59fd3205"
+  },
+  "control": {
+    "Control24": {
+      "fuente": "H100-2.4/auditores/C/Control24.lean",
+      "sha256": "c27b3dbb330e7ff133318aadda6cb38af72a1c3d48765e5f7fcd687b4b48b285",
+      "objeto": "3e42e866a654338b83abb5f10fcd341832aafeb2cc0f3b8138212bf5f2e28903",
+      "axiomas": {
+        "H23.Fisico100.coste": [
+          "propext"
+        ],
+        "H23.Fisico100.modeloFisico": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Mosaico.Constantes.coeficientes": [
+          "propext"
+        ],
+        "H23.Semilla.completoGlobal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Mosaico.aModelo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Mosaico.deModelo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Semilla.sonidoSemilla": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Terminal.emision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Terminal.certificado": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Auditoria.casos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Contraejemplo.desdeOriginal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H23.Fisico100.orden": []
+      }
+    },
+    "Puente24": {
+      "fuente": "H100-2.4/auditores/D/Puente24.lean",
+      "sha256": "ed653c47d1f87a77f88769b61607ae0c3ad0ac9f8c60d4d2e9262d22ac9ced58",
+      "objeto": "00e0fe628f674bf14f76081e7e4dd4b8c0387d8595d29cf00dd52dfe2f9d8b5f",
+      "axiomas": {
+        "H24.Puente.decodificaCodigo": [
+          "propext",
+          "Quot.sound"
+        ],
+        "H24.Puente.proyecta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H24.Puente.teoremaPublico": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H24.Puente.certificadoDeduccion": [
+          "propext",
+          "Quot.sound"
+        ],
+        "H24.Puente.recuperacion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "H24.Puente.canalPrivado": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

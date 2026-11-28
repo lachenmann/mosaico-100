@@ -1,0 +1,173 @@
+{
+  "modulos_nuevos": 41,
+  "biblioteca": "limpia-rn01zk1b",
+  "objetos_previos_verificados": 252,
+  "fuente_y_objeto": {
+    "ContraEjemplo23": [
+      "6128f2735be746c4ea35e1b0a622beb18948761c5a1b5d2623f653191c25a0ee",
+      "4f4b7e84e5538e1381172eb465e0398110c955f493ebf37e7aeeed04174f61d4"
+    ],
+    "Permuta103": [
+      "080df1831bb0d5739eb3e848d740a1f2062aa2ca2646bac94f69a990673e8eb3",
+      "2b1a878825be306518d933cffb69dacb701a8d1d4d39d92b90cdd9f759407f41"
+    ],
+    "Ecuaciones103": [
+      "668fb9485bd91ff054c9c99d18da2ac3e1c250c3b2daec422f3908b05e88bbb4",
+      "34dd399775003aa68f074e73d55dff60610ba2cef0674d8c260851e96aea7732"
+    ],
+    "Fisico103": [
+      "0e6d28d07f1b630c47049b6f19299f366aa8640dac47bd7d7ba8da1c38ba6e84",
+      "8240773efac791ed21af2e7a5cbb9f5f82122ae8147dd4d97f98def58719486b"
+    ],
+    "Cola103": [
+      "9880208900e655226b6d8f8cb2ff31f3e368c1bf6260ef3d12e91b28b32cef70",
+      "ca3d81680183416c483ed617e2b1a30a24c162890b8390399b125ff2a813dbf7"
+    ],
+    "Puerto103": [
+      "560ed061eb0920ab12c6e5842ccd990e0ffd48769980f5f4ae561e1f73935b0e",
+      "1578235429be1bc850077951179ff4a15ee19efd13acef24e33b40c26a1de9b3"
+    ],
+    "Certificado103": [
+      "1174e64e22ce3688bc7bb780aeb0307da3d5dee8dcc4d629afd2f7037eaae8f7",
+      "f33d7b9126766758b31eb1e86f32f1fb18cacfc43ec9fcc90748a1d5066f74c9"
+    ],
+    "Puente23": [
+      "a97d75b4ff5a0bce24087fbfbb4c9ec36a35900ab1f078bda7465f24f19ef8ee",
+      "3687f601041ff0ff9a332413fe106c3f4962045b4282e887cb6839796602400c"
+    ],
+    "Ecuaciones102": [
+      "242ea9ea66242add531f658078d47cb3a338aa0adba4cfe54690d48af6e4c5a1",
+      "03bcab91ec411feae0a52f03f48d1f430f4dfa09b80dd4589398febd33f707f7"
+    ],
+    "Puerto102": [
+      "83bb7ce08e28e29a21c3d1890e3eee8b2b77efd1d0ccfe7fd29539ab704c35de",
+      "abd7e966937bbe262e4d6953b0104f3926b4f8bba0b716042b746e05b3d36fe7"
+    ],
+    "ExteriorB102": [
+      "28f3dfcc57e923798fdec65293ebdd76c83436cd372d6d48e98653df6a6e5cfc",
+      "04eb783b407a6ea57bda72ca201d68a194b019cae71f750d576cf38c3e6b77bc"
+    ],
+    "FisicoB102": [
+      "c8ee8ec07d497202bf07c5a175b07828e7cc3c909e85d239522afa2d81dc9c4d",
+      "0899e4793dc8802aa97cf4484c2bde3b574c04c32831ced6fa033eaa6f926f12"
+    ],
+    "TerminalB102": [
+      "711f1a153e3be8c8d7da332e3b51ddabb1b00423ab1bfca2802a6e3481c9fd7c",
+      "78158cd677935a4b4230b6411f8a03550ec0fe739b174eafa895af29b9808501"
+    ],
+    "ConstFis23": [
+      "5d151070a5bd244e1eeb8eaa59492a4eff523c27db90c4b7a7b2ec41ade7f388",
+      "bbbfb869258ffa75f16b5efb5ed7556fcf9c0ae9bbec37ff07092dfa8e8897f2"
+    ],
+    "DatosSem23": [
+      "36d097c072e8287cabda28ac580453527cf072aece8d6bf8f07d3e1783697050",
+      "287b5e0f21b50b5163a3e832315f7ce03ecefa321ee1151c0f2f8393be9eff4d"
+    ],
+    "Fisico100": [
+      "6f36784c2b62222d6e933db5ecf55d506632f6cad955f6a48028f8481f03c481",
+      "a5c29c486c47914106e3ec9429a7b9f5a60eef0024365e9c875f371ddd14e323"
+    ],
+    "GeometriaFis100": [
+      "d21164db229ca4d68ec47f84e6c79b765b4a91b8276e78ce8e573faf654c2912",
+      "3685988a6954cef1d302ac50acee514d464de27bed63fd4c0dfb1e2311acd4ef"
+    ],
+    "ModeloFis100": [
+      "d67f8251ad7b4d39191301897f3b8e211de9ac072008c253ad5c30b72a437d2f",
+      "e86c6297bce7e7444412a1cc4924caecc4cefd7939b76d78647a0f98986aa65c"
+    ],
+    "Campos23": [
+      "0e0ddf8d243250ae699af40ff3eceecaa881544c73dd8159ee302ad8274d46ec",
+      "4c406a08dba427caea37d156aef91211d253c0330b4d0c4e16d03f72d79bb2c2"
+    ],
+    "Celdas23": [
+      "f6a47856ea27776f558d21a89a6a28d8d32103d73f1f7445380e0b49da21b79b",
+      "9f8bfc763e507787b1ead803146a46fbbf331b1807c4a7d82ddc083fea0707ff"
+    ],
+    "Semilla23": [
+      "e9aa190015b9b986949d9dc6db9255deed28fdc6ce83e5b16e2277d9440fa0e1",
+      "ae64fc99c7451dab659d9604be7bee0e09ca4c85faea4311faa2c8048f34e44c"
+    ],
+    "Tablas23": [
+      "a6c3e735b8750584da577a0af2ecf8675d23d2c682359e7551de3affe233131d",
+      "7dd2ae56d8a9c0c07ae62043e4b842da52a04c8f7f535cc86426abd6126f74e6"
+    ],
+    "Residuo23": [
+      "30ee8fea4cc0b7f57beed5e799651e51fcdc49e343c5de7b18c9d69f8235b8af",
+      "3ed7f8babf6e7a2781a3e08303929f81d9945e804c9b99cb718be6a786dcbb1a"
+    ],
+    "CargaDato23": [
+      "3c36d4ab3093153af573d68c1e9b1996dd6e41664831e79830763815547c22d0",
+      "4602e1d920f09dec9c66bd6d77ab69288563ee2f9713293c20c00a2eb64240ce"
+    ],
+    "LecturaParticion23": [
+      "716c067cdf6fef4ab0d66e71935f10f49061d88f12cbf3171f87fbe0795db231",
+      "e2f6533a22581bba67ff7e1dcbe61934f02cbb7e045235750d6bc57494bc3101"
+    ],
+    "Coeficientes23": [
+      "fff46085d3ae78b5bd4138d6ba60a305b52ac32784c3553387e09cba6addd2fe",
+      "bad2a3e94bf80f43b69dae1b299a7d05c4de484289eb602a94c623a09266c578"
+    ],
+    "VinculoCampos23": [
+      "83523fa5a7ff2f86c89b6abed1f3122aa9ca9b60136f3cf757538b96506b7b9a",
+      "5eb902c5c85d473c469b9769c050cc9b300bb8502ab763bd6730653bb2dfb853"
+    ],
+    "LecturaSem23": [
+      "9d6a35e0cce80cba7b2a74fb25b2787bc848fff7d2d61cebcc73284711f96eae",
+      "d263734d496df2e91e3b7183c972f448799da5a6a52826249bf583387ccf6bfa"
+    ],
+    "DesdeRaster23": [
+      "c448f8a439d2b27c13f9e87278e0de5b80fa51b3bbe4a3c3ab0f6ea59018303e",
+      "951a7c3d1bfd2a63c70f7aeb53e9254d9aa9e13f9ed3a06ac2f281520f876916"
+    ],
+    "Seleccion23": [
+      "069c0034dcdf04ac04393184898ca762f1ded47843fbb3d22b1d09056b9ec441",
+      "35c4bb151aeef5db351d7cbb812a1fee7dc9d234701431d504beea467704c487"
+    ],
+    "CompletaSem23": [
+      "93e19f2322bed99eb95e94d517a1153cc9c07f2740d1c9fdf6a274591a38988c",
+      "e2df22d7bc02648e4116a07db60fa80f469b1cf5e7c4d393370ddb385f6a7aa6"
+    ],
+    "Anexa23": [
+      "ceadea58c956de08723e6c4ab9c92d695cf9cf631d038f3f25585625aaf08b66",
+      "b220b700b813bc2b09ec80c24af76bd945bb3a21d0e9dfcfcf44bea445334a78"
+    ],
+    "Emision23": [
+      "ba6b8d045bcd59f2c1641bfef088c47299ee7e891309bc681ba36407f1086a72",
+      "aa71118d3825f50f7484045a270e785235a52f3c32f4cd300a49a938f9ed4459"
+    ],
+    "Certificado100": [
+      "6a58e9d4768eb9d1d0ea1c76f183ec0547f1411f63405b4cf3819c17c5531afa",
+      "c222b3eba657fd30a44babaefa5ec58c85b7aebdaa6c2a1fa1ba0ae0e7ecdce2"
+    ],
+    "Casos100": [
+      "fabf55d03c93891a965bf5073c0f729012fc7814d89103443df3eba9d880eb73",
+      "f3e378373e0894a4ebce3e1a6814662b9534dc8cfb5270288e65318eb2876a02"
+    ],
+    "Datos101": [
+      "5b66e2d3b65afe057a6a4030e793cb27b76aa5d7e150d6c43face16b11470963",
+      "0e055388e8959e57e4971e3e273ee5e53a1efa08a3646f95e9c542ba920390ba"
+    ],
+    "Fisico101": [
+      "718652d67bace33f878b1d814c2c96fb383845e370af33f3582741e803e088d3",
+      "815386d66ad4cc6ada83d5ec68cdf52f842408f8b2d6b6f8754ff295f4abe145"
+    ],
+    "GeometriaFis101": [
+      "108d69c4475d306563f4821a5cf9688c3b1181278a36545ec069e2d961c003e3",
+      "53f354fb5e287b3d3f10707071eef36ff079d7a2ab45c3af354c8a07adfc19a3"
+    ],
+    "ModeloFis101": [
+      "328660a2e875772775e9f7b8c03961203f65be796ee99381f6a2ae62fca0a7e7",
+      "12d93916469375b056d51efcafb867ac068b5b25d6394b127f6a60b923b179c8"
+    ],
+    "Conversion101": [
+      "a7eaf9ed3a1444fc7eb656ce0b6efedbdb61c3cbf9759e83cda9f0ff737f5174",
+      "55339370b3af95d4c5b74c9327347d1ad5bba1668adbce570ac43d2b70574ed4"
+    ],
+    "Certificado101": [
+      "0762fd4c6b152d130f1cc46ce8a6757ef0357afdf9b9c8f55746d65edc17c8a7",
+      "c3f6867b5a7461ded7b1f446c0bb1a78213030aa162a0578ff258db686b5acbe"
+    ]
+  },
+  "terminal_100": "'H23.Terminal.emision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'H23.Terminal.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "objeto_100": "c222b3eba657fd30a44babaefa5ec58c85b7aebdaa6c2a1fa1ba0ae0e7ecdce2"
+}

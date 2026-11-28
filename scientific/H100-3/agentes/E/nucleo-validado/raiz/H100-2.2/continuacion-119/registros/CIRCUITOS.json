@@ -1,0 +1,119 @@
+[
+  {
+    "archivo": "circuitos/mosaico-119.json",
+    "sha256": "05107d89a309dd7772709c665005b950abbf20f37b69ba1b32f943f5b54d0290",
+    "operaciones": {
+      "*": 64,
+      "-": 18,
+      "+": 37
+    },
+    "puertas": 119,
+    "testigos": 47,
+    "testigos_libres_base_cero": [
+      43
+    ],
+    "comparaciones": 31,
+    "constantes": 11,
+    "max_bits": 153517
+  },
+  {
+    "archivo": "continuacion-119/fisico/mosaico-117.json",
+    "sha256": "e4ceb8db683e3206c6e434e1e2e9ef175539ba0ecdbd0e1f3e93c892b1dde24e",
+    "operaciones": {
+      "*": 63,
+      "-": 19,
+      "+": 35
+    },
+    "puertas": 117,
+    "testigos": 47,
+    "testigos_libres_base_cero": [
+      29,
+      33,
+      34,
+      43
+    ],
+    "comparaciones": 29,
+    "constantes": 11,
+    "max_bits": 153517
+  },
+  {
+    "archivo": "continuacion-119/prefijo/mosaico-116.json",
+    "sha256": "204f6d6b071d3af6d69803c5fe6d42680f1d157cae97fbbcdf5323f38bb76ad5",
+    "operaciones": {
+      "*": 63,
+      "-": 18,
+      "+": 35
+    },
+    "puertas": 116,
+    "testigos": 47,
+    "testigos_libres_base_cero": [
+      29,
+      33,
+      34,
+      43
+    ],
+    "comparaciones": 29,
+    "constantes": 11,
+    "max_bits": 153517
+  },
+  {
+    "archivo": "continuacion-119/fisico/115/mosaico-115.json",
+    "sha256": "28c335bd5fd138611e54bad958ae81335fb87d7d07020a6a109def48e5cbb999",
+    "operaciones": {
+      "*": 63,
+      "-": 18,
+      "+": 34
+    },
+    "puertas": 115,
+    "testigos": 47,
+    "testigos_libres_base_cero": [
+      29,
+      33,
+      34,
+      43
+    ],
+    "comparaciones": 29,
+    "constantes": 11,
+    "max_bits": 153517
+  },
+  {
+    "archivo": "continuacion-119/prefijo/pistas/candidato-104.json",
+    "sha256": "865cf555ab5b7f03e23b5832f741d75897afd52ecfff785e17b0608fa4f10638",
+    "operaciones": {
+      "*": 58,
+      "-": 16,
+      "+": 30
+    },
+    "puertas": 104,
+    "testigos": 44,
+    "testigos_libres_base_cero": [
+      26,
+      30,
+      31,
+      40
+    ],
+    "comparaciones": 27,
+    "constantes": 11,
+    "max_bits": 169885
+  },
+  {
+    "archivo": "continuacion-119/intento-100.json",
+    "sha256": "eff2b01cb069152070c1beb14b78d857087f46fcb06362ed642be965aa797333",
+    "operaciones": {
+      "*": 56,
+      "-": 16,
+      "+": 28
+    },
+    "puertas": 100,
+    "testigos": 44,
+    "testigos_libres_base_cero": [
+      26,
+      30,
+      31,
+      40
+    ],
+    "comparaciones": 27,
+    "constantes": 11,
+    "max_bits": 169885
+  }
+]

@@ -1,0 +1,3329 @@
+{
+  "version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "biblioteca": "integral-2zkmuqhx",
+  "modulos": 300,
+  "modulos_anteriores": 252,
+  "objetos_anteriores_identicos": 252,
+  "objetos_anteriores_distintos": [],
+  "json100": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+  "terminales": {
+    "Certificado100": "'H23.Terminal.emision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'H23.Terminal.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Certificado103": "'H23.Fisico103.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TerminalB102": "'H23.TerminalB102.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ContraEjemplo23": "'H23.Contraejemplo.reproduccion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'H23.Contraejemplo.desdeOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Casos100": "'H23.Auditoria.casos' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Certificado101": "'H23.Terminal101.emision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'H23.Terminal101.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "CertificadoSemA102": "'H23.TerminalSemA102.emision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'H23.TerminalSemA102.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "CosteSemilla102": "'H23.CosteSemilla102.costeFisico' depends on axioms: [propext]\n",
+    "LecturaCong23": "D:\\Proyectos\\H100-Ciego\\H100-2.3\\via-a\\LecturaCong23.lean:100:90: warning: exponent 7734 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\nD:\\Proyectos\\H100-Ciego\\H100-2.3\\via-a\\LecturaCong23.lean:122:93: warning: exponent 7734 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'H23.Mosaico.Congruencias.deModelo' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "objetos": {
+    "Bloques": {
+      "fuente": "H100-1.1/formalizacion-lean/Bloques.lean",
+      "insumos": [
+        "0e6cb7134958b33a26f5d4dde4ce25c5e1a44ab09a225067fcd17f3093bcbbf0"
+      ],
+      "objeto": "8cf92c744389bb650f06d5e81fb506d0a57e01a0aa7ba4716807a8ad0ed08c9b"
+    },
+    "Balance": {
+      "fuente": "H100-1.1/formalizacion-lean/Balance.lean",
+      "insumos": [
+        "003d02ccc8f1f977d7e1bdb6a9868b20d532d8e7184d91aa0f58828fb0d0fef5"
+      ],
+      "objeto": "c078bdb3b99778e946e45a8ae3b6d3c12ebbb61e075a0edd8df81a04c8d2840f"
+    },
+    "Calendario": {
+      "fuente": "H100-1.1/formalizacion-lean/Calendario.lean",
+      "insumos": [
+        "ea77938405f36188fc7d1eeb956212de4de3ac27690952117707a844b2e1071c"
+      ],
+      "objeto": "5ef53a3216bdb60523a4a6e583daf5fe645a4843687a9325cddd62ab0397b239"
+    },
+    "B4": {
+      "fuente": "H100-1.1/formalizacion-lean/B4.lean",
+      "insumos": [
+        "0ca7cd8ed8d3abd2ff38e088d5722b89b9fcb94dc22401ca630460bf1f568cc4"
+      ],
+      "objeto": "9c1ec7d236cf019946eff2fd318e621dc9733131f95d3a8df586f50cdd807c56"
+    },
+    "ConstFis104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/ConstFis104.lean",
+      "insumos": [
+        "3192a5fc334967b3a7950be5615f5afb95fb6072354827e726b245e2ab06951c",
+        "865cf555ab5b7f03e23b5832f741d75897afd52ecfff785e17b0608fa4f10638"
+      ],
+      "objeto": "7ca123e3b321a5439e43182212ed838cbf27cd7d885e9cfde8295fb7cb67ccd5"
+    },
+    "B2Pell": {
+      "fuente": "H100-2/agentes/B/B2Pell.lean",
+      "insumos": [
+        "39bc7b19b9900ccfe9deb6cadd1fc7db7181c916e9c39d429bd5e431f24996f6"
+      ],
+      "objeto": "7bab7f56050e3d1e478f1fb08b046c64999701b7370e0004131dd52c52cf7dda"
+    },
+    "B4DAG": {
+      "fuente": "H100-1.1/formalizacion-lean/B4DAG.lean",
+      "insumos": [
+        "7c32910854243fcdee6db3f7b8629422b715f2289fa3f2bfe8a31fccd36001d8"
+      ],
+      "objeto": "9015e3da2f7eeff1681b669e5f8c8cf4e39f07f14f0b4f41ba4fab7a5f044fe8"
+    },
+    "Contra100": {
+      "fuente": "H100-2.2/continuacion-119/Contra100.lean",
+      "insumos": [
+        "7e43e584bf04a9f7741e5e4113d9e27556ecd0960540942e44bd72d9e142132f"
+      ],
+      "objeto": "ff14e48dfa5efa41fde2a4a0e1799b3d133845ee2d98482976ff04a9e4062532"
+    },
+    "D21Tres": {
+      "fuente": "H100-2.1/formalizacion-lean/D21Tres.lean",
+      "insumos": [
+        "acd2e978ba3220a67a1835b6e6838dd612baf24eb659f2a622d203696c13ee36"
+      ],
+      "objeto": "80101515484515221086a6987f7c47df286c73dc15eeb78830e639a19b38a398"
+    },
+    "EXP01": {
+      "fuente": "H100-1.1/formalizacion-lean/EXP01.lean",
+      "insumos": [
+        "cb853f57a8b6e165a170793509eb48b759d7e1073d25fad60ae3ec84c2f5e238"
+      ],
+      "objeto": "2b2c1c2e7d68a2985dbe81e5012555ce3fcda0918615258e3dd5d9a1976d6eb6"
+    },
+    "Fuente": {
+      "fuente": "H100-1.1/formalizacion-lean/Fuente.lean",
+      "insumos": [
+        "3bf84df41efbc98f55ef1c60863f4b3b112cd248ac724f4f69279719421beeb9"
+      ],
+      "objeto": "17f6f9aa9fcd7ee6ad8daaef0bb755970d719b31ea169f0ab8aa4b9dd18a8ea1"
+    },
+    "A2Bits": {
+      "fuente": "H100-2/agentes/A/A2Bits.lean",
+      "insumos": [
+        "eb077e52e677bcbf19da6d242eae2ce370ad877169d513d5b08b69b960e36268"
+      ],
+      "objeto": "cbd962b0d829f5862ec36dfdc7649abaacefa0318f779906207ac8daeb6ffd73"
+    },
+    "B2Corte": {
+      "fuente": "H100-2/agentes/B/B2Corte.lean",
+      "insumos": [
+        "f54d4703e348c34c6d8ea6ecee22d2cc010eb57d88d64c0f42f32e8856befe24"
+      ],
+      "objeto": "d06cacd780e7d4c28ab1254ba2bf5380e8e85b7ae217d48d7fd776dc307f728b"
+    },
+    "CarreraPrograma": {
+      "fuente": "H100-1.2/formalizacion-lean/CarreraPrograma.lean",
+      "insumos": [
+        "d187e9d978b9fdf9b04bdb2c00d87929fa96cb4b38d6e7e006a46379549a2ce3"
+      ],
+      "objeto": "5f0f3dcf9cc665a418d7a9fb4fae5125b18538d5cb72877249b14c78c753ef41"
+    },
+    "B2Nucleo": {
+      "fuente": "H100-2/agentes/B/B2Nucleo.lean",
+      "insumos": [
+        "b19c72cf06f3c22a37a04c4c84c9018d70f75da2c8cc69de5a8deeed744ae990"
+      ],
+      "objeto": "ecfb06a53f2214ff79dbf6b2fc6d8ff58bc9f5c6156a6b4218e07bbcd6ed75eb"
+    },
+    "Componentes22": {
+      "fuente": "H100-2.2/formalizacion-lean/Componentes22.lean",
+      "insumos": [
+        "642c0142cbe5f79a95fb257eada9b4168887c4ebc693a10f6abb4523fa6701a3"
+      ],
+      "objeto": "e9909f685616ab1e9ee63409266e84594d992f9234601f0c5607bb2e5733291a"
+    },
+    "B22Indices": {
+      "fuente": "H100-2.2/agentes/B/B22Indices.lean",
+      "insumos": [
+        "b4827c55aaebeb50ef0d4c8ed21e8d08e0a243f41d98a248ae6a26fa0e8a8931"
+      ],
+      "objeto": "dc288c749aa2be38213c483715adef7e762b3841b4c3412e3c97d30a37d72fb3"
+    },
+    "B2Literal": {
+      "fuente": "H100-2/agentes/B/B2Literal.lean",
+      "insumos": [
+        "adecfd14d6b0a7bbbd82bbe38275ac5835383323038b374cd074c09ed7616bfb"
+      ],
+      "objeto": "09fa53189646faba66e88b553d9d2c5fdedc0eed0f14919dc2cf6e5f7a2ec841"
+    },
+    "B22Residuos": {
+      "fuente": "H100-2.2/agentes/B/B22Residuos.lean",
+      "insumos": [
+        "2c1d09c3c905bfce1d54cab32978337b9fbe3654d961a61441d63fd0957c206e"
+      ],
+      "objeto": "969b92158f1227f9d51353c5725db0441efecbb2517b6e194fb601509ab63771"
+    },
+    "Enlace": {
+      "fuente": "H100-1.1/formalizacion-lean/Enlace.lean",
+      "insumos": [
+        "ab555558dc04cf2dff5ff81b9c0a8169e9182bcf57af91f5510b7db8dbf1261a"
+      ],
+      "objeto": "68febc97035b088d644bbbd5b3e68d6fec6a72272690854bede93d3b16aa56ed"
+    },
+    "B22Puerto": {
+      "fuente": "H100-2.2/agentes/B/B22Puerto.lean",
+      "insumos": [
+        "26cd9f0740b753da93e9ab9a69a1eb83178dbe43b0ae04af53d5125452821a11"
+      ],
+      "objeto": "4af87f57d766f666d4e827b4126805c43d3dc31f6c8b29a5ed6fd1d5cdca801d"
+    },
+    "CocientesA22": {
+      "fuente": "H100-2.2/formalizacion-lean/CocientesA22.lean",
+      "insumos": [
+        "3b6ca4607d81fc5fa873d7699a0e1bc835cf4a0d86a8df27f708b9635058af08"
+      ],
+      "objeto": "50a95b18665bbb5a4714e3603671e4a16d8bf0e8a695eebb949becc0512d699d"
+    },
+    "B22Guarda": {
+      "fuente": "H100-2.2/agentes/B/B22Guarda.lean",
+      "insumos": [
+        "c2180cfadf9a02ac136355d458567c003dd4a3506b5dd570f38ad90483e83b84"
+      ],
+      "objeto": "cd3f57911c31aa8289e7dfaafcff275cd12c84b9df126bcd99c0874594e2eef9"
+    },
+    "B22Literal32": {
+      "fuente": "H100-2.2/agentes/B/B22Literal32.lean",
+      "insumos": [
+        "a0b9e5faa0c0ef7ac19529b73de0f28cd59c0fd0f5920b6fde0031eeffddcb9e"
+      ],
+      "objeto": "569b8cbbfbb2ea679e71428553f5ec87bd807d08666fec498ed5fd80607c804f"
+    },
+    "Guardas": {
+      "fuente": "H100-1.1/formalizacion-lean/Guardas.lean",
+      "insumos": [
+        "464f5910dc21cb6ee113b01b1f558e7b7bd930d54c7ea278fc9e0b77f120d7da"
+      ],
+      "objeto": "9e6a67ec9fc961ccb66c10bcfa0e7c1b595d7b1fb395ba7021f968ae3442d5c2"
+    },
+    "H2BloqueBits": {
+      "fuente": "H100-2/agentes/E/H2BloqueBits.lean",
+      "insumos": [
+        "5f6a7531bf7e379cedd55757993c1174d1ae3aebe164d2db43e58acafdc2f83c"
+      ],
+      "objeto": "5b20e9c41576e0d9d510086fb3782778eab749278c5608e7374ae4bfcfa4ebd8"
+    },
+    "Hojas521": {
+      "fuente": "H100-1.2/formalizacion-lean/Hojas521.lean",
+      "insumos": [
+        "b8045394cbfb0b8c5e56eb8cef515ccb303da49a569438da5202a5d3428481c8"
+      ],
+      "objeto": "8cffaf558d47790100cd0d0ba63c017d99947fa32cafdfe183993f5744414169"
+    },
+    "InterpreteMemoria": {
+      "fuente": "H100-1.1/formalizacion-lean/InterpreteMemoria.lean",
+      "insumos": [
+        "e68a0074b3205519c52b6c3521102f1c45cadbed0f0d2ac9ae0c6b95233d209e"
+      ],
+      "objeto": "f2c6fb0ddbc232f6bd7f28ae74b201c9391f64389504d74ff9a11b68f4f060a2"
+    },
+    "Interprete": {
+      "fuente": "H100-1.1/formalizacion-lean/Interprete.lean",
+      "insumos": [
+        "f1249a027481c866e50348e9ba0cd7067eeabadb66b5a42416c754eb412ccceb"
+      ],
+      "objeto": "b7f3c11598b669b0fb4ea3eded099caeebe1e3f0359068d3cf76de31f2c9e306"
+    },
+    "Marco": {
+      "fuente": "H100-2/formalizacion-lean/Marco.lean",
+      "insumos": [
+        "4456d82162b332495263d0497e6a7da08dea9642a4784037bdb9a49bed9fcf67"
+      ],
+      "objeto": "caf0483b86b1bc955a3fa9ce47334899927ac3024b7cd90a23ea82c34966dcda"
+    },
+    "ComposicionPasos": {
+      "fuente": "H100-1.2/formalizacion-lean/ComposicionPasos.lean",
+      "insumos": [
+        "eea1941a5fa89d5c7921e61f4d324dbdcefd089ff9b96cb8a936e77a157b52da"
+      ],
+      "objeto": "8c97d4f5e02a048d10ccc63adfe0fabc5d60b7745734af83a2a0c355f1f7d4df"
+    },
+    "C22Geometria": {
+      "fuente": "H100-2.2/agentes/C/C22Geometria.lean",
+      "insumos": [
+        "b5c8516abbf681ce261ee2be14754a9311122f3661bfaf4a48e7f56c2a6cee27"
+      ],
+      "objeto": "dff8ce8732204613957cac92da4b3ce3cafcfa40e2ccfefc1840de2a30e65773"
+    },
+    "Calendario22": {
+      "fuente": "H100-2.2/formalizacion-lean/Calendario22.lean",
+      "insumos": [
+        "f564e0391427a93ef0f6a0001db89cd3ea94f7210c8205d3b80bb7221c3c98e7"
+      ],
+      "objeto": "9db3ab2a8f8a97686d9594989be132edf53f39f68a27660ea0a06b61a588f2d0"
+    },
+    "Calendario115": {
+      "fuente": "H100-2.2/continuacion-119/pell/Calendario115.lean",
+      "insumos": [
+        "9379d639ffc5dc274ba0eb5ca6862d690e08709fd6db0b5967b01c00928c7ad6"
+      ],
+      "objeto": "1999f1fddd84d5be74ec7a95a55fab7b7640d66349294ff0a263dba85b0854fb"
+    },
+    "B22Nuevo": {
+      "fuente": "H100-2.2/agentes/B/B22Nuevo.lean",
+      "insumos": [
+        "c7311a30db44ed4d2ad565e084efcc2276d221dc4dbf89f0036dbe9195d5286d"
+      ],
+      "objeto": "5f9c64dd46bfb1d0bf077bf0c9c0aa78bb1ed5442162f2861560475c43257f2a"
+    },
+    "B22LiteralNuevo": {
+      "fuente": "H100-2.2/agentes/B/B22LiteralNuevo.lean",
+      "insumos": [
+        "892fd8e2aadb726d9fecbdbe86b29ca5cd2f1725e93c4c4de50b34d0a0e4ac04"
+      ],
+      "objeto": "f7b6e35697e90279232dcb3ac5e19cec22efe0492061b02a171a1198108d3c81"
+    },
+    "B22Ahorros": {
+      "fuente": "H100-2.2/agentes/B/B22Ahorros.lean",
+      "insumos": [
+        "f15e91f04629328be28b5569684b876a071598b84a25ac77951b6d9dcb34b59e"
+      ],
+      "objeto": "f9568679ca1604212589396550dea8b647e6c574abcf4f1330e6f57d76931dc7"
+    },
+    "B22Desempate": {
+      "fuente": "H100-2.2/agentes/B/B22Desempate.lean",
+      "insumos": [
+        "18476e384677fecb8fa9336af7f3df147c249aff5ea03c141d82af28e0e45263"
+      ],
+      "objeto": "a274444d780f3abd9348e220a8375e7ebbac4551159f8d539c3428a337836c5c"
+    },
+    "B22Quinto": {
+      "fuente": "H100-2.2/agentes/B/B22Quinto.lean",
+      "insumos": [
+        "c304f35afb4eb87f25f68dee4d1cdff2d95664174dd02abb22122c58c4d50a6d"
+      ],
+      "objeto": "ba91202a83f135d34e3b62e894a6faf4b40dc1d1c78bde87c754a63e42710184"
+    },
+    "H2Fichas": {
+      "fuente": "H100-2/agentes/E/H2Fichas.lean",
+      "insumos": [
+        "2004df48acc035689b4d8985378edd5f996d79f22a9a73eeaaa5f3a2ed8b48b6",
+        "05d1ad353ea9e8ec4f9ec152426012603e00ed01b52952f0ecc4fb2f2699a7f4"
+      ],
+      "objeto": "0b106a92d009f8393b0fbf077305d7606bb2dd8e4a1bc5219b85368b90bcac0d"
+    },
+    "Eqs117": {
+      "fuente": "H100-2.2/continuacion-119/fisico/Eqs117.lean",
+      "insumos": [
+        "7996833bbecd1cbfcb84d610322422135d90a9d7781b6520e4ff79a5d4073e54"
+      ],
+      "objeto": "a0600bb14a0db0760ebc6d564d0523e4fbe6e47c8d3524dc6b2c48aa49abada2"
+    },
+    "Ajuste117": {
+      "fuente": "H100-2.2/continuacion-119/fisico/Ajuste117.lean",
+      "insumos": [
+        "56d6eba6ce74d642c5d26b322c750bd483c59588d5995c45be7cb9154279da57"
+      ],
+      "objeto": "a24853768be1022c6f56c393beaa05ec9e782f45a08a24eb7c2c27ae0d3054f1"
+    },
+    "H2FilaBits": {
+      "fuente": "H100-2/agentes/E/H2FilaBits.lean",
+      "insumos": [
+        "3d40b2e13a1dea01a1e4bfb009e65f4cb2daa09a4246f321638bbea3f88d4baf"
+      ],
+      "objeto": "5c90de1306b3995ad7438e8571c6f4173e817579d5a9f2863622ef65e0177917"
+    },
+    "InterpretePilas": {
+      "fuente": "H100-1.1/formalizacion-lean/InterpretePilas.lean",
+      "insumos": [
+        "babb96fe7f0808b26c0b6820a77796e099aeb21d168ff840be9573bade065851"
+      ],
+      "objeto": "50d1a6100f41af7b588f6e3f0dc22029f29afc19faa15c9f090006c3796f9ab2"
+    },
+    "C22Prefijo": {
+      "fuente": "H100-2.2/agentes/C/C22Prefijo.lean",
+      "insumos": [
+        "b570740d17b5146d6bfc8c4660ba90aa4f783066671582b6e0bc5bfefd066deb"
+      ],
+      "objeto": "2c0892ca0955fc5a21a22996874f831b8d6c84d83a0366ee4da06065da136a3f"
+    },
+    "H2Escaner": {
+      "fuente": "H100-2/agentes/E/H2Escaner.lean",
+      "insumos": [
+        "25feb75b3cca6cd50e47d9f73497296dec816dfb9cc03ee40ab0e4ddb1de95c0"
+      ],
+      "objeto": "ea819ca938d87a8614d86fa80eab3ee6a77781ff00d54ef7762a811b48a8b966"
+    },
+    "InterpreteSalida": {
+      "fuente": "H100-1.1/formalizacion-lean/InterpreteSalida.lean",
+      "insumos": [
+        "f74f3cdd21fb546a41d1c89ec33a8341ada6d10a54192eb29d2aa8f015a12d09"
+      ],
+      "objeto": "71d334063319bfce34bfb25314707dcb5c5d52fd1e8325f0ab57769ed84b41de"
+    },
+    "Circuito": {
+      "fuente": "H100-1.1/formalizacion-lean/Circuito.lean",
+      "insumos": [
+        "0f3402e93e37f2a0eb8d699a82c79d28bfdc81e6075f09c19fb2772076143c22",
+        "bc7a15bcca1ec2b62be45dc47368044cd523ca3d10bb08b74f5163ad43d2cba2"
+      ],
+      "objeto": "e61c191d0ef0ef6c6292a37d833312829199823c4831650c2fa5cc983d23ca54"
+    },
+    "H2Operacion": {
+      "fuente": "H100-2/agentes/E/H2Operacion.lean",
+      "insumos": [
+        "9549ca5155ee092f877aca8650869ded93883a296232d364bb65cf02ca09aab7"
+      ],
+      "objeto": "ef03d294280413de3c6e362c9031931b7563aa8e4d330e9c96e3b58de2bbb6ab"
+    },
+    "CircuitoSufijo": {
+      "fuente": "H100-1.1/formalizacion-lean/CircuitoSufijo.lean",
+      "insumos": [
+        "3f31584bcd2cf7d99b1436c52029f5c3a6607650766e1e2869ae6cc79d140e61"
+      ],
+      "objeto": "42bb308151a220db2b3ef4b7a45b4b02a607c400fa4a54fb8baace0047c08be9"
+    },
+    "H2Algebra": {
+      "fuente": "H100-2/agentes/E/H2Algebra.lean",
+      "insumos": [
+        "be3f122479336ea9d4751066d538be06a594b26d5146ae7be92fd193fe83df2d"
+      ],
+      "objeto": "e28eec26079f1bb01f331d6f79adb6f01abb77e5b6da6bfb19106dc60c4ac44c"
+    },
+    "CircuitoBits": {
+      "fuente": "H100-1.1/formalizacion-lean/CircuitoBits.lean",
+      "insumos": [
+        "1bcce5815fa8fc437ba8f85ba5a08d3abcd6cd652e14a472511862039ac127bb"
+      ],
+      "objeto": "ae5254870d77d6b5c25cd93f7d340acec03121286f7be15fd1b3523b935d4875"
+    },
+    "InterpreteAcceso": {
+      "fuente": "H100-1.1/formalizacion-lean/InterpreteAcceso.lean",
+      "insumos": [
+        "9c6fe79f59a81a57c3415e64e8b83a6dcee85594a538394942c04f49378728f9"
+      ],
+      "objeto": "7ce43004c212931a41ef0a8a78729cd084d5f1ed77b12e0e9d1533acf782b893"
+    },
+    "Corte": {
+      "fuente": "H100-1.2/formalizacion-lean/Corte.lean",
+      "insumos": [
+        "0792c236a8a089f72d5b86f5556ea09860e900f016b0590e735292370a31e444"
+      ],
+      "objeto": "2f4b1e1159f32dd456e3ac87528b6e97893683ba6f23934f579797b2f4f3ee49"
+    },
+    "CircuitoSignos": {
+      "fuente": "H100-1.1/formalizacion-lean/CircuitoSignos.lean",
+      "insumos": [
+        "ebfad34025614add5e871d64fdf306d36c61a772d4f754939e32e94e5e81c068"
+      ],
+      "objeto": "8992b30dd41212bc0a9522839f99dee725385dd12b6d95c3b71ab352fc8f9042"
+    },
+    "H2Banco40": {
+      "fuente": "H100-2/agentes/E/H2Banco40.lean",
+      "insumos": [
+        "2a493c52fa2216d676d863b6799d7041dc53de0308f0dd132ad144eae8b484b2"
+      ],
+      "objeto": "362ea75232400b1dfb0ca356f3361511109d0002e552d180555d46fb92bdd344"
+    },
+    "H2Compara": {
+      "fuente": "H100-2/agentes/E/H2Compara.lean",
+      "insumos": [
+        "2c9d739b380f2c6d7263c7ae8403ff5dc81d17d775d8b01b57fbb2c10fa3149f"
+      ],
+      "objeto": "afac464d52e4fc83a5ef2e3f8a7caf1dc63754321e88b528f8fd4357312d5d46"
+    },
+    "C22Banco": {
+      "fuente": "H100-2.2/agentes/C/C22Banco.lean",
+      "insumos": [
+        "d8c9862345fdff16fe7faf0d2321bd304e480dfa5145b028747cf33c42c49eb7"
+      ],
+      "objeto": "74c9a8b50e63b2591af2b04aa45c848fc0b075229ab4238ad86a19c4f70cd374"
+    },
+    "CircuitoCalendario": {
+      "fuente": "H100-1.1/formalizacion-lean/CircuitoCalendario.lean",
+      "insumos": [
+        "977952f08b6f317c1454d2c17c918db4312d1c12285c7413a455ff0d39549d67"
+      ],
+      "objeto": "2e80e264c602000ffe0231c0a49df5a784011dfbc8e444eeeb244e0ec8289726"
+    },
+    "MosaicoLiteral": {
+      "fuente": "H100-2/formalizacion-lean/MosaicoLiteral.lean",
+      "insumos": [
+        "06c76dda4d69498dfc9a9809ba42e894f35b50a71aea3bd6feacd7f423cfb12b"
+      ],
+      "objeto": "063f4826267ea913dfe826d0ca121773fb50730f9aedb65c110b4eb70863d67e"
+    },
+    "C22Recorte": {
+      "fuente": "H100-2.2/agentes/C/C22Recorte.lean",
+      "insumos": [
+        "9621bd669a281b4d247fdc661933231d866665f537f1b3c569a8575cb49ed1f9"
+      ],
+      "objeto": "b70a8cfb029d6d1fbc6ce672430446d1d17dcbb74eecf71d17c8e04cb8df5626"
+    },
+    "Objetivo": {
+      "fuente": "H100-1.1/formalizacion-lean/Objetivo.lean",
+      "insumos": [
+        "e5d7a825bdf25dcb94a241b4fea1d99e47e730e40385cfe1cf73d5fb5d107435"
+      ],
+      "objeto": "33d878b23cfdb133ee22283f820a2203f264ecc399d5286a1b18f855d6632f55"
+    },
+    "Paridad116": {
+      "fuente": "H100-2.2/continuacion-119/pell/Paridad116.lean",
+      "insumos": [
+        "ab5381a88d972519534abe34fd6f979e2158ad5c0c3645348ce770d9945eb0fa"
+      ],
+      "objeto": "9690c22f9281e89d5140534928e9ae7232105a9ec4ccb85dd07d0417c40bed01"
+    },
+    "Mosaico162": {
+      "fuente": "H100-2/formalizacion-lean/Mosaico162.lean",
+      "insumos": [
+        "d634f3b43fd4f13090679835aa16c33f5dea9c1983ce14e2561d3cae59e1a771"
+      ],
+      "objeto": "a0d037abc756069f02f9272dd6ace42852d2cc30a84541d1f2f22313b67fc6f1"
+    },
+    "MaquinaBanco": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaBanco.lean",
+      "insumos": [
+        "ca636f9d61e7181c4b9227321aec44bf6454c67e7eb2786b6c491f586ea10f5d"
+      ],
+      "objeto": "5dbeeb9a148c36ee3dedd8f18b4fe5c51d28e55f76417d22a8e23449ac3eec37"
+    },
+    "MaquinaMovimientos": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaMovimientos.lean",
+      "insumos": [
+        "a3fabdf3d970660b1b519f154afa4e7fdd6267dde6154ccf4af5404b32eeba44"
+      ],
+      "objeto": "6682d14ad9f7c8ef5c9da324882a499cc4bdc56f4a0e6d9daa9c100123375e72"
+    },
+    "PrefijoHorner": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoHorner.lean",
+      "insumos": [
+        "4794ddd00c79734aef071a020e09e0784c3632df21f13c3c8e4fd6846f10de09"
+      ],
+      "objeto": "33bba906629fcf765eb6e7bf161f06aa56fe500d6202e3938e3365461050bdd7"
+    },
+    "Pell117": {
+      "fuente": "H100-2.2/continuacion-119/pell/Pell117.lean",
+      "insumos": [
+        "40c0c40bb2a8a882514dece828f4dbc58394dab2c18effc782955c7289e14583"
+      ],
+      "objeto": "58d14dfb5398009a661e5cb2fee314d543965c48c8f0d1f4f2f4306df29e5d84"
+    },
+    "MaquinaRestauracion": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaRestauracion.lean",
+      "insumos": [
+        "b72613563c4af9620281e67be190ea08bc45bf78c580390e5129f239893ba6c8"
+      ],
+      "objeto": "e4fd6b7f53015912aeec10aaf976752077d4dae060fbadf6ad04b420fa951c41"
+    },
+    "MaquinaTransporte": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaTransporte.lean",
+      "insumos": [
+        "911a808964d7f9aa98444fee1e4245d7f5b8462024e34abecf3f26d5edd89717"
+      ],
+      "objeto": "527afab499df49f06dec3c200f48032d8d9bfec83f1b0a483b8d5a42fdd1630a"
+    },
+    "MaquinaCabecera": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaCabecera.lean",
+      "insumos": [
+        "330fab0f8b017e3dbe95f76688f33265865c847b46d2ae67fd10288fcc315b94"
+      ],
+      "objeto": "5013e95488a66175ab8506d33e2f1ff704b12edbf5e6f49c18c925967af35a60"
+    },
+    "Preludio104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Preludio104.lean",
+      "insumos": [
+        "1f02fe25f31dcfdbaa5daf1c4aea0ee7a21cc46569f5274fc3cb721d1064e5be"
+      ],
+      "objeto": "954504dd94ab97997100c1baec01198e2473a7fd4cf01516ccec3dd7c1b82c59"
+    },
+    "PrefijoRef": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoRef.lean",
+      "insumos": [
+        "acea48daab6cb2fad40dd16e5bd1feeb6340f9a234813988a1c3d240d7cbb417"
+      ],
+      "objeto": "9bb2215c864844a7661a11676cbfcb1af0ea89f7658be17f17e3acc73a2781ec"
+    },
+    "MaquinaCampos": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaCampos.lean",
+      "insumos": [
+        "b313685cd92866f7a5633eb2c8b595555c82ab790a8b6ec0ad29da6f9ee17087"
+      ],
+      "objeto": "45b1afdb6c1c4a8f9fb6a88d668e152afb1d5a5dda63583b91d08e1f371721b7"
+    },
+    "MaquinaDestinos": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaDestinos.lean",
+      "insumos": [
+        "7fc2ce4c2bd5b98bf584e3484574e194836e99a539ae9945baa8f39b83ac9a99"
+      ],
+      "objeto": "666f9c1386a19e4d422eb2693c64a6e03d73e9dfb33d6e9821b4853f09880b30"
+    },
+    "Pasos104": {
+      "fuente": "H100-2.2/continuacion-119/pistas-direccion/Pasos104.lean",
+      "insumos": [
+        "fa63dd3e678bead8072cf18ed36cb1da8c5cb4a4b240d732479bdb35d1937d4b"
+      ],
+      "objeto": "1458b9c4800e355b1cf58e21dd63cbafb023d9edea506e69497e52325842aae5"
+    },
+    "ParidadA22": {
+      "fuente": "H100-2.2/formalizacion-lean/ParidadA22.lean",
+      "insumos": [
+        "145d353da21f9a617baea672f19742ed910e020ab48ab1dc57729feb612f2d06"
+      ],
+      "objeto": "f0581d3af930acdcdf4470a48dc38aa9e52fbd41795da191f7ae6ea2e2f7f049"
+    },
+    "Rangos": {
+      "fuente": "H100-1.1/formalizacion-lean/Rangos.lean",
+      "insumos": [
+        "c4e469255956b160cfc70b8b4527ac6ea8e38d65c6216c8a25f76f8889312dea"
+      ],
+      "objeto": "df44fe43492dc325a5c953e893af78c66f8f149346eea36d9b0e294d76936d13"
+    },
+    "REGDigitos": {
+      "fuente": "H100-1.1/formalizacion-lean/REGDigitos.lean",
+      "insumos": [
+        "f0643b6da5f0da45e14f96c3ab0519f90899ce3d2249880c7eff8b650fe681e0"
+      ],
+      "objeto": "c50af47e919143168d7e3e34e0e35461998922eea0945862c8845f77df15859c"
+    },
+    "MaquinaInstruccion": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaInstruccion.lean",
+      "insumos": [
+        "79bcb945c15bd793c7d7f1cbf4c23709f56adf9a4c444f7ff50209a84ac56c54"
+      ],
+      "objeto": "ac101fc4b127e0c5480162342e1f71b79afcf06ced305b84f32f3c05e098396e"
+    },
+    "SinCorte": {
+      "fuente": "H100-2.2/continuacion-119/pell/SinCorte.lean",
+      "insumos": [
+        "dd53225f23577ffbf2229f59183d93506b376f63269cd10c3d11094a4a4020b4"
+      ],
+      "objeto": "9d0e1da0d380b15606df474ea4f03eae9470d8016e03e7afe9e639a840bcba55"
+    },
+    "A2Transporte": {
+      "fuente": "H100-2/agentes/A/A2Transporte.lean",
+      "insumos": [
+        "26b3fd268eb9a0b7bc8390b11ad112cfd998118840290b24b3e1f13a644e8966"
+      ],
+      "objeto": "fa8a7217d3ff92ed5273aded989922263b751cddcd37fde9294fe1b1e3e677ca"
+    },
+    "A2Campos": {
+      "fuente": "H100-2/agentes/A/A2Campos.lean",
+      "insumos": [
+        "2937d4c736c78632c6315c1a01a1aef1510522f46253d2f5dc9630ef548f7542"
+      ],
+      "objeto": "2bfa63ef4ceeb03f0316bbef1c2a659f26dbcb605e2b27ac9208076bd27b6f56"
+    },
+    "MaquinaLista": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaLista.lean",
+      "insumos": [
+        "fbfcefe5dd5c3d78d938161a5c59f8546cf314ba68c8fef362deca47b4ee4783"
+      ],
+      "objeto": "cbbab5fd208a25acbe5a2bccf3ebead901e1526283538a938c5f36f0e919d87a"
+    },
+    "Separacion": {
+      "fuente": "H100-2/agentes/D/Separacion.lean",
+      "insumos": [
+        "b8759959756417d00471e64ce4eb544a8f09c1c3f0b47d6bd57bb81f13bfbbde"
+      ],
+      "objeto": "84ce93604214eee8ff37a0581bdbc80e0f46044937564effff02d13003eda6a1"
+    },
+    "CarreraPasadas": {
+      "fuente": "H100-1.2/formalizacion-lean/CarreraPasadas.lean",
+      "insumos": [
+        "aeb8b31e91966b1baed4790fa34471f45aa2c4a93a35f75bfacaa38e6a8f056f"
+      ],
+      "objeto": "de6f1a2ded69dca57bd784e11da2f2e7c280c0635d61caab6fcbc41e249533fe"
+    },
+    "MaquinaDespacho": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaDespacho.lean",
+      "insumos": [
+        "7cda826005e566eff8d65ba5fbe0c7a23f3cd908576ec708c088fb2c0927bc7c"
+      ],
+      "objeto": "d9437d14c42dc97d2aae32dffccb7fd1113d297d5857b26a3c58880e74338a90"
+    },
+    "MaquinaSimulacion": {
+      "fuente": "H100-1.2/formalizacion-lean/MaquinaSimulacion.lean",
+      "insumos": [
+        "53981257797ee3d3c25a75ecedb1dfc428c64eaa81c88e9407207e8f05bf3188"
+      ],
+      "objeto": "f3b4d65129c41d6a6fb7ba2c41accebf045d8f52a1d0bec66382b514fe3c9c3c"
+    },
+    "C21Producto": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Producto.lean",
+      "insumos": [
+        "ff4a16419e7e57e8265e4b79c602e11e841bef9488e1786d0e1011ca3db4c1e6"
+      ],
+      "objeto": "0d14c82703ffd27e564dbbaab53c11e2b9faea1032fb2794110038bb2281f85c"
+    },
+    "Teorias22": {
+      "fuente": "H100-2.2/formalizacion-lean/Teorias22.lean",
+      "insumos": [
+        "66d3ec58a36ae6e931d30432e4172881e48fdf6779114a4cd5ba46c8db8070a0"
+      ],
+      "objeto": "80c23db9a27cab79c6a9c53559b38ddf5ca330d134d23935d63fc3b365d79d99"
+    },
+    "SufijoPositivo": {
+      "fuente": "H100-1.2/formalizacion-lean/SufijoPositivo.lean",
+      "insumos": [
+        "3444bd6eb56aa55961d52e726f484dab763f0a047a1f03a504649a70ae1526c3"
+      ],
+      "objeto": "6760e4e32a0f462fbfea33db3f0cd67467a87c633aeae7da40e9f3c8649911c1"
+    },
+    "C21Observacion": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Observacion.lean",
+      "insumos": [
+        "3928079a84df8b3f4e82d3d96c3c231f9c8e68cc15f9c63deb800649af3e3488"
+      ],
+      "objeto": "aa5bbdb58a3b1ec86914737f153cb725f5eba4419b3af0415dfe38164019c408"
+    },
+    "C21Seleccion": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Seleccion.lean",
+      "insumos": [
+        "2ef6545aed825db9721642a2b9f821a57ba6c157e08fafd20cba51c57027bb18"
+      ],
+      "objeto": "d130d2191269a2462a06a0ca79da47d064ec27961ef03ef23310184ad7bc69df"
+    },
+    "Proyeccion": {
+      "fuente": "H100-1.2/formalizacion-lean/Proyeccion.lean",
+      "insumos": [
+        "216b5a2e834c8f51c1bd227695019048b94bbd342e6d55d238f3b976427bcc3c"
+      ],
+      "objeto": "8765f903679a7bbff3d3baae870015c4a721f3598a2b6e3d5c0cbe9eb6bb2404"
+    },
+    "C21Bordes": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Bordes.lean",
+      "insumos": [
+        "2f73f826d77439f30672c35c524cb7b474ec15f30b9c065201f312713f8448be"
+      ],
+      "objeto": "7bee9d3a3314becd1d34b161d46881de6ae74f5d800ac3346b6ca20abca1b161"
+    },
+    "TestigosNaturales": {
+      "fuente": "H100-1.2/formalizacion-lean/TestigosNaturales.lean",
+      "insumos": [
+        "f87e77e0076f2da9adf24237c17eca5cc42331170240bf5a0fe683c5e2ed6cdf"
+      ],
+      "objeto": "af762305e29563ea217f4281283fb019a1a872de87a3ea7a38cdb3ad71577e42"
+    },
+    "C21Mosaico": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Mosaico.lean",
+      "insumos": [
+        "919de148df938d82878242b49fa318c7a7ce6a738856a7bb61d8c1fabeaf8220"
+      ],
+      "objeto": "95d4422d2a50047a58f97f94100980ae994498cfd3a3aa60187ec5a5224893a8"
+    },
+    "C22Campos": {
+      "fuente": "H100-2.2/agentes/C/C22Campos.lean",
+      "insumos": [
+        "d86188a867e2345bf300d309a594e737eee768af08287017ddddbd317e294178"
+      ],
+      "objeto": "cb005f8af2d8fef711e3ff2db13dff8bbb83d58721684ca79bbf3a45d17c6e34"
+    },
+    "Coordenadas21": {
+      "fuente": "H100-2.1/formalizacion-lean/Coordenadas21.lean",
+      "insumos": [
+        "1db56043275e191593393ea63e7116b052234ccfce6c1c0ad4ecfa26dc5f9f30"
+      ],
+      "objeto": "5c5e84c72c576a25390d209a282f14be9544b0c26ee5974e3092761eb9182910"
+    },
+    "C22Celdas": {
+      "fuente": "H100-2.2/agentes/C/C22Celdas.lean",
+      "insumos": [
+        "d4a6aab7e9d36ee09e60b18aa4dcf72b7d3d967e2902a0c9bf9076f0edeaee8a"
+      ],
+      "objeto": "de24430ed10a3e8543e139728639647a10bc83437018799b8be7b29d1b8a64a2"
+    },
+    "Transporte21": {
+      "fuente": "H100-2.1/formalizacion-lean/Transporte21.lean",
+      "insumos": [
+        "15753d7a5f02a73b4d6d3474e39d4cbc0def38da4463d14e59ba2bbd92b80ea9"
+      ],
+      "objeto": "bcb4c8c1df5749f18e718ecb547e569dab6aac87818973ccdcf2e69a129d38ce"
+    },
+    "Trayectoria": {
+      "fuente": "H100-1.1/formalizacion-lean/Trayectoria.lean",
+      "insumos": [
+        "097ff94bfd30bee0f5cfd40e007126b4711cd81886b2ade65b4f3c030929a23e"
+      ],
+      "objeto": "1ffa806374b047ee82f4c9d60b529955c4a73c483362f1d526b6d3799bd704b9"
+    },
+    "Aristas": {
+      "fuente": "H100-1.2/formalizacion-lean/Aristas.lean",
+      "insumos": [
+        "7ed230c9f8cdf8c37fd144192a1906c2b4e9d58bd9d38f0c558cb10001a1c8d4"
+      ],
+      "objeto": "a942c399d20a01f5d35897f2fc7d5dbe977a82c3536fb09a6b0faa8f0eb68908"
+    },
+    "BancosIniciales": {
+      "fuente": "H100-1.2/formalizacion-lean/BancosIniciales.lean",
+      "insumos": [
+        "26d053d55c373448f521540aa64d17613389ecf5e47b3d67d12ed9faea8b80c5"
+      ],
+      "objeto": "6f3c18edeb29ebdad8a333214ec42714e0d98ca9a3e55a4ba3aa1edd961c59f0"
+    },
+    "A21Base": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Base.lean",
+      "insumos": [
+        "a641ecbdc99a6d8d7b4db4268ea354f6860cb38009df89fc2c5ebd45591f40f2"
+      ],
+      "objeto": "9e392d99b96cf294c3bfbfea0c6eab1b416b32bf0bc764a916db151e1f235d9c"
+    },
+    "A21Foco": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Foco.lean",
+      "insumos": [
+        "c1d1baeee711732b59d3b54ea03b41c918441653cb100b17530418b84e89822a"
+      ],
+      "objeto": "626e61d561c37d165c648e6a9c5293b549dbeb5c5748ed2dedb824ba339b761d"
+    },
+    "A21Paso": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Paso.lean",
+      "insumos": [
+        "26f6787da128ac93e50d95f86f51633d557fc266886f3454b35e04519955b589"
+      ],
+      "objeto": "79599c1be6bead507dc3a00970146b155bb979608c4abcb027daf8dc9ffc59a0"
+    },
+    "A21Historia": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Historia.lean",
+      "insumos": [
+        "c835945b5aac9564d5e0e5b1d6b4123c005671acf25fb18555e296229bc44a92"
+      ],
+      "objeto": "a52bb41452d2950493af470db2bbabc51da132499c5cdd7fac2831fbadb6afc4"
+    },
+    "A21Marcas": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Marcas.lean",
+      "insumos": [
+        "48b9b88901835713d54b2cdb73129f00d3bd1f0c9e5d6f3d717310cbb17028ce"
+      ],
+      "objeto": "7a5907b211862047032ee746e6169e0654d5398c95c71401e4cb3c9ea5018960"
+    },
+    "A21Techo": {
+      "fuente": "H100-2.1/formalizacion-lean/A21Techo.lean",
+      "insumos": [
+        "5cf947a0147f4ceecf78462d7ca232b09d313738f95afdf18302f99f65cc3733"
+      ],
+      "objeto": "86740dce23578876ccfad134b85d6f454fa6f62b4b785e20fba55dbe12079ec8"
+    },
+    "Anchos104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Anchos104.lean",
+      "insumos": [
+        "a98eaf40fbaf0e3f3bba77f3b06c35cfc10649defd1f319e8dcfc05ef6c8d28e"
+      ],
+      "objeto": "7af226fda5956e4c4be66bd9459338e5f1ddd3a5a479b4a9e38c6cfa3814d265"
+    },
+    "C22Foco": {
+      "fuente": "H100-2.2/agentes/C/C22Foco.lean",
+      "insumos": [
+        "36aea5c5a299a733ac8c00d0fdb8cde66ee90a3c9de113bafcbf18aec47191e8"
+      ],
+      "objeto": "c5a69038e48259962dcddb8f223748d7dac566c8c08672e97f88a7a3998ca19e"
+    },
+    "C22Paso": {
+      "fuente": "H100-2.2/agentes/C/C22Paso.lean",
+      "insumos": [
+        "3184bc136777617707f5634840fd441fc1118db3d56a8772f17bf982de3693df"
+      ],
+      "objeto": "5d925db55e50297477e99722948052180f05cdbe920e751700e35371fba12009"
+    },
+    "Lineas21": {
+      "fuente": "H100-2.1/formalizacion-lean/Lineas21.lean",
+      "insumos": [
+        "c9feb1bca0186a60ed9851a4f1ebd86b747e3ab70d754b88162415e252287845"
+      ],
+      "objeto": "65ba7e28d66e1c59288da9427f515b96dbfb9b7565710feb1fa334fd10a3a090"
+    },
+    "C22Filas": {
+      "fuente": "H100-2.2/agentes/C/C22Filas.lean",
+      "insumos": [
+        "746e860b9f1ec40d4e8caa187bcf41d5db2c465cede7c155141e3ab01ccabf13"
+      ],
+      "objeto": "290a8069c011fef46ace11359dab24a52944ec5aa4108f19ca051a4f25dd16ac"
+    },
+    "Entrada21": {
+      "fuente": "H100-2.1/formalizacion-lean/Entrada21.lean",
+      "insumos": [
+        "58586b33dcac0b82a2beb4e2914a3a387856fb4def1c7b35e2ea7955cb2599b1"
+      ],
+      "objeto": "0254acf90742b178410c785da9420ba245059a5b0b85e1534d2e4d47515d6a77"
+    },
+    "C22Techo": {
+      "fuente": "H100-2.2/agentes/C/C22Techo.lean",
+      "insumos": [
+        "10d8e53f8a85f01c213e054bdd2ed74a935df60a485c2f2206aed04ec94c01b7"
+      ],
+      "objeto": "f76a50bc883b3073466bd438fa26cbe5e5d6376a9f5d4c18d389425e84c439f2"
+    },
+    "C22Historia": {
+      "fuente": "H100-2.2/agentes/C/C22Historia.lean",
+      "insumos": [
+        "d4225f34378ec0c4afacbc0b2ebe3d8677aa2cb737a3aa548c0eca2c6d93fcf1"
+      ],
+      "objeto": "b121c9aa0cc733c67cb1fcb8188c1c2e6d97049104fc6acc3f9520bec2307461"
+    },
+    "C22TechoLectura": {
+      "fuente": "H100-2.2/agentes/C/C22TechoLectura.lean",
+      "insumos": [
+        "68975067e084b622927246a2dd97e0fb1c88142e70f7e9fd92cdfc615ce5a6fb"
+      ],
+      "objeto": "11ea50bd5194147a2d2b49130ccdf300ad5f80e23a688ca379b1f63efaa4b937"
+    },
+    "REGSublistas": {
+      "fuente": "H100-1.1/formalizacion-lean/REGSublistas.lean",
+      "insumos": [
+        "13e9a993edd5a4d121ab27e0201beeb664bf73f192dd035ba89a2bac065ab8db"
+      ],
+      "objeto": "b00706d1ba12049e57aee3f89cd381dcbae5a832b1ced86e655a4dfac3cdb0d8"
+    },
+    "AristasCamino": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasCamino.lean",
+      "insumos": [
+        "48e81da714b6fdae28ddaea014a75bc5fdf35710f806eb83e9d9913e2bf9e9cc"
+      ],
+      "objeto": "034935eb05c3812e8794e51237142712d0f70780bbdb36a1524af6be544a6e48"
+    },
+    "AristasBordes": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasBordes.lean",
+      "insumos": [
+        "dabd99042a58ed7f8036004403e3aa75ddaac0a76331c7b6395c9ec7faa4fa0b"
+      ],
+      "objeto": "b0a2a3c63d9aaa5ff432f65f926674db4b2ae07167c104e921bb1c09feb2cdd5"
+    },
+    "AristasMascaras": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasMascaras.lean",
+      "insumos": [
+        "867cfdd86eb3bbc81c20882fb3f09e728aa55e706e4d321a8bb621cfeec23097"
+      ],
+      "objeto": "50877db14ecc8ce517426c9c3f9360522efc0955a591dc17b8e476ffbc5b3288"
+    },
+    "PrefijoBase": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoBase.lean",
+      "insumos": [
+        "abf5edfe791b638a0c554dd85d0022e6f37431c1a7f7a534214c984fc96ac545"
+      ],
+      "objeto": "50ff6e17b2e012d4cf51220fcbf5978f68c2dc62c0458bbcebe13336055f1758"
+    },
+    "AristasLectura": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasLectura.lean",
+      "insumos": [
+        "883263cc041783cafb53af204e2f28133187bb1b50f0cc0c208065192a4157a9"
+      ],
+      "objeto": "1d03ad94ffc3484c5bd159cf9b69292ad27a8dffb3db11f39ae05c2180c7f59b"
+    },
+    "MontajeHojas": {
+      "fuente": "H100-1.2/formalizacion-lean/MontajeHojas.lean",
+      "insumos": [
+        "97a826834cf528424f4709cd049a9cbc2706c2fa24449ceede728ca56127f342"
+      ],
+      "objeto": "9b913c37119a22ac8620a6bb5b4c4dfef3b858165e0bf3f7e0884093a0f30b9c"
+    },
+    "Campos104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Campos104.lean",
+      "insumos": [
+        "58c1a67e47170cd4dbce842468e2d6429cfc62aa3566a2ddacda24ae6bbe68cb",
+        "e9097aac3c3b836261921118b437bcf9c32f1c83913be1e21b75b46ffc515a4a"
+      ],
+      "objeto": "134a148ecd9093f39dd74ac4d3e148af5c244c2fd0591b4361a030c34ada2ead"
+    },
+    "MontajePerfil": {
+      "fuente": "H100-1.2/formalizacion-lean/MontajePerfil.lean",
+      "insumos": [
+        "6ad04b8f2e4b97630d130aaddcfec870ceae422e1cecb56d93886c0f428d736c"
+      ],
+      "objeto": "0c75564e97cbff0a7c77d8bb1cbc838300f62a0deab8974b1c638a175e9384c7"
+    },
+    "Celdas104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Celdas104.lean",
+      "insumos": [
+        "dcb37cb188509ea0be0081dd1dd7a76366d36a7806f4de294167bbcbe659df3c"
+      ],
+      "objeto": "b77fbf7382999e1bd8d5d43d1cad9e01a21ceebbe28b080b5e690d4a75f61662"
+    },
+    "Clasifica104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Clasifica104.lean",
+      "insumos": [
+        "276dd30caad99eb7d7cd4dcc7e0fde43ac7511b865035b3f942db788c48d3a87"
+      ],
+      "objeto": "3ea658a1ca35dd1b594e1f040a148a86c7cd0f1c9a2728e27f7138c2604dd0da"
+    },
+    "DesdeRaster104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/DesdeRaster104.lean",
+      "insumos": [
+        "845218297c84f022d7ab7a1a6799827beece97227064e31e35be36eb4c5ac528"
+      ],
+      "objeto": "387ac09fcb959fe98135817b47ee6e0132a8f62d2f57468af545257f02b07ac2"
+    },
+    "Cola103": {
+      "fuente": "H100-2.3/via-b/Cola103.lean",
+      "insumos": [
+        "9880208900e655226b6d8f8cb2ff31f3e368c1bf6260ef3d12e91b28b32cef70"
+      ],
+      "objeto": "ca3d81680183416c483ed617e2b1a30a24c162890b8390399b125ff2a813dbf7"
+    },
+    "ConstFis23": {
+      "fuente": "H100-2.3/direccion/ConstFis23.lean",
+      "insumos": [
+        "5d151070a5bd244e1eeb8eaa59492a4eff523c27db90c4b7a7b2ec41ade7f388",
+        "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845"
+      ],
+      "objeto": "bbbfb869258ffa75f16b5efb5ed7556fcf9c0ae9bbec37ff07092dfa8e8897f2"
+    },
+    "ContraEjemplo23": {
+      "fuente": "H100-2.3/via-b/ContraEjemplo23.lean",
+      "insumos": [
+        "6128f2735be746c4ea35e1b0a622beb18948761c5a1b5d2623f653191c25a0ee"
+      ],
+      "objeto": "4f4b7e84e5538e1381172eb465e0398110c955f493ebf37e7aeeed04174f61d4"
+    },
+    "Ecuaciones102": {
+      "fuente": "H100-2.3/via-b/Ecuaciones102.lean",
+      "insumos": [
+        "242ea9ea66242add531f658078d47cb3a338aa0adba4cfe54690d48af6e4c5a1"
+      ],
+      "objeto": "03bcab91ec411feae0a52f03f48d1f430f4dfa09b80dd4589398febd33f707f7"
+    },
+    "Ecuaciones103": {
+      "fuente": "H100-2.3/via-b/Ecuaciones103.lean",
+      "insumos": [
+        "668fb9485bd91ff054c9c99d18da2ac3e1c250c3b2daec422f3908b05e88bbb4"
+      ],
+      "objeto": "34dd399775003aa68f074e73d55dff60610ba2cef0674d8c260851e96aea7732"
+    },
+    "Filas104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Filas104.lean",
+      "insumos": [
+        "65c294e882a86324e8485f6f42cbdf551a1e56591a671dfb127fbfb7368bb272"
+      ],
+      "objeto": "09190944b12c7143eb67602a5867cc6f4234012bc1c34ec191b211d4beaa8f95"
+    },
+    "CabPre104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/CabPre104.lean",
+      "insumos": [
+        "5782ec83146297da2302382d38cca2f9dbe2d84dc45cef531d5b70bf319c3f66"
+      ],
+      "objeto": "050bd6a7c328ceb82c4702853fd326b0113d0103f537be36554e305a2c866ec8"
+    },
+    "Hileras104": {
+      "fuente": "H100-2.2/continuacion-119/pistas-direccion/Hileras104.lean",
+      "insumos": [
+        "96e2f659a1ccfe2d4ae2a8949c924d1857aa0372fe202131c408e956c4664e6d"
+      ],
+      "objeto": "64e8142fe0b5469007de0249ac0dcce2fa1b02c6f4d9dde7c45606cf0235e44c"
+    },
+    "Inicio104": {
+      "fuente": "H100-2.2/continuacion-119/pell/Inicio104.lean",
+      "insumos": [
+        "d2dab0b4efb34ed390a7e96359c174b4c7d3e9815c6f79a78111768b66a3e177"
+      ],
+      "objeto": "e32e07a60b02c3bc558a05abc8a368a991bc28c4b744c2a641273d0bcf05e9ec"
+    },
+    "PrefijoLectura": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoLectura.lean",
+      "insumos": [
+        "35e9c68499088d683fdf7200a818d48ed1a0cb68dcdeda7f1e6c85e828ab4e31"
+      ],
+      "objeto": "fc0cd868ebabf2946f5acaa88702b6fc445048a9878493f6e2054d24502453a3"
+    },
+    "Coeficientes104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Coeficientes104.lean",
+      "insumos": [
+        "32ee50cfd450ebaba0fa4b08e95e84bbfeac94b1762321e7911ce08b3ba21d38",
+        "865cf555ab5b7f03e23b5832f741d75897afd52ecfff785e17b0608fa4f10638"
+      ],
+      "objeto": "f15acbe5cff0f20cf1195b7e529ffdce6ee5c179f44824e1569557584d6120e8"
+    },
+    "PrefijoBandas": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoBandas.lean",
+      "insumos": [
+        "312bb5d809308ccaa80d1c3ce0d96db0dca04e0f47dfa484c016a5ae4f431cc4"
+      ],
+      "objeto": "ae816d9b0a39232e5f045e84968eda919c90d71f2b21776b80c1197a6a65008e"
+    },
+    "Campos23": {
+      "fuente": "H100-2.3/direccion/Campos23.lean",
+      "insumos": [
+        "0e0ddf8d243250ae699af40ff3eceecaa881544c73dd8159ee302ad8274d46ec",
+        "f7dd879d7a3d5f589ddd39e5090afffd3747c7aeeb45dc60d065fd10ffb5809c"
+      ],
+      "objeto": "4c406a08dba427caea37d156aef91211d253c0330b4d0c4e16d03f72d79bb2c2"
+    },
+    "AristasExtremos": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasExtremos.lean",
+      "insumos": [
+        "fd4c2a8dd899889701ca11ae96b12bc689e26c5097b6ed91a84b82a9e9f44b6f"
+      ],
+      "objeto": "7bcc8ec8ee55d67af43491d9c91aeadbc7e0522df40e33fd7ea177068c5ae549"
+    },
+    "Celdas23": {
+      "fuente": "H100-2.3/direccion/Celdas23.lean",
+      "insumos": [
+        "f6a47856ea27776f558d21a89a6a28d8d32103d73f1f7445380e0b49da21b79b"
+      ],
+      "objeto": "9f8bfc763e507787b1ead803146a46fbbf331b1807c4a7d82ddc083fea0707ff"
+    },
+    "DesdeRaster23": {
+      "fuente": "H100-2.3/direccion/DesdeRaster23.lean",
+      "insumos": [
+        "c448f8a439d2b27c13f9e87278e0de5b80fa51b3bbe4a3c3ab0f6ea59018303e"
+      ],
+      "objeto": "951a7c3d1bfd2a63c70f7aeb53e9254d9aa9e13f9ed3a06ac2f281520f876916"
+    },
+    "MontajeAritmetica": {
+      "fuente": "H100-1.2/formalizacion-lean/MontajeAritmetica.lean",
+      "insumos": [
+        "33f9364cd208371c2a085409ad210d62b1e2521acf53eb12a2c2f735e7c5f444"
+      ],
+      "objeto": "0e4090c60b12a35895a9f9d8922c961c5fdc3cfb557350f0ba478c04fa7fb4f5"
+    },
+    "Recorrido104": {
+      "fuente": "H100-2.2/continuacion-119/pistas-direccion/Recorrido104.lean",
+      "insumos": [
+        "23ba294593edb69a7aeec7d4fe159721de04e109da141d090c05b65bb96262cb"
+      ],
+      "objeto": "723046fb51415b73c66e10c4e1977cb1ce980b6b37debe7317e76733cad6968c"
+    },
+    "Rectangulo104": {
+      "fuente": "H100-2.2/continuacion-119/pell/Rectangulo104.lean",
+      "insumos": [
+        "2a4d3b89bcf2f6786d748592334ff3658ccc1f39f237383371bae4b8ce624d87"
+      ],
+      "objeto": "1a01962a6f8c1dfb30bcb674fe3b7e3fff15b9466aeedb2969c6271ccb42282c"
+    },
+    "Historica104": {
+      "fuente": "H100-2.2/continuacion-119/pell/Historica104.lean",
+      "insumos": [
+        "f0d5027d055ae26b8897edd10030a17ba811cd45d5d546814f7f7d015a1d0041"
+      ],
+      "objeto": "a19d775b5a5bcec037d3f9c066ee207c0bfb95e099bc2ab799defeccbed287a1"
+    },
+    "Residuo23": {
+      "fuente": "H100-2.3/via-a/Residuo23.lean",
+      "insumos": [
+        "30ee8fea4cc0b7f57beed5e799651e51fcdc49e343c5de7b18c9d69f8235b8af"
+      ],
+      "objeto": "3ed7f8babf6e7a2781a3e08303929f81d9945e804c9b99cb718be6a786dcbb1a"
+    },
+    "SemPre104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/SemPre104.lean",
+      "insumos": [
+        "fc45c64e5190bbc45bea833ad25c5420df046282bca7741c5e4774922071cc5b"
+      ],
+      "objeto": "9945904d5d7218258fa7db8e061098e521f4acde9d37172f9bb07181fdaac456"
+    },
+    "PrefijoCrudo": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoCrudo.lean",
+      "insumos": [
+        "a7743223b440feaec3f6a66a9c5dbfc2d06b287fc1ff97949a7c4c268d70488b"
+      ],
+      "objeto": "9359bbd15c0d717ae6abc7fae78608b33cabea391fb85506402ef24261e4a21e"
+    },
+    "Operacion104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Operacion104.lean",
+      "insumos": [
+        "e807205eb965bc1231828e7920a2f6755f7b63df7e18af588ce418af1502656d"
+      ],
+      "objeto": "5e661807b1fc348983de9284ea807db1e691b2fe80bc5ca3386cd85c6613416e"
+    },
+    "Prefijo": {
+      "fuente": "H100-1.2/formalizacion-lean/Prefijo.lean",
+      "insumos": [
+        "90f2bdab6530a69ba0807d7e776863afdd285c55a49a13373e31c9ed81ccd02d"
+      ],
+      "objeto": "2d50755220c5032f423c6266d3250180c20cf52d992baa2dc801203ce0cbba03"
+    },
+    "Historia104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Historia104.lean",
+      "insumos": [
+        "3dacb846893813a9e9ece4540c8369d84160d0acafa145c4c5a643cfee08e732"
+      ],
+      "objeto": "b51a1f7275bb379b3661e35bf9ba072b1a7765ffddc5582aa70cce989d23ca28"
+    },
+    "InicioAnchos104": {
+      "fuente": "H100-2.2/continuacion-119/pell/InicioAnchos104.lean",
+      "insumos": [
+        "be0d8c127a6d2e5c44174988ca9c7a0ded4c291edfc0a934f113e1a8be19bbd4"
+      ],
+      "objeto": "dec59840fee53c57857cd8e9cba5bf8c833dd487e5d665bdcd6682442fecc543"
+    },
+    "PrefijoEnlace": {
+      "fuente": "H100-1.2/formalizacion-lean/PrefijoEnlace.lean",
+      "insumos": [
+        "5aaad0e94e55a0473905490ee8d9fa8b856391eecf4cec2c3b2abd0dc90ae063"
+      ],
+      "objeto": "35e979000f428f83fb30c60f80a60cde37e7358090a8921ffaa6c076709f9965"
+    },
+    "AristasDesdeJSON": {
+      "fuente": "H100-1.2/formalizacion-lean/AristasDesdeJSON.lean",
+      "insumos": [
+        "361a6d8052678f2f05646a90040fb0431d0f504c06edb2075b6b85b2cafba1f1"
+      ],
+      "objeto": "6cfbb3bd54c08c75fd61364fca34218756bbd2f00758f179fc86d628dcf1d8c0"
+    },
+    "Semilla23": {
+      "fuente": "H100-2.3/via-a/Semilla23.lean",
+      "insumos": [
+        "e9aa190015b9b986949d9dc6db9255deed28fdc6ce83e5b16e2277d9440fa0e1",
+        "f7dd879d7a3d5f589ddd39e5090afffd3747c7aeeb45dc60d065fd10ffb5809c"
+      ],
+      "objeto": "ae64fc99c7451dab659d9604be7bee0e09ca4c85faea4311faa2c8048f34e44c"
+    },
+    "Conservacion": {
+      "fuente": "H100-2/formalizacion-lean/Conservacion.lean",
+      "insumos": [
+        "098b70b7fd1eec32a799b88ee64a96270d3d182fc6a98e2f63e9da556e848058"
+      ],
+      "objeto": "744f1342e3d07bf8095719d8aef88b265e0de42d03311d6b60d986a84489d3eb"
+    },
+    "Anexa23": {
+      "fuente": "H100-2.3/via-a/Anexa23.lean",
+      "insumos": [
+        "ceadea58c956de08723e6c4ab9c92d695cf9cf631d038f3f25585625aaf08b66"
+      ],
+      "objeto": "b220b700b813bc2b09ec80c24af76bd945bb3a21d0e9dfcfcf44bea445334a78"
+    },
+    "MontajeCircuito": {
+      "fuente": "H100-1.2/formalizacion-lean/MontajeCircuito.lean",
+      "insumos": [
+        "c9d8480a53214547c308fa52f17e2ade49b0f5065479fabdef7c4cbff75c2f06"
+      ],
+      "objeto": "3687f03d8e37cc2334bd39268c9255c31af4ee5d0b59b3ef260cd520cf51868f"
+    },
+    "Coeficientes23": {
+      "fuente": "H100-2.3/direccion/Coeficientes23.lean",
+      "insumos": [
+        "fff46085d3ae78b5bd4138d6ba60a305b52ac32784c3553387e09cba6addd2fe",
+        "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845"
+      ],
+      "objeto": "bad2a3e94bf80f43b69dae1b299a7d05c4de484289eb602a94c623a09266c578"
+    },
+    "Tablas23": {
+      "fuente": "H100-2.3/direccion/Tablas23.lean",
+      "insumos": [
+        "a6c3e735b8750584da577a0af2ecf8675d23d2c682359e7551de3affe233131d"
+      ],
+      "objeto": "7dd2ae56d8a9c0c07ae62043e4b842da52a04c8f7f535cc86426abd6126f74e6"
+    },
+    "Rechazo": {
+      "fuente": "H100-2/formalizacion-lean/Rechazo.lean",
+      "insumos": [
+        "8d3e665af8d7a40c9719b2695c0e1cbce15449a8968caefc64dbfa0555b58e69"
+      ],
+      "objeto": "b05833bc4f61b71b26110d6c17f5419d1338e748eeac7c1e4f82f8c4ec588b8f"
+    },
+    "H2RegistroTabla": {
+      "fuente": "H100-2/agentes/C/H2RegistroTabla.lean",
+      "insumos": [
+        "32ed406bf9c3bcf70f4f1ba0bbca20ee9230b0d3aee1f988d42e87482b8ee56b"
+      ],
+      "objeto": "5133e2718ea65eb3317cc326d709bbde2dd75a14504832d4707211315343a1a3"
+    },
+    "Trama21": {
+      "fuente": "H100-2.1/formalizacion-lean/Trama21.lean",
+      "insumos": [
+        "4bbfdf7b3383b3147561400c1bd0cd95515735a0ca6ccb1cd626af338a1d1ad4"
+      ],
+      "objeto": "e8d91c9fa096752dd3b8bd4e0f02ad63c6d39cc2e7a8ec472c146fea46ded699"
+    },
+    "Trayecto104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Trayecto104.lean",
+      "insumos": [
+        "88b671686dee8fefc649c11b6955bf20171f54141556bdb390d8f63102170d2f"
+      ],
+      "objeto": "e6ae0d5893f7c8a074d15d5d4fef56913a85ac24c2ff2629ebce52188e3ca3f7"
+    },
+    "Rectangulo21": {
+      "fuente": "H100-2.1/formalizacion-lean/Rectangulo21.lean",
+      "insumos": [
+        "85c8982a6ce69b62dd374d8b227b18756e455507fe13b43d86a2310851a5961c"
+      ],
+      "objeto": "df62d3ddf06f4934f5855d09f0888b1f4fff9029d4e253d56c47e1b75496f339"
+    },
+    "H2Registros": {
+      "fuente": "H100-2/agentes/C/H2Registros.lean",
+      "insumos": [
+        "fde8f6d75e154ffc58097d85251eaebd83e506454284cfb6f8e6b5d942e89263"
+      ],
+      "objeto": "81146a1893e8361fb9e46e0de7899beab315406c8e6c0764e9b2b1aabe5d72c2"
+    },
+    "Universal": {
+      "fuente": "H100-1.2/formalizacion-lean/Universal.lean",
+      "insumos": [
+        "fbf177b19c357f390d5e3320b4a9f46d968c43df65e823ccd1e74e4ffbb4180d"
+      ],
+      "objeto": "e27ef9ec72ed74e82598311432c0e6045531c7feb2bab6fd31abc1352f778730"
+    },
+    "D22Entrada": {
+      "fuente": "H100-2.2/agentes/D/D22Entrada.lean",
+      "insumos": [
+        "6e4049d4bd76fdc7eabc01c13ee536bb9da6f2e7aeda68ef9140f5641f96f700"
+      ],
+      "objeto": "8382d5a24426521d0fa4db6cbd852994c78bb670439b22f55d7bccaa49f19703"
+    },
+    "H2Carga": {
+      "fuente": "H100-2/agentes/E/H2Carga.lean",
+      "insumos": [
+        "d9204337c5cd7a2440fc7c8d977ca0927bb20207ac2c2c89bd3521ec0ec2c4c5"
+      ],
+      "objeto": "f2d1e6cdff9239b52c943effdd295098a44653b51ccd0d574d9ad657c52851b7"
+    },
+    "Poda": {
+      "fuente": "H100-2/formalizacion-lean/Poda.lean",
+      "insumos": [
+        "967a70a2a9b6669005eafb091f6d43d3ef5b65b0520d5dcc57cb7fa8f8927b83"
+      ],
+      "objeto": "6bf70eba6153b8a0a3851c750c60726cd4d0aeb48d776a11df71ad10b28d2b11"
+    },
+    "Especial": {
+      "fuente": "H100-2/formalizacion-lean/Especial.lean",
+      "insumos": [
+        "3c363d129445f4edbc82cade377c7446d2eaade301066fb9e03b1f44a3eb1ab0"
+      ],
+      "objeto": "fed258c9d678e54eb4fb269a2220ecc7005c1def98d3c92b968bee3158101833"
+    },
+    "H2EspecialR": {
+      "fuente": "H100-2/agentes/C/H2EspecialR.lean",
+      "insumos": [
+        "cd8816df32fd9642593ac0052a87787f04bcd4647607736989d38645ff77f652"
+      ],
+      "objeto": "346ea5964f0bd8d623cf89ead46eb68b2678dd55f34617099f2c5a75a9869ab6"
+    },
+    "RectPos115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/RectPos115.lean",
+      "insumos": [
+        "83412a02c08d1f6c0e2b14add2f61fc352564c4fe670ea69a0a3c10ae052f149"
+      ],
+      "objeto": "03a7111045a37d93322c5d13f1dbbae41eac6bc1db2441de7698cee7ac1af3ab"
+    },
+    "VinculoCampos104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/VinculoCampos104.lean",
+      "insumos": [
+        "65001af1be8e36f3d1d6263294ed45ae2015c6bc68239819edb321626c6a811a"
+      ],
+      "objeto": "23f0bcbfd8b71c76f8b9a343520d96ec29cdd7f99b9936b121d80743cba57c96"
+    },
+    "VinculoCampos23": {
+      "fuente": "H100-2.3/direccion/VinculoCampos23.lean",
+      "insumos": [
+        "83523fa5a7ff2f86c89b6abed1f3122aa9ca9b60136f3cf757538b96506b7b9a"
+      ],
+      "objeto": "5eb902c5c85d473c469b9769c050cc9b300bb8502ab763bd6730653bb2dfb853"
+    },
+    "H2Candidato": {
+      "fuente": "H100-2/agentes/E/H2Candidato.lean",
+      "insumos": [
+        "ea4b4300be21f8357305409eca56500995c0d4637f69474d58d6934dd6fa94d6",
+        "53c909afdee0879520a28cd014f91d33ddf5f0f05f610ff8701391dd3d1f303b",
+        "53c909afdee0879520a28cd014f91d33ddf5f0f05f610ff8701391dd3d1f303b",
+        "53c909afdee0879520a28cd014f91d33ddf5f0f05f610ff8701391dd3d1f303b"
+      ],
+      "objeto": "54849fc4fef31729921e97635260f49feb11da6a97016c39eb36c2af6c44b7bf"
+    },
+    "FlujoSHR": {
+      "fuente": "H100-2/formalizacion-lean/FlujoSHR.lean",
+      "insumos": [
+        "42418f2f9a9c0309c6a61a3b7e9f0fc0f526cbc79c5a8a8a34d4c59954f9d15e",
+        "1360b70f4aae71fa45e444f79ac0a3f5208d5fedba3df2d68bbacabf484de768",
+        "1360b70f4aae71fa45e444f79ac0a3f5208d5fedba3df2d68bbacabf484de768",
+        "1360b70f4aae71fa45e444f79ac0a3f5208d5fedba3df2d68bbacabf484de768",
+        "566b4bc4a5ee779f2ae4bb5fa02ee4b5da1bd3b34c5de39685c7f8cbc909aa47"
+      ],
+      "objeto": "866aafb3c5b90e77b2effb0918f9bf6e76340fdf45739f0becc22031da1a8649"
+    },
+    "Constantes21": {
+      "fuente": "H100-2.1/formalizacion-lean/Constantes21.lean",
+      "insumos": [
+        "cef07f0d4fa4e96fc90cd281a84ff558241a1f2030d48a7788a3fabe037d4958"
+      ],
+      "objeto": "3521659484ce7d64975bd25ff57ab377fb839114aebddaac50042effa4874392"
+    },
+    "H2Uni02R": {
+      "fuente": "H100-2/agentes/C/H2Uni02R.lean",
+      "insumos": [
+        "c2613cf002c7a9ae9332e517062c027fabe1165709cd7a3fd410110914af7ba5",
+        "bbd740d7a327b66cd9f363870a26fb61b54cb1d942a7637f81eb0c3652117a45",
+        "bbd740d7a327b66cd9f363870a26fb61b54cb1d942a7637f81eb0c3652117a45",
+        "bbd740d7a327b66cd9f363870a26fb61b54cb1d942a7637f81eb0c3652117a45",
+        "abffff50bed009ce89262f1a93f522a693fc102ecc2a6046f41f9ea585efb908",
+        "43333d69f2dd97ad019e5312a35571a2267f63411cb62af8c44bcc5f36cbdb4a"
+      ],
+      "objeto": "fc38f467c03ebb2a76a6c70ec81effacfd1e41301e1eb3568c6a3d50ce660d66"
+    },
+    "Cierre": {
+      "fuente": "H100-2/formalizacion-lean/Cierre.lean",
+      "insumos": [
+        "e1eeeeb858b527ad0f4c5d9c4bacb4f923b377c34c7f0fe028c22143ef2d2ae7"
+      ],
+      "objeto": "d88031d427ae2d82e73534e80e7737208a2cefdf53ff0329b6548bee60c9e5ca"
+    },
+    "Enunciado21": {
+      "fuente": "H100-2.1/formalizacion-lean/Enunciado21.lean",
+      "insumos": [
+        "aa2b4e59ddadd3d445b5c67b8ce35aead76599908b503f6e0e98ca3799169bac"
+      ],
+      "objeto": "a1f9618ae4adf87d937a8b622a821e3559db406fe37fa1c10292540ec15c4a8d"
+    },
+    "E21Puertos": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Puertos.lean",
+      "insumos": [
+        "136e51e984e390e82b4ec2a992a2fa922ea99d963445f330f89796f69763c935"
+      ],
+      "objeto": "982b4e122b5942c4d9ac242081a8db00445d17f73deea5070acc570a39f30388"
+    },
+    "E21Modelo": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Modelo.lean",
+      "insumos": [
+        "c96ca580935e9b8662b3426abb08ebd6369520be9e8de41cb318cd51dd0ff3fb"
+      ],
+      "objeto": "e4017f870df860ad8533c5814b565689a7191b2a78a8ea59a1db24af88c8a0c3"
+    },
+    "E21Natural": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Natural.lean",
+      "insumos": [
+        "1de3f282c18a43641b3817147d117136f51f87373cbce36b5e4e85489f6151b6"
+      ],
+      "objeto": "cd4e8a579e716d249a2be3238bf11dcafee86a516cf3533b66611283e3d32efc"
+    },
+    "C21PuertosConstantes": {
+      "fuente": "H100-2.1/formalizacion-lean/C21PuertosConstantes.lean",
+      "insumos": [
+        "8d25e90a80dde334ed790749799d4a0d8110fe277414052c6a79e9377f036c03"
+      ],
+      "objeto": "28fb03ea7e354a61553c193c28b66541be2d57b947267b00b791789103cca9d0"
+    },
+    "B21Geometria": {
+      "fuente": "H100-2.1/formalizacion-lean/B21Geometria.lean",
+      "insumos": [
+        "f04b3d531f5674e8de3af4f44b9f4e56db93c684b8b4719e4552e8177f3a8cc2"
+      ],
+      "objeto": "f6180df14ede23e4c669d45846a2f0342c394d31d6df98274553770b70671da2"
+    },
+    "B21Bloques": {
+      "fuente": "H100-2.1/formalizacion-lean/B21Bloques.lean",
+      "insumos": [
+        "e8f7eccb5408046db2fc7b9b5410eff1f0a2fd9d2508316bffb3fefc5000e3b8"
+      ],
+      "objeto": "a78e273483857a0b33cab8f428deb2fca8c1c879e77157d000d7bbcc9b69bee3"
+    },
+    "E21Fisico": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Fisico.lean",
+      "insumos": [
+        "8c5e0a8c045a3e0832004bfa8571748637859a06c05e7d27efe0682966c48c11"
+      ],
+      "objeto": "dfba1c6543fd7975a001266e146bffdfc4d3b3783e01723b89a57ae539d073bf"
+    },
+    "ModeloC22": {
+      "fuente": "H100-2.2/formalizacion-lean/ModeloC22.lean",
+      "insumos": [
+        "fe7e99846771a91600fbb74a72ed90355a61b7f39788f490c6f244d25545bf77"
+      ],
+      "objeto": "4f18c371c16b3e4f93067e5a65e36dfc0a07927d070af5c9578cc14e09bfb2b5"
+    },
+    "E21Pell": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Pell.lean",
+      "insumos": [
+        "fff1e0bc94ad7b3ef4053174c78d588a498a9f60998135de7a2e0edfd5bbb638"
+      ],
+      "objeto": "21db23d87b7dee4d0a73c9af7ffc011bb0b821a20262d525b6fcca7670640f0c"
+    },
+    "DatosEscala": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/DatosEscala.lean",
+      "insumos": [
+        "01ca5d5f623873927f8c30621a6a0c79139eb7eb0589add9a3764d8d09adda75"
+      ],
+      "objeto": "0b42adcaa25c85fce8d161eee8373a5f353e571be1d5422b75f36bbada7891f0"
+    },
+    "Datos104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Datos104.lean",
+      "insumos": [
+        "1296f668b4d2dce0c3c375707c7613850d48a33391d9e09d5c4452d0e1214dce"
+      ],
+      "objeto": "6223b059a5b779247592514190bfa510ccaf90a5a793f58b87186e6e8d41425c"
+    },
+    "E21Normal": {
+      "fuente": "H100-2.1/formalizacion-lean/E21Normal.lean",
+      "insumos": [
+        "77d4ff59a6b1bbeff81d786dc9fca44023443984030f752e4c4609baf8669701"
+      ],
+      "objeto": "1ecb35c3ce587b9cca0d7c0b8812acd8c7a0d77d7fb24721456e571cf95d31cd"
+    },
+    "Datos115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Datos115.lean",
+      "insumos": [
+        "7da41b81aec080efe73cf25e909a871dac3057c475d25c4a3075c7da73c19f02"
+      ],
+      "objeto": "e1b00641c8f48ee32be1944a92b7f789e83008bd60c1caa387beda5ca6d4675b"
+    },
+    "Datos101": {
+      "fuente": "H100-2.3/via-b/intermedio101/Datos101.lean",
+      "insumos": [
+        "5b66e2d3b65afe057a6a4030e793cb27b76aa5d7e150d6c43face16b11470963"
+      ],
+      "objeto": "0e055388e8959e57e4971e3e273ee5e53a1efa08a3646f95e9c542ba920390ba"
+    },
+    "C21Fisico": {
+      "fuente": "H100-2.1/formalizacion-lean/C21Fisico.lean",
+      "insumos": [
+        "f151cc5c9fb36c24b1fffcf22f373c5e6a879c3b242b60f7d9b26c412ff810ef"
+      ],
+      "objeto": "ce4c6c72ab722970aea7e152c9caebf63d74abbc26070d8745d613a1b78d5740"
+    },
+    "DatosSem23": {
+      "fuente": "H100-2.3/direccion/DatosSem23.lean",
+      "insumos": [
+        "36d097c072e8287cabda28ac580453527cf072aece8d6bf8f07d3e1783697050"
+      ],
+      "objeto": "287b5e0f21b50b5163a3e832315f7ce03ecefa321ee1151c0f2f8393be9eff4d"
+    },
+    "BloquesSemA102": {
+      "fuente": "H100-2.3/via-a/BloquesSemA102.lean",
+      "insumos": [
+        "dff401fd0e4e450c39105ce1b19ed6b628d798676668564d48f1673fd9b16434"
+      ],
+      "objeto": "b19beefee05ae4703d4ef3bfc8a543e0d6d243023e00d70c00c0e1983bfb3695"
+    },
+    "Exterior22": {
+      "fuente": "H100-2.2/formalizacion-lean/Exterior22.lean",
+      "insumos": [
+        "4fae4a1f6c559a312079f9dd5cfc26eff66cc41142f9e429470e94cb237c3685"
+      ],
+      "objeto": "904524b91f80a2781ff114b110d3f75087b4e1d46fbb74f4b7d4e2ba89f3ee0f"
+    },
+    "B21Puente": {
+      "fuente": "H100-2.1/formalizacion-lean/B21Puente.lean",
+      "insumos": [
+        "4b046ee99c1cc37751a60afd50bba3807ad3142bdb95d6bbcc9d3e41836bf5ad"
+      ],
+      "objeto": "9072945f21c4afa9ec2c3355ac66ef349f085403336c825c1af50855e06c01e0"
+    },
+    "Geometria104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Geometria104.lean",
+      "insumos": [
+        "9ad529665895cd43207600cb64b25e93c9cec1a0cb18af49378c644174de18b7"
+      ],
+      "objeto": "e5d3c10791cb39e1faf716fc165545dda73b9282ae67c5f1570cb4b97d3895bf"
+    },
+    "Seleccion104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Seleccion104.lean",
+      "insumos": [
+        "e35d148b35f7e94c0503f04337ba8ec67663f1f991e06b68c565690d0d979db1"
+      ],
+      "objeto": "bbc89259e6bb794eee03107e33ed9b203adcddab272e2ec3fd918c10c59bcc2b"
+    },
+    "Seleccion23": {
+      "fuente": "H100-2.3/direccion/Seleccion23.lean",
+      "insumos": [
+        "069c0034dcdf04ac04393184898ca762f1ded47843fbb3d22b1d09056b9ec441"
+      ],
+      "objeto": "35c4bb151aeef5db351d7cbb812a1fee7dc9d234701431d504beea467704c487"
+    },
+    "Permuta103": {
+      "fuente": "H100-2.3/direccion/Permuta103.lean",
+      "insumos": [
+        "080df1831bb0d5739eb3e848d740a1f2062aa2ca2646bac94f69a990673e8eb3"
+      ],
+      "objeto": "2b1a878825be306518d933cffb69dacb701a8d1d4d39d92b90cdd9f759407f41"
+    },
+    "Puente23": {
+      "fuente": "H100-2.3/calendario/Puente23.lean",
+      "insumos": [
+        "a97d75b4ff5a0bce24087fbfbb4c9ec36a35900ab1f078bda7465f24f19ef8ee"
+      ],
+      "objeto": "3687f601041ff0ff9a332413fe106c3f4962045b4282e887cb6839796602400c"
+    },
+    "Universal21": {
+      "fuente": "H100-2.1/formalizacion-lean/Universal21.lean",
+      "insumos": [
+        "e3dd2fba3fb5bc46f5bf28a20c29c1aa94850138677000b8aad66deb50c760a2"
+      ],
+      "objeto": "f17af278e71a45d5ee5d33eff451a50fd2d57474e9436b403d891361f4d0c724"
+    },
+    "Conversion101": {
+      "fuente": "H100-2.3/via-b/intermedio101/Conversion101.lean",
+      "insumos": [
+        "a7eaf9ed3a1444fc7eb656ce0b6efedbdb61c3cbf9759e83cda9f0ff737f5174"
+      ],
+      "objeto": "55339370b3af95d4c5b74c9327347d1ad5bba1668adbce570ac43d2b70574ed4"
+    },
+    "E22Fisico119": {
+      "fuente": "H100-2.2/agentes/E/E22Fisico119.lean",
+      "insumos": [
+        "0fc04a2006f57373f6dc401012a9c352670a65a58034b0b9419896cfbf443b01",
+        "05107d89a309dd7772709c665005b950abbf20f37b69ba1b32f943f5b54d0290",
+        "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4"
+      ],
+      "objeto": "2b86e4ec7843cbb543ba105a5972c37c2afe120cae6b00de613d31138e44dfa8"
+    },
+    "E22Fisico120": {
+      "fuente": "H100-2.2/agentes/E/E22Fisico120.lean",
+      "insumos": [
+        "218924b6c6bda8f69c3ea6b0a4b61f73d81e9bb1bc3a5d2da5c7b50af75d83e7",
+        "c4ab466642d56e7f7a68d2287c4b79e8b0f2eb764888d471e9696a5e6d68e07b",
+        "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4"
+      ],
+      "objeto": "5faf68709592485193d3bd2a00837104a6ee804f7eb14e23b7aa969cf16a304f"
+    },
+    "E22Fisico133": {
+      "fuente": "H100-2.2/agentes/E/E22Fisico133.lean",
+      "insumos": [
+        "e5651b845215378cb73545317dd0bb363f4f0e39447bdda576131e18d87cfae4",
+        "6719ab163047eaba5df4acf121939bbd850ff242239af5cbed3c8a0f975eca2a",
+        "6999618c2f972706ab3cba246cf712cad5a9746686a4eeaae9b97c827fae6a9d"
+      ],
+      "objeto": "e7777467de87d782dd3e506924d2d660b57251cb2baa5e4d5a6adf395f1f8901"
+    },
+    "C22Fisico": {
+      "fuente": "H100-2.2/agentes/C/C22Fisico.lean",
+      "insumos": [
+        "50baa32e01e168c739b72953fa7d937a33cf2d8e08d4fdc3f828c1445d7facdb"
+      ],
+      "objeto": "a977c9e37e21d7b3860e074414f781e0fc085daf671fc407cfc0950c837cd324"
+    },
+    "E22Modelo119": {
+      "fuente": "H100-2.2/agentes/E/E22Modelo119.lean",
+      "insumos": [
+        "189f0acb97605e598494e0f90f9c7d8744ce3e1dc3941067b409426c8b6e4917"
+      ],
+      "objeto": "ce985f35996998020d4405d79cdc53a5add911fb6b207f6343fc0c923c4801f2"
+    },
+    "E22Fisico134": {
+      "fuente": "H100-2.2/agentes/E/E22Fisico134.lean",
+      "insumos": [
+        "21c154f4326f712b322920804546bb9b0a26a7ec082a6ae2cbb57b22b92def1d",
+        "908d9f272d7a92f8aa83f1a417a6ff351035324a5995013c459ca4f2375e3e7c",
+        "6999618c2f972706ab3cba246cf712cad5a9746686a4eeaae9b97c827fae6a9d"
+      ],
+      "objeto": "3cbe58ac7796948359fc83b2e67a546a3ee6b71b35b12d6cdfbe5211248cb3e3"
+    },
+    "E22Fisico138": {
+      "fuente": "H100-2.2/agentes/E/E22Fisico138.lean",
+      "insumos": [
+        "7d5a0bba618713df3e1f769a5c4afcb4e4fb27685da4da8b1f6400beb7c8f3b5",
+        "71a3d5ba0c1b82293c9bb92decebe72b25bbbda75fc933251c48bc0ef7d7a5cb",
+        "6999618c2f972706ab3cba246cf712cad5a9746686a4eeaae9b97c827fae6a9d"
+      ],
+      "objeto": "57b1f452af060ef7fad1aec895e2eb6028220de96cbca9cd6cda8d181929313c"
+    },
+    "Arma115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Arma115.lean",
+      "insumos": [
+        "e95997565a541b20acf3e0938e3012e2abb374a0fff932e47736c2c84e37a633"
+      ],
+      "objeto": "cb88f7c9f6e0335ae5906f441d02a3302038cb4ed5a952e0216e3fd761819fa3"
+    },
+    "C22Enlace": {
+      "fuente": "H100-2.2/agentes/C/C22Enlace.lean",
+      "insumos": [
+        "48071b2e1e377da5783a67f1143fa8f801bf18d921a56132027896e925b8e47e"
+      ],
+      "objeto": "1526b1fa44eded4bd862e71a5983b2a39772e39bbac4f9e1d6b9ae80e11e7181"
+    },
+    "D22Arma": {
+      "fuente": "H100-2.2/agentes/D/D22Arma.lean",
+      "insumos": [
+        "71f4f40d487c43d13c9603b4e93035baa19b62b1970cd8ae0b0f9e6a928e7aed"
+      ],
+      "objeto": "1ce2e2016e57aea24be01758fa9480b30c89cf72e8bc1cd9098d6cd61d90c7a4"
+    },
+    "D22Campo": {
+      "fuente": "H100-2.2/agentes/D/D22Campo.lean",
+      "insumos": [
+        "7355ea8b4db40b89d2e8a86f6322a40df2ee7028fdb99146fae9abb703df7f4d"
+      ],
+      "objeto": "3aa7fffecd462361a2f859b0ec24375937216252004cbd0a6ccec6d0df4966ff"
+    },
+    "E22Modelo120": {
+      "fuente": "H100-2.2/agentes/E/E22Modelo120.lean",
+      "insumos": [
+        "a3b87c8b005166d9e4fceb7ca4e8ad37ba94a7844904e100f41c1932f8130813"
+      ],
+      "objeto": "fc36feb807008b38cada5c6749848d555ce1bba4e15171d39c497a1e284976f2"
+    },
+    "E22Universal133": {
+      "fuente": "H100-2.2/agentes/E/E22Universal133.lean",
+      "insumos": [
+        "530bc2ae9624a98909b46366195d75ccb006521351bbf83743c93e4dee18e482"
+      ],
+      "objeto": "06b1176d9fb64d3f7a22e9c2662d18e358a696eeaafba72db9ab3a4c4c543bc3"
+    },
+    "Arma104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Arma104.lean",
+      "insumos": [
+        "070a111558080e766a0bf4ac77f1f3a18625a3ea52eb4e7997360cd245c29ba7"
+      ],
+      "objeto": "25389b03acc8f0fe7701681b72e96f21f1adb3a05d3f19e416db3812e8095fd2"
+    },
+    "E22Universal134": {
+      "fuente": "H100-2.2/agentes/E/E22Universal134.lean",
+      "insumos": [
+        "58053451fc940b9c9b01f69cd438343cad21ce836f05e7508f5e239089029837"
+      ],
+      "objeto": "807eb1de85b5e262bf17cfa0ec37e8268577ed3b8186921c6c369377f584ffbb"
+    },
+    "E22Universal138": {
+      "fuente": "H100-2.2/agentes/E/E22Universal138.lean",
+      "insumos": [
+        "ddd78e3f73c266b53e212a852204047e93f6950a0f81e5bc6b5cd09ae7128216"
+      ],
+      "objeto": "70aae476ddc162d38559e0ae130b673560cb98b66037d407b519fbac0fdd1691"
+    },
+    "Fisico100": {
+      "fuente": "H100-2.3/via-b/Fisico100.lean",
+      "insumos": [
+        "6f36784c2b62222d6e933db5ecf55d506632f6cad955f6a48028f8481f03c481",
+        "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845"
+      ],
+      "objeto": "a5c29c486c47914106e3ec9429a7b9f5a60eef0024365e9c875f371ddd14e323"
+    },
+    "Fisico101": {
+      "fuente": "H100-2.3/via-b/intermedio101/Fisico101.lean",
+      "insumos": [
+        "718652d67bace33f878b1d814c2c96fb383845e370af33f3582741e803e088d3",
+        "ad4bdf422076e03fe0ef513533ae9d78d69df45c0bddb68184b2bd7d9e337d8a"
+      ],
+      "objeto": "815386d66ad4cc6ada83d5ec68cdf52f842408f8b2d6b6f8754ff295f4abe145"
+    },
+    "Fisico103": {
+      "fuente": "H100-2.3/direccion/Fisico103.lean",
+      "insumos": [
+        "0e6d28d07f1b630c47049b6f19299f366aa8640dac47bd7d7ba8da1c38ba6e84",
+        "641a2e2dcbcbd80321ed97a02224326cfa5a2479f179c2f5fee0d717fda19051"
+      ],
+      "objeto": "8240773efac791ed21af2e7a5cbb9f5f82122ae8147dd4d97f98def58719486b"
+    },
+    "Fisico104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Fisico104.lean",
+      "insumos": [
+        "ff2c5857234cd40ea6de570e655980a6024e71f729d074d12411852d6acfd70a",
+        "865cf555ab5b7f03e23b5832f741d75897afd52ecfff785e17b0608fa4f10638"
+      ],
+      "objeto": "2296bfb903da74ceb8c5e9d60686ab4015629498b70b939647c3b260fccc1f0b"
+    },
+    "C22Construye": {
+      "fuente": "H100-2.2/agentes/C/C22Construye.lean",
+      "insumos": [
+        "2d993b3ebd525b7f96a268e2bbd3b48d1b7f9fea9d9af06321e0081aa5e6d160"
+      ],
+      "objeto": "34af64c4078cc95f8eb485aa4057cfcc4abc0d0682d0a2881fb694b1c27d61d8"
+    },
+    "CosteSemilla102": {
+      "fuente": "H100-2.3/via-a/CosteSemilla102.lean",
+      "insumos": [
+        "bcfbff3f218a4ce54fde12e3746e88f055842311a1444568c6408716acdd79f9",
+        "22762b68a522a0fcaecf4d6ce61980807d24144e0e083cb971b5bc77506f50ef"
+      ],
+      "objeto": "0c3997db0ef9ee58432493a5e2c998da6999b058ad500815314353ae9106be3e"
+    },
+    "Fisico115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Fisico115.lean",
+      "insumos": [
+        "d5f37b6958ded85132c6b662bb8479f5b4fc4bec13f4e1e373765af0a38a27a4",
+        "28c335bd5fd138611e54bad958ae81335fb87d7d07020a6a109def48e5cbb999",
+        "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4"
+      ],
+      "objeto": "aae6fc0f727524d839dd65f9f9150f76e1631947f922ca694b8e7187a62d62c4"
+    },
+    "Fisico116": {
+      "fuente": "H100-2.2/continuacion-119/fisico/116/Fisico116.lean",
+      "insumos": [
+        "fe3f54a93ccfe458e77fef239431eec9f138edb9c6698edaa942064f6ee516c0",
+        "204f6d6b071d3af6d69803c5fe6d42680f1d157cae97fbbcdf5323f38bb76ad5",
+        "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4"
+      ],
+      "objeto": "bf354c3c0abb2edfce22658097024133c3e54472d2ae2aa9acb9adee2df3cb35"
+    },
+    "D22Completo": {
+      "fuente": "H100-2.2/agentes/D/D22Completo.lean",
+      "insumos": [
+        "0c39363113aaf8e38735442c51331614653db39c2242c8c9c02deb7f007ee997"
+      ],
+      "objeto": "5267368bc000cabdb5f48e6a485afe1b3d6ea566415b9436597a1e06bbca292a"
+    },
+    "Frontera115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Frontera115.lean",
+      "insumos": [
+        "18d495b3fb0c9075b3f449888a37af0a2be6b0b7b40703470661bdb34394ae40"
+      ],
+      "objeto": "242a1305e0e881c540e87f54523c9f99816d99ec0b2bc114e7248240931c0e37"
+    },
+    "LecturaC22": {
+      "fuente": "H100-2.2/formalizacion-lean/LecturaC22.lean",
+      "insumos": [
+        "8d8208e3721ccbdf1402cfe3e0f8f96f514f2f198e01031f57e28c3964628fbf"
+      ],
+      "objeto": "89b908c50183c8e85c91e9180bfcff7116ed1da5c210be62a2b35c4b20fcb197"
+    },
+    "Modelo104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Modelo104.lean",
+      "insumos": [
+        "eabcc7186ac0e834451b6c51dd08b6be2cfbc842805e21bdfc57a4d2ce8d5e54"
+      ],
+      "objeto": "eae2659e0e6b17f191163b912d00d4a9400cbed9d0bc01aae59ee8826006e4d3"
+    },
+    "Entrada104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Entrada104.lean",
+      "insumos": [
+        "a78a0c62b671d7805b701fbc5ff0d2d93ffc57a111ecc5aeb5c107b6df32a680"
+      ],
+      "objeto": "69bacd66593c8111ac36d0dac677416d2552a5ffbfc0b6854bb1a58b0d8a2db0"
+    },
+    "Fisico117": {
+      "fuente": "H100-2.2/continuacion-119/fisico/Fisico117.lean",
+      "insumos": [
+        "6ebaca49f711a5dd4d47c8c71690e92046cb195994b3672d43c4df3b65b66f08",
+        "e4ceb8db683e3206c6e434e1e2e9ef175539ba0ecdbd0e1f3e93c892b1dde24e",
+        "b87a2c71bc9d3e0bc00b3aff58bf1d927cf9ea8db9e67f3af7014cddbae89fa4"
+      ],
+      "objeto": "a333730b5b666b7ee4abfa1de731a5c599ba20beb92a614dc42596d30d6c7725"
+    },
+    "FisicoSemA102": {
+      "fuente": "H100-2.3/via-b/intermedioA102/FisicoSemA102.lean",
+      "insumos": [
+        "1e1f87ff5df9d1ef282d066aeec72135b6e3a50feafab63250f01ff054ff16cf",
+        "22762b68a522a0fcaecf4d6ce61980807d24144e0e083cb971b5bc77506f50ef"
+      ],
+      "objeto": "0ce4a35fab54570bf2d16b8e82087c2ec9d2711df90f2b72b46939bdc550f0f8"
+    },
+    "Lectura115": {
+      "fuente": "H100-2.2/continuacion-119/pell/Lectura115.lean",
+      "insumos": [
+        "2ff71c0181107fb00fb051d598a4739c73ff8ba895e7a8622320848f6383f026"
+      ],
+      "objeto": "eee32c2913d6bacc7d53d509a05cdde009880a23e56cd7698877e85871b1a4cc"
+    },
+    "CargaPos104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/CargaPos104.lean",
+      "insumos": [
+        "f90f3127baf3d5ce6f5929d73e900991c2c921f9b3b9de5f0c8bdcb848ac7aa7"
+      ],
+      "objeto": "4aec0956abf2b8c701966c5d4418e71225982f75de9700aedfd3c1ff9184c312"
+    },
+    "CargaDato23": {
+      "fuente": "H100-2.3/via-a/CargaDato23.lean",
+      "insumos": [
+        "3c36d4ab3093153af573d68c1e9b1996dd6e41664831e79830763815547c22d0"
+      ],
+      "objeto": "4602e1d920f09dec9c66bd6d77ab69288563ee2f9713293c20c00a2eb64240ce"
+    },
+    "Lectura104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Lectura104.lean",
+      "insumos": [
+        "8885f7b8e6c781e3625d4445f1671d20e339e601f740d78d1c9edafa1c473e92"
+      ],
+      "objeto": "573e1eebb783f1e4d16c673e3c7fa98210bfae7572044f4bbf0780db733c49b0"
+    },
+    "Modelo115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Modelo115.lean",
+      "insumos": [
+        "8aa94edeccd04282a3f9899ce520868837b18f13c7e9ee7d5ba7f92f56292996"
+      ],
+      "objeto": "421d2ff7e7ada1ee96c40131fb3ec9dfc4561b8c18926b00df4625264d335d9f"
+    },
+    "CompletaSem23": {
+      "fuente": "H100-2.3/via-a/CompletaSem23.lean",
+      "insumos": [
+        "93e19f2322bed99eb95e94d517a1153cc9c07f2740d1c9fdf6a274591a38988c"
+      ],
+      "objeto": "e2df22d7bc02648e4116a07db60fa80f469b1cf5e7c4d393370ddb385f6a7aa6"
+    },
+    "LecturaCong23": {
+      "fuente": "H100-2.3/via-a/LecturaCong23.lean",
+      "insumos": [
+        "32a8864268fbc2ba68b844c61acaabac6afac0426c17e83e586e7ff9e717e752"
+      ],
+      "objeto": "9305834862132a752710299dba42540c752264849ece04fc4fa40fa0e13b8fc0"
+    },
+    "LecturaParticion23": {
+      "fuente": "H100-2.3/calendario/LecturaParticion23.lean",
+      "insumos": [
+        "716c067cdf6fef4ab0d66e71935f10f49061d88f12cbf3171f87fbe0795db231"
+      ],
+      "objeto": "e2f6533a22581bba67ff7e1dcbe61934f02cbb7e045235750d6bc57494bc3101"
+    },
+    "Modelo116": {
+      "fuente": "H100-2.2/continuacion-119/fisico/116/Modelo116.lean",
+      "insumos": [
+        "9900377c9295cf1b253cee504ab6bdfa3af27b65ba304b0ea8574563e779f2a7"
+      ],
+      "objeto": "346be8bd7131d28a3f8df2b74d04c80460d6cada1a201939cb6272b2ff6fc377"
+    },
+    "Modelo117": {
+      "fuente": "H100-2.2/continuacion-119/fisico/Modelo117.lean",
+      "insumos": [
+        "723d785a6740225b6861e52fa78cbc37f0c71e27a7f65094d4aff439d0cc172c"
+      ],
+      "objeto": "99015a3a270cbc69f3bab17aa30910d6a8f431e67a697f986873c3fd04a28a95"
+    },
+    "LecturaSem23": {
+      "fuente": "H100-2.3/direccion/LecturaSem23.lean",
+      "insumos": [
+        "9d6a35e0cce80cba7b2a74fb25b2787bc848fff7d2d61cebcc73284711f96eae"
+      ],
+      "objeto": "d263734d496df2e91e3b7183c972f448799da5a6a52826249bf583387ccf6bfa"
+    },
+    "Observacion115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Observacion115.lean",
+      "insumos": [
+        "06928de96baa89b1186ae56cafffa6b4e9264c38ca9d2c3e177093e3c764cabd"
+      ],
+      "objeto": "47ca6222d75ffdd8ea264ac18185fd2aa921efcdc2f4a5ddc6a6a27bb98f8b92"
+    },
+    "Optimiza160": {
+      "fuente": "H100-2.1/optimizacion/Optimiza160.lean",
+      "insumos": [
+        "c2ac62b83c1cf051027b4db8445893fb3d2dda6a7b775e185cf5eb90facc9cb5",
+        "9478d923701ef4d34a9db1d6ea2107c0e00e6588952b7d165a35a7393b27749a",
+        "95c195049e96d073061b5aaad53d042d194d47c63c00dba707d1025659b52993"
+      ],
+      "objeto": "61aaeaca0bffcca3160bc14953bcbcb14e5708b851241f54efae6586ef173efe"
+    },
+    "RasterModelo104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/RasterModelo104.lean",
+      "insumos": [
+        "872ccf59fa4a7ed5f1f8c89ae5620027624611d442b8dce5aba7261b81e21bbe"
+      ],
+      "objeto": "7eb4d48db60e67ef58235cea3903601982fa3a511320ff23a5db7b2676653e2c"
+    },
+    "RastroTipo115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/RastroTipo115.lean",
+      "insumos": [
+        "8756706a00742f8297de850a481e697364df1d6e991afcdcb3b94b9b1c495e45"
+      ],
+      "objeto": "0cfa0eec692bae1b555b271c3ec2f7acaa88caa5f2f926a365015d5238e38bbc"
+    },
+    "SonidoC22": {
+      "fuente": "H100-2.2/formalizacion-lean/SonidoC22.lean",
+      "insumos": [
+        "1ba893372d3186b33882aa0ff64397064f9f555e9488c3094063ff9895ccce66"
+      ],
+      "objeto": "4aa785d22e8a24b693956624fad1b24f58b24ea2daf88d2b1ea0cc98718b5363"
+    },
+    "Techo115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Techo115.lean",
+      "insumos": [
+        "f12f3a285e52987a79d9e2937e9b03b1b3b7fc9dd53635f0b32eb08e160bf0e7"
+      ],
+      "objeto": "49b1bb6404e43ce26455b2ec99167f0ff7fe7b7da6dc1627fe536e2f3c9d2121"
+    },
+    "Certificado22": {
+      "fuente": "H100-2.2/formalizacion-lean/Certificado22.lean",
+      "insumos": [
+        "1fa58eaa9f0e129f5d0ed41364feb338d4d67d921afec306e0f79a407effddad"
+      ],
+      "objeto": "842c74c9dae0fb061d9b75bc411e49ee60469da6d94944bbad17378a08f37b49"
+    },
+    "Optimiza159": {
+      "fuente": "H100-2.1/optimizacion/159/Optimiza159.lean",
+      "insumos": [
+        "3e0619888b68bfe1e2def53a65ec4dd7a41ab8f9963c83d462cd377b127c0897",
+        "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+        "95c195049e96d073061b5aaad53d042d194d47c63c00dba707d1025659b52993"
+      ],
+      "objeto": "d8c1972d749081142c63d7aa399b583438b97db5ec7fab1ad1217cd49de641f9"
+    },
+    "E22CorreccionC": {
+      "fuente": "H100-2.2/agentes/E/E22CorreccionC.lean",
+      "insumos": [
+        "d531568eb1baea16ac0fc219140fe935a9e0aceef4304ba6d4b9ac33bddaab01"
+      ],
+      "objeto": "fd55fcf2f9a93904c3468bdf476552c6ab4c87a4cc616b9bb1cf1951cf7c60f7"
+    },
+    "Certificado117": {
+      "fuente": "H100-2.2/continuacion-119/fisico/Certificado117.lean",
+      "insumos": [
+        "c813971d29dc5ce15a81996c2c822ce4bbfcf3db01b29a1606b8176015214ccd"
+      ],
+      "objeto": "4815291d36364d1c8cd4df0e40b1bf369ebd44bb12eff46136d703c92da6dd8c"
+    },
+    "Escala116": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/Escala116.lean",
+      "insumos": [
+        "b36f481b5d8c71813c2a62ea3480c18fac90418fb9b71dea699a8ba76923ba70"
+      ],
+      "objeto": "3d3970a4556da83db6238bbcbbe0d4a15fc37da953112d45cb52892f205e92d4"
+    },
+    "E22UniversalC": {
+      "fuente": "H100-2.2/agentes/E/E22UniversalC.lean",
+      "insumos": [
+        "dc058ee1ed26cd4527e6a840f45642ab164c6dcd6faca426b57198f7b14d6eb5"
+      ],
+      "objeto": "9f395b423401b0b8a58090d0a4834a3fdd2f33a93cf3e523cb4b62cc45288cf9"
+    },
+    "EscalaTestigo115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/EscalaTestigo115.lean",
+      "insumos": [
+        "a8674f7e65d4ad7e8ac6ff35cf48663265c0a226eed01bfff80a3c7ce9ea5735"
+      ],
+      "objeto": "e289b247ecf09ca874d49888eba82d138794b703265e6cd8ce4e76e468b73892"
+    },
+    "Certificado116": {
+      "fuente": "H100-2.2/continuacion-119/fisico/116/Certificado116.lean",
+      "insumos": [
+        "5f6e210d8e813110efa43dc28db59aef4ba878588cf982dd2b4d597372807240"
+      ],
+      "objeto": "1c01a5171d19f618d271b7bc1779adf5e24fb4dcfbf839cfeca08faf9c7270b0"
+    },
+    "Exclusion115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Exclusion115.lean",
+      "insumos": [
+        "fd9f36b8ea39ca3c9e959542e0bc87ab3391b235658af25c5862a17bff00fc5c"
+      ],
+      "objeto": "419bef9f83777ffc2b703c2ec03b1f71d4a08d0ce6fc3378fec7470e7794c476"
+    },
+    "Rastro115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Rastro115.lean",
+      "insumos": [
+        "d44e7520db8e898c83309437596b35f78dbe583a8e513f7e2956e2f639308744"
+      ],
+      "objeto": "5bc5f3d363090882845384903e340bab3bc2d3e28e0c900f571e70f412f160e8"
+    },
+    "Grande115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Grande115.lean",
+      "insumos": [
+        "8515a3a5abd8d33ae373dacd1d78d30c2d1041311156f4bbef36f6f4508b5792"
+      ],
+      "objeto": "baeb19bf52815c4d4ea51f8c64cceebcb6f9a1276b777fff515e67f7ce8d4e8f"
+    },
+    "HornerSemA102": {
+      "fuente": "H100-2.3/via-a/HornerSemA102.lean",
+      "insumos": [
+        "af3f234222e81a762e9634b16e6bdcaae8f765f4ef7cf592f7664e4f018b4367"
+      ],
+      "objeto": "b13e9c6db33c97cc1e280b61075a12a687fefe903539ba9e195308da7069d48c"
+    },
+    "Parcial104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Parcial104.lean",
+      "insumos": [
+        "806a263414980d3170872ede80eb817870e63609e6d6182230b4242673d2c661"
+      ],
+      "objeto": "d667144155fe3f853c5e8f824eeb872dc4c8c9a66d09c577f05fcf9de4b98a15"
+    },
+    "Puerto103": {
+      "fuente": "H100-2.3/via-b/Puerto103.lean",
+      "insumos": [
+        "560ed061eb0920ab12c6e5842ccd990e0ffd48769980f5f4ae561e1f73935b0e"
+      ],
+      "objeto": "1578235429be1bc850077951179ff4a15ee19efd13acef24e33b40c26a1de9b3"
+    },
+    "Completo115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Completo115.lean",
+      "insumos": [
+        "5b346bd17888bd82dd289ce86a19eabaf16126bbfed469ab6f50375e1bc1901c"
+      ],
+      "objeto": "2537eda18839dcf06ccbd226c464393da3303aed4b7f13fdc402a08f2136ffa5"
+    },
+    "Enlace115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Enlace115.lean",
+      "insumos": [
+        "2d4da9514e668e534c82f949b9d07958fbfc10ab5ce3a9795311b18edfcaa4b2"
+      ],
+      "objeto": "ef681590f46ea5e31eb88ab25d7a1946dabe9a6757a315d3ebdaafe44b56e2c0"
+    },
+    "CompletaRaster104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/CompletaRaster104.lean",
+      "insumos": [
+        "679f32d43885e100f4665899667c9bde74c96ac5843f5947530bd73f3ac69ffe"
+      ],
+      "objeto": "f0e1172b58637a39435d09a9f2b6bf7a5ffc8f02488b997991bd2bad52dfa1cd"
+    },
+    "GeometriaFis101": {
+      "fuente": "H100-2.3/via-b/intermedio101/GeometriaFis101.lean",
+      "insumos": [
+        "108d69c4475d306563f4821a5cf9688c3b1181278a36545ec069e2d961c003e3"
+      ],
+      "objeto": "53f354fb5e287b3d3f10707071eef36ff079d7a2ab45c3af354c8a07adfc19a3"
+    },
+    "ModeloFisSemA102": {
+      "fuente": "H100-2.3/via-b/intermedioA102/ModeloFisSemA102.lean",
+      "insumos": [
+        "bef5f7356a252eb0c004f4726fc9d2e10a69c7438983ea715d019785a4233c11"
+      ],
+      "objeto": "8f2f6c4a74b221681036c1ea92281552917359f00f2d59959eeaba22971a0f86"
+    },
+    "Parcial115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Parcial115.lean",
+      "insumos": [
+        "924cbfa38e1e9f8ad91a66f2a72882fc27e23274f4fa3608a4f452aed6b8aa67"
+      ],
+      "objeto": "19d596dd754c594b3edcdff1ed6749de687b7a6e87ab99ea7542e9fa4e78b43e"
+    },
+    "Junta104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/Junta104.lean",
+      "insumos": [
+        "abe3fe362af8f14383c3fc62e03441aaf6f16406209a72a9209d107b3dff096e"
+      ],
+      "objeto": "b60b3bfb949da03e44b365b9c88704f087cb5bee1330da9a9261383334f4a0b1"
+    },
+    "ModeloFis101": {
+      "fuente": "H100-2.3/via-b/intermedio101/ModeloFis101.lean",
+      "insumos": [
+        "328660a2e875772775e9f7b8c03961203f65be796ee99381f6a2ae62fca0a7e7"
+      ],
+      "objeto": "12d93916469375b056d51efcafb867ac068b5b25d6394b127f6a60b923b179c8"
+    },
+    "Puerto102": {
+      "fuente": "H100-2.3/via-b/Puerto102.lean",
+      "insumos": [
+        "83bb7ce08e28e29a21c3d1890e3eee8b2b77efd1d0ccfe7fd29539ab704c35de"
+      ],
+      "objeto": "abd7e966937bbe262e4d6953b0104f3926b4f8bba0b716042b746e05b3d36fe7"
+    },
+    "Sonido104": {
+      "fuente": "H100-2.2/continuacion-119/prefijo/pistas/Sonido104.lean",
+      "insumos": [
+        "0c5035282c4b507312cb066f8e51d95442cffeeb1ffbb885f6b1e7130bc9eddb"
+      ],
+      "objeto": "d3885320248ce06e3f014a0602ee72ab850c005c52d1da663a1099622b9ae217"
+    },
+    "CompletoGlobal104": {
+      "fuente": "H100-2.2/continuacion-119/fisico/104/CompletoGlobal104.lean",
+      "insumos": [
+        "f9a648d75f297061c53586be1095a5a7dfdbcd59f679364f1d44a715220c79ed"
+      ],
+      "objeto": "3e3866c177190c770cdcbda7849206f76393b6f03b7fcd776c0c55f469c290b8"
+    },
+    "Emision23": {
+      "fuente": "H100-2.3/via-a/Emision23.lean",
+      "insumos": [
+        "ba6b8d045bcd59f2c1641bfef088c47299ee7e891309bc681ba36407f1086a72"
+      ],
+      "objeto": "aa71118d3825f50f7484045a270e785235a52f3c32f4cd300a49a938f9ed4459"
+    },
+    "GeometriaFis100": {
+      "fuente": "H100-2.3/via-b/GeometriaFis100.lean",
+      "insumos": [
+        "d21164db229ca4d68ec47f84e6c79b765b4a91b8276e78ce8e573faf654c2912"
+      ],
+      "objeto": "3685988a6954cef1d302ac50acee514d464de27bed63fd4c0dfb1e2311acd4ef"
+    },
+    "ExteriorB102": {
+      "fuente": "H100-2.3/calendario/ExteriorB102.lean",
+      "insumos": [
+        "28f3dfcc57e923798fdec65293ebdd76c83436cd372d6d48e98653df6a6e5cfc"
+      ],
+      "objeto": "04eb783b407a6ea57bda72ca201d68a194b019cae71f750d576cf38c3e6b77bc"
+    },
+    "Certificado104": {
+      "fuente": "H100-2.2/continuacion-119/pistas-direccion/Certificado104.lean",
+      "insumos": [
+        "ab9510ad38f525c8bb341af4cafe92db56be1a5b15d6ecd417cfdf84eea17f9d"
+      ],
+      "objeto": "4c99086fd81f4e724fd42e0ad03d6ad74e66ef4e6e9a04c588b5697c72221aa9"
+    },
+    "Sonido115": {
+      "fuente": "H100-2.2/continuacion-119/tablero/Sonido115.lean",
+      "insumos": [
+        "6547857dcdac89739f2e1f127d8a6cc294358e8a8f385f8ec79a4658b88bc92f"
+      ],
+      "objeto": "a376fe6bf17213d97375590801fc315ed5b5f816c0d7876f03b3c018217aedda"
+    },
+    "ModeloFis100": {
+      "fuente": "H100-2.3/via-b/ModeloFis100.lean",
+      "insumos": [
+        "d67f8251ad7b4d39191301897f3b8e211de9ac072008c253ad5c30b72a437d2f"
+      ],
+      "objeto": "e86c6297bce7e7444412a1cc4924caecc4cefd7939b76d78647a0f98986aa65c"
+    },
+    "Certificado103": {
+      "fuente": "H100-2.3/direccion/Certificado103.lean",
+      "insumos": [
+        "1174e64e22ce3688bc7bb780aeb0307da3d5dee8dcc4d629afd2f7037eaae8f7"
+      ],
+      "objeto": "f33d7b9126766758b31eb1e86f32f1fb18cacfc43ec9fcc90748a1d5066f74c9"
+    },
+    "Certificado115": {
+      "fuente": "H100-2.2/continuacion-119/fisico/115/Certificado115.lean",
+      "insumos": [
+        "3d96a9afb286f4f6040a40c21f6dde3a22c693f0dd00b6ef14674d0d19c87557"
+      ],
+      "objeto": "09f96e5c24595a0cf907d216cbbb56883bed2107eee5b73d3e3514f64db225a7"
+    },
+    "Certificado100": {
+      "fuente": "H100-2.3/direccion/Certificado100.lean",
+      "insumos": [
+        "6a58e9d4768eb9d1d0ea1c76f183ec0547f1411f63405b4cf3819c17c5531afa"
+      ],
+      "objeto": "c222b3eba657fd30a44babaefa5ec58c85b7aebdaa6c2a1fa1ba0ae0e7ecdce2"
+    },
+    "FisicoB102": {
+      "fuente": "H100-2.3/calendario/FisicoB102.lean",
+      "insumos": [
+        "c8ee8ec07d497202bf07c5a175b07828e7cc3c909e85d239522afa2d81dc9c4d",
+        "2ce2a3b7bf60a2fba14a267612d23bddf677ea2b36a86171eb04732187a6b080"
+      ],
+      "objeto": "0899e4793dc8802aa97cf4484c2bde3b574c04c32831ced6fa033eaa6f926f12"
+    },
+    "Casos100": {
+      "fuente": "H100-2.3/calendario/Casos100.lean",
+      "insumos": [
+        "fabf55d03c93891a965bf5073c0f729012fc7814d89103443df3eba9d880eb73"
+      ],
+      "objeto": "f3e378373e0894a4ebce3e1a6814662b9534dc8cfb5270288e65318eb2876a02"
+    },
+    "Certificado101": {
+      "fuente": "H100-2.3/via-b/intermedio101/Certificado101.lean",
+      "insumos": [
+        "0762fd4c6b152d130f1cc46ce8a6757ef0357afdf9b9c8f55746d65edc17c8a7"
+      ],
+      "objeto": "c3f6867b5a7461ded7b1f446c0bb1a78213030aa162a0578ff258db686b5acbe"
+    },
+    "TerminalB102": {
+      "fuente": "H100-2.3/calendario/TerminalB102.lean",
+      "insumos": [
+        "711f1a153e3be8c8d7da332e3b51ddabb1b00423ab1bfca2802a6e3481c9fd7c"
+      ],
+      "objeto": "78158cd677935a4b4230b6411f8a03550ec0fe739b174eafa895af29b9808501"
+    },
+    "CertificadoSemA102": {
+      "fuente": "H100-2.3/via-b/intermedioA102/CertificadoSemA102.lean",
+      "insumos": [
+        "1420c46cab8b99583d266e1b0ae5d00fcc0417e8e1b72b70b303f4995d965fca"
+      ],
+      "objeto": "fc71ff527d1dea5420693a1789048c9a88b12b1af628ac8b71c74f42c2c97d40"
+    }
+  },
+  "importa": {
+    "Bloques": [],
+    "Balance": [],
+    "Calendario": [],
+    "B4": [],
+    "ConstFis104": [],
+    "B2Pell": [
+      "B4"
+    ],
+    "B4DAG": [
+      "B4"
+    ],
+    "Contra100": [
+      "Bloques"
+    ],
+    "D21Tres": [],
+    "EXP01": [],
+    "Fuente": [],
+    "A2Bits": [
+      "EXP01"
+    ],
+    "B2Corte": [
+      "B2Pell",
+      "EXP01"
+    ],
+    "CarreraPrograma": [
+      "Fuente"
+    ],
+    "B2Nucleo": [
+      "B2Corte"
+    ],
+    "Componentes22": [
+      "Fuente"
+    ],
+    "B22Indices": [
+      "B2Nucleo"
+    ],
+    "B2Literal": [
+      "B2Nucleo"
+    ],
+    "B22Residuos": [
+      "B22Indices"
+    ],
+    "Enlace": [
+      "B4DAG",
+      "Bloques",
+      "Calendario",
+      "EXP01"
+    ],
+    "B22Puerto": [
+      "B22Residuos"
+    ],
+    "CocientesA22": [
+      "B22Residuos"
+    ],
+    "B22Guarda": [
+      "B22Puerto"
+    ],
+    "B22Literal32": [
+      "B22Puerto"
+    ],
+    "Guardas": [],
+    "H2BloqueBits": [],
+    "Hojas521": [],
+    "InterpreteMemoria": [],
+    "Interprete": [],
+    "Marco": [
+      "Bloques",
+      "Calendario"
+    ],
+    "ComposicionPasos": [
+      "Fuente",
+      "Interprete"
+    ],
+    "C22Geometria": [
+      "Marco"
+    ],
+    "Calendario22": [
+      "B4",
+      "Marco"
+    ],
+    "Calendario115": [
+      "C22Geometria"
+    ],
+    "B22Nuevo": [
+      "B22Guarda",
+      "Calendario22"
+    ],
+    "B22LiteralNuevo": [
+      "B22Literal32",
+      "B22Nuevo"
+    ],
+    "B22Ahorros": [
+      "B22LiteralNuevo"
+    ],
+    "B22Desempate": [
+      "B22Ahorros"
+    ],
+    "B22Quinto": [
+      "B22Desempate"
+    ],
+    "H2Fichas": [
+      "Interprete"
+    ],
+    "Eqs117": [
+      "B22Quinto"
+    ],
+    "Ajuste117": [
+      "Eqs117"
+    ],
+    "H2FilaBits": [
+      "H2BloqueBits",
+      "H2Fichas"
+    ],
+    "InterpretePilas": [
+      "Interprete",
+      "InterpreteMemoria"
+    ],
+    "C22Prefijo": [
+      "H2FilaBits"
+    ],
+    "H2Escaner": [
+      "H2FilaBits"
+    ],
+    "InterpreteSalida": [
+      "Interprete",
+      "InterpreteMemoria"
+    ],
+    "Circuito": [],
+    "H2Operacion": [
+      "H2Escaner"
+    ],
+    "CircuitoSufijo": [
+      "B4DAG",
+      "Circuito"
+    ],
+    "H2Algebra": [
+      "Circuito"
+    ],
+    "CircuitoBits": [
+      "CircuitoSufijo",
+      "EXP01"
+    ],
+    "InterpreteAcceso": [
+      "InterpretePilas",
+      "InterpreteSalida"
+    ],
+    "Corte": [
+      "CircuitoSufijo"
+    ],
+    "CircuitoSignos": [
+      "CircuitoBits"
+    ],
+    "H2Banco40": [
+      "H2Operacion"
+    ],
+    "H2Compara": [
+      "H2Algebra"
+    ],
+    "C22Banco": [
+      "H2Banco40"
+    ],
+    "CircuitoCalendario": [
+      "CircuitoSignos",
+      "Enlace"
+    ],
+    "MosaicoLiteral": [
+      "Circuito"
+    ],
+    "C22Recorte": [
+      "C22Banco",
+      "C22Prefijo"
+    ],
+    "Objetivo": [
+      "Circuito",
+      "Fuente"
+    ],
+    "Paridad116": [
+      "B22Quinto"
+    ],
+    "Mosaico162": [
+      "MosaicoLiteral"
+    ],
+    "MaquinaBanco": [
+      "Fuente",
+      "Interprete"
+    ],
+    "MaquinaMovimientos": [
+      "MaquinaBanco"
+    ],
+    "PrefijoHorner": [
+      "Bloques"
+    ],
+    "Pell117": [
+      "B22Puerto"
+    ],
+    "MaquinaRestauracion": [
+      "InterpreteAcceso",
+      "MaquinaBanco"
+    ],
+    "MaquinaTransporte": [
+      "MaquinaMovimientos"
+    ],
+    "MaquinaCabecera": [
+      "MaquinaTransporte"
+    ],
+    "Preludio104": [],
+    "PrefijoRef": [
+      "Circuito"
+    ],
+    "MaquinaCampos": [
+      "MaquinaTransporte"
+    ],
+    "MaquinaDestinos": [
+      "MaquinaTransporte"
+    ],
+    "Pasos104": [
+      "Preludio104"
+    ],
+    "ParidadA22": [
+      "MaquinaTransporte"
+    ],
+    "Rangos": [],
+    "REGDigitos": [
+      "Balance",
+      "Bloques",
+      "Guardas"
+    ],
+    "MaquinaInstruccion": [
+      "MaquinaCampos",
+      "MaquinaDestinos"
+    ],
+    "SinCorte": [
+      "Pell117"
+    ],
+    "A2Transporte": [
+      "REGDigitos"
+    ],
+    "A2Campos": [
+      "REGDigitos"
+    ],
+    "MaquinaLista": [
+      "MaquinaCabecera",
+      "MaquinaInstruccion"
+    ],
+    "Separacion": [
+      "A2Transporte"
+    ],
+    "CarreraPasadas": [
+      "MaquinaLista"
+    ],
+    "MaquinaDespacho": [
+      "MaquinaLista",
+      "MaquinaRestauracion"
+    ],
+    "MaquinaSimulacion": [
+      "CarreraPasadas",
+      "CarreraPrograma",
+      "ComposicionPasos",
+      "MaquinaDespacho"
+    ],
+    "C21Producto": [
+      "A2Bits",
+      "A2Campos",
+      "H2Banco40"
+    ],
+    "Teorias22": [],
+    "SufijoPositivo": [
+      "CircuitoSignos",
+      "Corte",
+      "Enlace"
+    ],
+    "C21Observacion": [
+      "C21Producto"
+    ],
+    "C21Seleccion": [
+      "C21Producto"
+    ],
+    "Proyeccion": [
+      "SufijoPositivo"
+    ],
+    "C21Bordes": [
+      "C21Observacion",
+      "C21Seleccion"
+    ],
+    "TestigosNaturales": [
+      "Circuito"
+    ],
+    "C21Mosaico": [
+      "C21Bordes"
+    ],
+    "C22Campos": [
+      "C21Bordes",
+      "C22Prefijo"
+    ],
+    "Coordenadas21": [
+      "C21Bordes"
+    ],
+    "C22Celdas": [
+      "C22Campos"
+    ],
+    "Transporte21": [
+      "Separacion"
+    ],
+    "Trayectoria": [
+      "Balance"
+    ],
+    "Aristas": [
+      "Interprete",
+      "Trayectoria"
+    ],
+    "BancosIniciales": [
+      "Aristas",
+      "MaquinaBanco"
+    ],
+    "A21Base": [
+      "BancosIniciales",
+      "H2Banco40"
+    ],
+    "A21Foco": [
+      "A21Base"
+    ],
+    "A21Paso": [
+      "A21Foco"
+    ],
+    "A21Historia": [
+      "A21Paso",
+      "MaquinaSimulacion"
+    ],
+    "A21Marcas": [
+      "A21Historia"
+    ],
+    "A21Techo": [
+      "A21Base",
+      "REGDigitos"
+    ],
+    "Anchos104": [
+      "A21Paso"
+    ],
+    "C22Foco": [
+      "A21Foco",
+      "C22Banco"
+    ],
+    "C22Paso": [
+      "A21Paso",
+      "C22Foco"
+    ],
+    "Lineas21": [
+      "A21Base",
+      "H2FilaBits"
+    ],
+    "C22Filas": [
+      "C22Banco",
+      "C22Prefijo",
+      "Lineas21"
+    ],
+    "Entrada21": [
+      "A21Marcas",
+      "A21Techo",
+      "Lineas21",
+      "Transporte21"
+    ],
+    "C22Techo": [
+      "A21Techo",
+      "Entrada21"
+    ],
+    "C22Historia": [
+      "A21Historia",
+      "C22Filas",
+      "C22Paso",
+      "C22Techo"
+    ],
+    "C22TechoLectura": [
+      "C22Techo",
+      "H2Operacion"
+    ],
+    "REGSublistas": [
+      "REGDigitos",
+      "Trayectoria"
+    ],
+    "AristasCamino": [
+      "Aristas",
+      "REGSublistas"
+    ],
+    "AristasBordes": [
+      "AristasCamino"
+    ],
+    "AristasMascaras": [
+      "AristasCamino"
+    ],
+    "PrefijoBase": [
+      "Aristas",
+      "PrefijoHorner",
+      "PrefijoRef",
+      "REGSublistas"
+    ],
+    "AristasLectura": [
+      "AristasBordes",
+      "PrefijoBase"
+    ],
+    "MontajeHojas": [
+      "Corte",
+      "Hojas521",
+      "PrefijoBase"
+    ],
+    "Campos104": [
+      "C22Campos",
+      "H2Fichas"
+    ],
+    "MontajePerfil": [
+      "AristasMascaras",
+      "MontajeHojas"
+    ],
+    "Celdas104": [
+      "Campos104"
+    ],
+    "Clasifica104": [
+      "Campos104",
+      "Preludio104"
+    ],
+    "DesdeRaster104": [
+      "Celdas104"
+    ],
+    "Cola103": [
+      "B2Corte"
+    ],
+    "ConstFis23": [],
+    "ContraEjemplo23": [
+      "Contra100",
+      "Fuente"
+    ],
+    "Ecuaciones102": [
+      "Eqs117"
+    ],
+    "Ecuaciones103": [
+      "Eqs117"
+    ],
+    "Filas104": [
+      "Clasifica104",
+      "H2Banco40"
+    ],
+    "CabPre104": [
+      "Filas104"
+    ],
+    "Hileras104": [
+      "Celdas104",
+      "Filas104"
+    ],
+    "Inicio104": [
+      "A21Techo",
+      "Celdas104",
+      "Filas104"
+    ],
+    "PrefijoLectura": [
+      "PrefijoBase",
+      "PrefijoHorner"
+    ],
+    "Coeficientes104": [
+      "Campos104"
+    ],
+    "PrefijoBandas": [
+      "PrefijoLectura",
+      "Rangos"
+    ],
+    "Campos23": [
+      "C22Campos",
+      "H2Fichas"
+    ],
+    "AristasExtremos": [
+      "AristasLectura",
+      "CircuitoCalendario",
+      "Corte",
+      "PrefijoBandas"
+    ],
+    "Celdas23": [
+      "Campos23"
+    ],
+    "DesdeRaster23": [
+      "Celdas23"
+    ],
+    "MontajeAritmetica": [
+      "MontajePerfil",
+      "PrefijoBandas",
+      "Proyeccion"
+    ],
+    "Recorrido104": [
+      "Hileras104"
+    ],
+    "Rectangulo104": [
+      "Celdas104",
+      "Filas104"
+    ],
+    "Historica104": [
+      "A21Historia",
+      "Rectangulo104"
+    ],
+    "Residuo23": [
+      "A21Techo",
+      "C21Seleccion"
+    ],
+    "SemPre104": [
+      "Anchos104",
+      "CabPre104"
+    ],
+    "PrefijoCrudo": [
+      "PrefijoLectura"
+    ],
+    "Operacion104": [
+      "SemPre104"
+    ],
+    "Prefijo": [
+      "PrefijoCrudo"
+    ],
+    "Historia104": [
+      "A21Historia",
+      "Operacion104",
+      "Pasos104",
+      "Recorrido104"
+    ],
+    "InicioAnchos104": [
+      "Inicio104",
+      "Operacion104"
+    ],
+    "PrefijoEnlace": [
+      "Prefijo",
+      "PrefijoLectura"
+    ],
+    "AristasDesdeJSON": [
+      "AristasExtremos",
+      "PrefijoEnlace"
+    ],
+    "Semilla23": [
+      "Celdas104"
+    ],
+    "Conservacion": [
+      "PrefijoEnlace"
+    ],
+    "Anexa23": [
+      "Semilla23"
+    ],
+    "MontajeCircuito": [
+      "MontajeAritmetica",
+      "PrefijoEnlace"
+    ],
+    "Coeficientes23": [
+      "Campos23"
+    ],
+    "Tablas23": [
+      "Celdas23",
+      "Semilla23"
+    ],
+    "Rechazo": [
+      "AristasDesdeJSON"
+    ],
+    "H2RegistroTabla": [
+      "AristasDesdeJSON"
+    ],
+    "Trama21": [
+      "A21Marcas",
+      "Lineas21"
+    ],
+    "Trayecto104": [
+      "Operacion104",
+      "Pasos104",
+      "Rectangulo104"
+    ],
+    "Rectangulo21": [
+      "Coordenadas21",
+      "Trama21"
+    ],
+    "H2Registros": [
+      "H2RegistroTabla"
+    ],
+    "Universal": [
+      "AristasDesdeJSON",
+      "BancosIniciales",
+      "MaquinaSimulacion",
+      "MontajeCircuito",
+      "Objetivo",
+      "TestigosNaturales"
+    ],
+    "D22Entrada": [
+      "Entrada21",
+      "Rectangulo21"
+    ],
+    "H2Carga": [
+      "H2Compara",
+      "Universal"
+    ],
+    "Poda": [
+      "Conservacion",
+      "Universal"
+    ],
+    "Especial": [
+      "Poda",
+      "Rechazo"
+    ],
+    "H2EspecialR": [
+      "Especial",
+      "H2Registros"
+    ],
+    "RectPos115": [
+      "D22Entrada"
+    ],
+    "VinculoCampos104": [
+      "Coeficientes104",
+      "ConstFis104"
+    ],
+    "VinculoCampos23": [
+      "Coeficientes23",
+      "ConstFis23"
+    ],
+    "H2Candidato": [
+      "H2Carga"
+    ],
+    "FlujoSHR": [
+      "H2Candidato",
+      "Poda"
+    ],
+    "Constantes21": [
+      "C21Producto",
+      "H2Fichas",
+      "Mosaico162"
+    ],
+    "H2Uni02R": [
+      "FlujoSHR",
+      "H2EspecialR"
+    ],
+    "Cierre": [
+      "A2Bits",
+      "A2Campos",
+      "B2Literal",
+      "H2Banco40",
+      "H2Uni02R",
+      "Marco",
+      "Mosaico162",
+      "Separacion"
+    ],
+    "Enunciado21": [
+      "Cierre"
+    ],
+    "E21Puertos": [
+      "Cierre"
+    ],
+    "E21Modelo": [
+      "E21Puertos"
+    ],
+    "E21Natural": [
+      "E21Puertos"
+    ],
+    "C21PuertosConstantes": [
+      "Constantes21",
+      "E21Modelo"
+    ],
+    "B21Geometria": [
+      "E21Modelo",
+      "Marco"
+    ],
+    "B21Bloques": [
+      "B21Geometria",
+      "REGDigitos"
+    ],
+    "E21Fisico": [
+      "E21Puertos"
+    ],
+    "ModeloC22": [
+      "B21Bloques",
+      "C21Mosaico",
+      "C22Geometria",
+      "Constantes21"
+    ],
+    "E21Pell": [
+      "E21Fisico",
+      "E21Natural"
+    ],
+    "DatosEscala": [
+      "ModeloC22"
+    ],
+    "Datos104": [
+      "ConstFis104",
+      "ModeloC22"
+    ],
+    "E21Normal": [
+      "E21Modelo",
+      "E21Pell"
+    ],
+    "Datos115": [
+      "DatosEscala"
+    ],
+    "Datos101": [
+      "ConstFis23",
+      "Datos104"
+    ],
+    "C21Fisico": [
+      "C21Mosaico",
+      "C21PuertosConstantes"
+    ],
+    "DatosSem23": [
+      "ConstFis23",
+      "Datos104"
+    ],
+    "BloquesSemA102": [
+      "Datos101"
+    ],
+    "Exterior22": [
+      "Calendario22",
+      "E21Pell"
+    ],
+    "B21Puente": [
+      "B21Bloques",
+      "C21Fisico"
+    ],
+    "Geometria104": [
+      "Datos104"
+    ],
+    "Seleccion104": [
+      "DesdeRaster104",
+      "ModeloC22"
+    ],
+    "Seleccion23": [
+      "DesdeRaster23",
+      "ModeloC22"
+    ],
+    "Permuta103": [
+      "Geometria104"
+    ],
+    "Puente23": [
+      "Geometria104"
+    ],
+    "Universal21": [
+      "B21Puente",
+      "E21Normal",
+      "Entrada21",
+      "Enunciado21",
+      "Rectangulo21"
+    ],
+    "Conversion101": [
+      "Datos101",
+      "DatosSem23",
+      "Puente23"
+    ],
+    "E22Fisico119": [
+      "B22Quinto",
+      "ModeloC22",
+      "Universal21"
+    ],
+    "E22Fisico120": [
+      "B22Ahorros",
+      "ModeloC22",
+      "Universal21"
+    ],
+    "E22Fisico133": [
+      "B22Quinto",
+      "Universal21"
+    ],
+    "C22Fisico": [
+      "C21Fisico",
+      "C22Celdas"
+    ],
+    "E22Modelo119": [
+      "E22Fisico119"
+    ],
+    "E22Fisico134": [
+      "B22Ahorros",
+      "Universal21"
+    ],
+    "E22Fisico138": [
+      "B22LiteralNuevo",
+      "Universal21"
+    ],
+    "Arma115": [
+      "C22Fisico",
+      "C22Techo",
+      "ModeloC22"
+    ],
+    "C22Enlace": [
+      "C22Fisico",
+      "C22Historia",
+      "C22TechoLectura"
+    ],
+    "D22Arma": [
+      "C22Fisico",
+      "C22Techo",
+      "ModeloC22"
+    ],
+    "D22Campo": [
+      "C22Fisico",
+      "ModeloC22"
+    ],
+    "E22Modelo120": [
+      "E22Fisico120"
+    ],
+    "E22Universal133": [
+      "E22Fisico133",
+      "Exterior22"
+    ],
+    "Arma104": [
+      "D22Campo",
+      "Geometria104"
+    ],
+    "E22Universal134": [
+      "E22Fisico134",
+      "Exterior22"
+    ],
+    "E22Universal138": [
+      "E22Fisico138",
+      "Exterior22"
+    ],
+    "Fisico100": [
+      "DatosSem23",
+      "Ecuaciones102",
+      "Universal21"
+    ],
+    "Fisico101": [
+      "Datos101",
+      "Ecuaciones103",
+      "Universal21"
+    ],
+    "Fisico103": [
+      "Ecuaciones103",
+      "Permuta103",
+      "Universal21"
+    ],
+    "Fisico104": [
+      "Datos104",
+      "Eqs117",
+      "Universal21"
+    ],
+    "C22Construye": [
+      "C22Fisico"
+    ],
+    "CosteSemilla102": [
+      "Fisico104"
+    ],
+    "Fisico115": [
+      "Datos115",
+      "Eqs117",
+      "Universal21"
+    ],
+    "Fisico116": [
+      "DatosEscala",
+      "Eqs117",
+      "Universal21"
+    ],
+    "D22Completo": [
+      "C22Construye",
+      "D22Arma",
+      "D22Campo",
+      "D22Entrada"
+    ],
+    "Frontera115": [
+      "C22Fisico"
+    ],
+    "LecturaC22": [
+      "C22Fisico",
+      "C22Techo",
+      "ModeloC22"
+    ],
+    "Modelo104": [
+      "Ajuste117",
+      "Fisico104",
+      "Paridad116"
+    ],
+    "Entrada104": [
+      "A2Transporte",
+      "LecturaC22"
+    ],
+    "Fisico117": [
+      "Eqs117",
+      "ModeloC22",
+      "Universal21"
+    ],
+    "FisicoSemA102": [
+      "BloquesSemA102",
+      "Eqs117",
+      "Universal21"
+    ],
+    "Lectura115": [
+      "Calendario115",
+      "Datos115",
+      "LecturaC22"
+    ],
+    "CargaPos104": [
+      "D22Entrada",
+      "Entrada104"
+    ],
+    "CargaDato23": [
+      "Campos23",
+      "DatosSem23",
+      "Entrada104",
+      "Residuo23"
+    ],
+    "Lectura104": [
+      "Entrada104",
+      "Geometria104"
+    ],
+    "Modelo115": [
+      "Ajuste117",
+      "Fisico115",
+      "Paridad116"
+    ],
+    "CompletaSem23": [
+      "CargaPos104",
+      "D22Campo",
+      "DatosSem23",
+      "Puente23",
+      "Residuo23",
+      "Seleccion23",
+      "Tablas23",
+      "VinculoCampos23"
+    ],
+    "LecturaCong23": [
+      "C21Fisico",
+      "Campos23",
+      "CargaDato23",
+      "DatosSem23",
+      "Entrada104",
+      "Geometria104",
+      "Tablas23",
+      "VinculoCampos23"
+    ],
+    "LecturaParticion23": [
+      "C21Fisico",
+      "Campos23",
+      "CargaDato23",
+      "DatosSem23",
+      "Entrada104",
+      "Geometria104",
+      "Tablas23"
+    ],
+    "Modelo116": [
+      "Ajuste117",
+      "Fisico116",
+      "Paridad116"
+    ],
+    "Modelo117": [
+      "Ajuste117",
+      "Fisico117"
+    ],
+    "LecturaSem23": [
+      "LecturaParticion23",
+      "VinculoCampos23"
+    ],
+    "Observacion115": [
+      "C22Fisico"
+    ],
+    "Optimiza160": [
+      "Universal21"
+    ],
+    "RasterModelo104": [
+      "C21Fisico",
+      "Celdas104",
+      "Lectura104",
+      "VinculoCampos104"
+    ],
+    "RastroTipo115": [
+      "Frontera115"
+    ],
+    "SonidoC22": [
+      "C22Historia",
+      "C22TechoLectura",
+      "LecturaC22"
+    ],
+    "Techo115": [
+      "A21Techo",
+      "C22Fisico"
+    ],
+    "Certificado22": [
+      "D22Completo",
+      "E22Modelo119",
+      "E22Modelo120",
+      "SonidoC22"
+    ],
+    "Optimiza159": [
+      "Optimiza160"
+    ],
+    "E22CorreccionC": [
+      "E22Modelo119",
+      "E22Modelo120",
+      "SonidoC22"
+    ],
+    "Certificado117": [
+      "Certificado22",
+      "Modelo117",
+      "Pell117"
+    ],
+    "Escala116": [
+      "Certificado22",
+      "DatosEscala"
+    ],
+    "E22UniversalC": [
+      "D22Completo",
+      "E22CorreccionC"
+    ],
+    "EscalaTestigo115": [
+      "Certificado22",
+      "DatosEscala"
+    ],
+    "Certificado116": [
+      "Certificado117",
+      "Escala116",
+      "Modelo116"
+    ],
+    "Exclusion115": [
+      "RastroTipo115",
+      "Techo115"
+    ],
+    "Rastro115": [
+      "Observacion115",
+      "RastroTipo115"
+    ],
+    "Grande115": [
+      "Datos115",
+      "Escala116"
+    ],
+    "HornerSemA102": [
+      "BloquesSemA102",
+      "Certificado117",
+      "Paridad116"
+    ],
+    "Parcial104": [
+      "Certificado117",
+      "Modelo104"
+    ],
+    "Puerto103": [
+      "Certificado117",
+      "Cola103",
+      "Ecuaciones103"
+    ],
+    "Completo115": [
+      "Arma115",
+      "C22Construye",
+      "D22Arma",
+      "D22Campo",
+      "D22Entrada",
+      "EscalaTestigo115",
+      "Grande115",
+      "RectPos115"
+    ],
+    "Enlace115": [
+      "Exclusion115",
+      "Grande115",
+      "Lectura115"
+    ],
+    "CompletaRaster104": [
+      "Arma104",
+      "CargaPos104",
+      "Parcial104",
+      "Seleccion104",
+      "VinculoCampos104"
+    ],
+    "GeometriaFis101": [
+      "Datos101",
+      "Puente23",
+      "Puerto103"
+    ],
+    "ModeloFisSemA102": [
+      "FisicoSemA102",
+      "HornerSemA102"
+    ],
+    "Parcial115": [
+      "Certificado117",
+      "Completo115",
+      "Modelo115"
+    ],
+    "Junta104": [
+      "CompletaRaster104",
+      "InicioAnchos104",
+      "Trayecto104"
+    ],
+    "ModeloFis101": [
+      "Fisico101",
+      "GeometriaFis101"
+    ],
+    "Puerto102": [
+      "Ecuaciones102",
+      "Paridad116",
+      "Puerto103"
+    ],
+    "Sonido104": [
+      "Historia104",
+      "InicioAnchos104",
+      "Parcial104",
+      "RasterModelo104"
+    ],
+    "CompletoGlobal104": [
+      "Historica104",
+      "Junta104"
+    ],
+    "Emision23": [
+      "Anexa23",
+      "Historia104",
+      "Historica104",
+      "Junta104"
+    ],
+    "GeometriaFis100": [
+      "DatosSem23",
+      "Puente23",
+      "Puerto102"
+    ],
+    "ExteriorB102": [
+      "Parcial104",
+      "Puente23",
+      "Puerto102"
+    ],
+    "Certificado104": [
+      "CompletoGlobal104",
+      "Parcial104",
+      "Sonido104"
+    ],
+    "Sonido115": [
+      "Enlace115",
+      "Rastro115"
+    ],
+    "ModeloFis100": [
+      "Fisico100",
+      "GeometriaFis100"
+    ],
+    "Certificado103": [
+      "Certificado104",
+      "Fisico103",
+      "Puerto103"
+    ],
+    "Certificado115": [
+      "Certificado117",
+      "Completo115",
+      "Modelo115",
+      "Sonido115"
+    ],
+    "Certificado100": [
+      "CompletaSem23",
+      "Emision23",
+      "LecturaSem23",
+      "ModeloFis100"
+    ],
+    "FisicoB102": [
+      "Ecuaciones102",
+      "ExteriorB102",
+      "Universal21"
+    ],
+    "Casos100": [
+      "Certificado100",
+      "ContraEjemplo23"
+    ],
+    "Certificado101": [
+      "Certificado100",
+      "Conversion101",
+      "ModeloFis101"
+    ],
+    "TerminalB102": [
+      "Certificado104",
+      "FisicoB102"
+    ],
+    "CertificadoSemA102": [
+      "Certificado100",
+      "Conversion101",
+      "ModeloFisSemA102"
+    ]
+  }
+}

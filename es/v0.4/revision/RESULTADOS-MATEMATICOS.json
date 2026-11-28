@@ -1,0 +1,14 @@
+{
+  "pasos_P4_P5": 132,
+  "construcciones_paridad_par": 66,
+  "anclas_congruencias": 32,
+  "control_negativo_b_impar": {
+    "a": 2,
+    "b": 1,
+    "B": 64,
+    "T": 262144,
+    "H": 262271,
+    "H_menos_T": 127
+  },
+  "alcance": "Ensayos finitos exactos; no son soluciones completas de MOSAICO ni una nueva prueba de kernel."
+}

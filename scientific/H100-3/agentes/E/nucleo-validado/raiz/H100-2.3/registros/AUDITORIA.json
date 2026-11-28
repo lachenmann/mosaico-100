@@ -1,0 +1,124 @@
+{
+  "archivos_historicos": 1123,
+  "archivos_base": 175,
+  "archivos_continuacion": 138,
+  "caso_positivo_y_espurio": {
+    "programa": 501196,
+    "salida_emitida": 1,
+    "salida_espuria": 4194305,
+    "dato": 251198934005,
+    "dato_espurio": 22047730142197,
+    "incremento": 21796531208192,
+    "bit_compartido": 23,
+    "ancho_transporte_de_ejemplo": 39,
+    "bits_del_radio": 169886,
+    "congruencias_mod_2_24": [
+      8388609,
+      8388608
+    ],
+    "indice_cabecera": 1,
+    "bits_margen_original": 141579,
+    "bits_margen_mutado": 141593
+  },
+  "circuitos": [
+    {
+      "archivo": "via-b/candidato-103.json",
+      "sha256": "641a2e2dcbcbd80321ed97a02224326cfa5a2479f179c2f5fee0d717fda19051",
+      "total": 103,
+      "recuento": {
+        "*": 57,
+        "-": 16,
+        "+": 30
+      },
+      "igualdades": 27,
+      "auxiliares": 44,
+      "libres": [
+        26,
+        30,
+        31,
+        40
+      ],
+      "constantes": 11,
+      "bits_max": 169885
+    },
+    {
+      "archivo": "via-a/semilla-102.json",
+      "sha256": "22762b68a522a0fcaecf4d6ce61980807d24144e0e083cb971b5bc77506f50ef",
+      "total": 102,
+      "recuento": {
+        "*": 57,
+        "-": 16,
+        "+": 29
+      },
+      "igualdades": 28,
+      "auxiliares": 44,
+      "libres": [
+        30,
+        31,
+        40
+      ],
+      "constantes": 11,
+      "bits_max": 170149
+    },
+    {
+      "archivo": "via-b/candidato-102.json",
+      "sha256": "2ce2a3b7bf60a2fba14a267612d23bddf677ea2b36a86171eb04732187a6b080",
+      "total": 102,
+      "recuento": {
+        "*": 57,
+        "-": 16,
+        "+": 29
+      },
+      "igualdades": 27,
+      "auxiliares": 44,
+      "libres": [
+        26,
+        30,
+        31,
+        40
+      ],
+      "constantes": 12,
+      "bits_max": 169885
+    },
+    {
+      "archivo": "via-b/combinado-101.json",
+      "sha256": "ad4bdf422076e03fe0ef513533ae9d78d69df45c0bddb68184b2bd7d9e337d8a",
+      "total": 101,
+      "recuento": {
+        "*": 56,
+        "-": 16,
+        "+": 29
+      },
+      "igualdades": 28,
+      "auxiliares": 45,
+      "libres": [
+        26,
+        30,
+        31,
+        40
+      ],
+      "constantes": 11,
+      "bits_max": 170149
+    },
+    {
+      "archivo": "via-b/combinado-100.json",
+      "sha256": "8e4e27ead6b83a68dcc44157f3b09cdaee86f3fed7d9692c9a046ee08ec84845",
+      "total": 100,
+      "recuento": {
+        "*": 56,
+        "-": 16,
+        "+": 28
+      },
+      "igualdades": 28,
+      "auxiliares": 45,
+      "libres": [
+        26,
+        30,
+        31,
+        40
+      ],
+      "constantes": 12,
+      "bits_max": 170149
+    }
+  ]
+}

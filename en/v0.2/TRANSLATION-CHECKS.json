@@ -1,0 +1,205 @@
+{
+  "status": "passed",
+  "date": "2026-11-28",
+  "scope": "Bilingual textual conservation checks. No Lean execution; no independent mathematical review.",
+  "normalization": "Math whitespace and the translations of otherwise/odd/even inside text commands. Inline expression order may follow English grammar. ROM labels and the variable name pila remain literal.",
+  "documents": [
+    {
+      "document": "main",
+      "source_sha256": "64d4e4bab2047f2d3eb3d7f965ee5914e2f72092eed188f720c5c65a6724dec5",
+      "english_sha256": "fb301abd26d51a94a7af447f96ee8bcce3d530a1f4d4a6b18c0648145ece4422",
+      "math_expressions": 634,
+      "display_formulas": 34,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true,
+        "E_rows_unchanged": true,
+        "P_rows_unchanged": true,
+        "A_rows_unchanged": true
+      }
+    },
+    {
+      "document": "S1",
+      "source_sha256": "69217ca5c2182d47f77b15a0587362c33319b7c6ba68ab1d0495c130a645dc5f",
+      "english_sha256": "209ddf15e3661c8008baaa5a30c7edc3a4f788c74b5b4e816353dac8735e106e",
+      "math_expressions": 373,
+      "display_formulas": 5,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true
+      }
+    },
+    {
+      "document": "S2",
+      "source_sha256": "9f64974246199f0dc1b81db50f1c3b4851041ccd2fb3129518533fd8f3fa0513",
+      "english_sha256": "a336379631a87afe077a4d9b7d1d8bfc3ed75cd9aa062395c26f2c861d018793",
+      "math_expressions": 370,
+      "display_formulas": 42,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true
+      }
+    },
+    {
+      "document": "S3",
+      "source_sha256": "8d331c41addf73e0bea7be3472384a78a752600d9d75dc148d2dd32cd6a6e21a",
+      "english_sha256": "394eb2f2d89fbd2a9e1d7302e4ae973c7716b0a20f473aab8030d782c2906356",
+      "math_expressions": 83,
+      "display_formulas": 1,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true
+      }
+    },
+    {
+      "document": "S4",
+      "source_sha256": "a39cb53158be474d04743a89e2e5ff5873dd035efad86b6423ef36ca6366cfd2",
+      "english_sha256": "2083536cd3d442c559214b8d23cb5e21b6b698ed04727545558c7caec4340871",
+      "math_expressions": 0,
+      "display_formulas": 0,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true,
+        "ROM_226_rows_unchanged": true
+      }
+    },
+    {
+      "document": "S5",
+      "source_sha256": "e1f10ba270403a8e5a1c5b22e0be80e96a3930e23e05674306a92f7d03ea8c57",
+      "english_sha256": "2d9e0576bcfa1583b3fd2a6b98e8ccbf81bb7264432c285b0d3e8c7fc386fa57",
+      "math_expressions": 13,
+      "display_formulas": 0,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true,
+        "command_block_unchanged": true
+      }
+    },
+    {
+      "document": "S6",
+      "source_sha256": "42a3f910c487663703e9722f5c7b6115472a4ac78d057a47f73c9b980409011b",
+      "english_sha256": "a5c6161e2346290989bf9f0f5a5139f139d4443be0fb5c21a82110baa9c865b4",
+      "math_expressions": 32,
+      "display_formulas": 0,
+      "checks": {
+        "math_expressions_same_multiset": true,
+        "display_formulas_same_order": true,
+        "original_code_spans_retained": true,
+        "hash_occurrences_retained": true,
+        "no_replacement_characters": true
+      }
+    }
+  ],
+  "math_expressions_total": 1505,
+  "math_expressions_supplements": 871,
+  "links": [
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "../../es/v0.4/DISPONIBILIDAD-DATOS-Y-CODIGO.md",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S2-PELL-Y-COEFICIENTES.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S3-PUENTE-EFECTIVO.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S4-ROM.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S5-COMPILADOR-DE-CINTA.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "../../es/v0.4/artefactos/fichas-102.json",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "../../es/v0.4/artefactos/MOSAICO-100-AM.json",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "target": "../../es/v0.4/artefactos/MOSAICO-100-AM-v1.json",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "S1-SIMULACION-Y-MOSAICOS.md",
+      "target": "S4-ROM.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "S2-PELL-Y-COEFICIENTES.md",
+      "target": "../MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "S3-PUENTE-EFECTIVO.md",
+      "target": "S5-COMPILADOR-DE-CINTA.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "S3-PUENTE-EFECTIVO.md",
+      "target": "../../../es/v0.4/certificados/Puente24.lean",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "S3-PUENTE-EFECTIVO.md",
+      "target": "../../../es/v0.4/certificados/Puente24.lean",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "S3-PUENTE-EFECTIVO.md",
+      "target": "../MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "kind": "english_link_verified"
+    },
+    {
+      "from": "S6-MAPA-DE-DEMOSTRACION.md",
+      "target": "../../../es/v0.4/material-tecnico/REGISTRO-COMPOSICION-V1.md",
+      "kind": "spanish_reference_dependency"
+    },
+    {
+      "from": "S6-MAPA-DE-DEMOSTRACION.md",
+      "target": "../../../es/v0.4/material-tecnico/REPRODUCIR-AM-V1.md",
+      "kind": "spanish_reference_dependency"
+    }
+  ]
+}

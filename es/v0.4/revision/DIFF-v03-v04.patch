@@ -1,0 +1,110 @@
+--- v0.3
++++ v0.4
+@@ -1,6 +1,6 @@
+ # Un verificador diofántico universal de cien operaciones aritméticas mediante mosaicos
+ 
+-Versión de trabajo 0.3 · 27 de noviembre de 2026
++Versión de trabajo 0.4 · 27 de noviembre de 2026
+ 
+ ## Resumen
+ 
+@@ -86,7 +86,7 @@
+ \exists w\in\mathbb N_{>0}^{145}\ M_{\mathrm{AM}}(e,p,w).
+ $$
+ 
+-Cien de sus igualdades son de la forma $a+b=c$ o $ab=c$, donde cada letra denota una hoja suministrada; las otras 28 comparan dos hojas. Comprobar la asignación requiere exactamente 44 sumas y 56 productos. No se necesita compartir resultados aritméticos calculados entre dos igualdades.
++Cien de sus igualdades son de la forma $a+b=c$ o $ab=c$, donde cada letra denota una hoja suministrada; las otras 28 comparan dos hojas. El verificador descrito utiliza exactamente 44 sumas y 56 productos para comprobar una asignación. No se necesita compartir resultados aritméticos calculados entre dos igualdades.
+ 
+ Las coordenadas declaradas no pretenden ser mínimas: cuatro de las 45 originales son libres y se pueden fijar en uno. Conservamos la parametrización del artefacto certificado para mantener su correspondencia literal.
+ 
+@@ -166,7 +166,7 @@
+ 
+ Multiplicar por $R$ desplaza un sitio y multiplicar por $W=R^w$ desplaza una fila. Los centros de las tres bandas del producto comprueban, respectivamente, el número de fichas seleccionadas, el enlace horizontal y el enlace vertical.
+ 
+-**Lema 4 — Lectura del producto.** Supónganse $R$ potencia de dos, $R>\Theta$, $W=R^w$, $J=R^N$, $1\le w\le N$, las dos series geométricas y la restricción de soporte del selector. Las condiciones
++**Lema 4 — Lectura del producto.** Supónganse $R$ potencia de dos, $R>\Theta$, $W=R^w$, $J=R^N$, $1\le w\le N$, las dos series geométricas, $A\ge0$ y un selector de la forma $X=\sum_{i<N}(\sum_{j\in S_i}D^j)R^i$ con $S_i\subseteq\{0,\ldots,q-1\}$. Las condiciones
+ 
+ $$\mathcal Y=K_tG+A,\qquad A\mathbin{\&}H_o=0$$
+ 
+@@ -187,7 +187,7 @@
+ 
+ ### 5.3. El enlace con la entrada
+ 
+-Esta lectura se aplica después de establecer en §7.1 las cotas exteriores, en particular $2c<W$, y la escala potencia de dos. Aquí se explica el mecanismo del residuo; no se usan esas cotas como premisas todavía no demostradas de la escala.
++Esta lectura se aplica después de establecer en §7.1 las cotas exteriores, en particular $2c<W$, y la escala potencia de dos. E02 da además $d<R$, y $R>\Theta$ implica $D\le R-1$. Estas cotas justifican leer la cifra inicial y usar la unicidad del resto. Aquí se explica el mecanismo del residuo; no se usan esas cotas como premisas todavía no demostradas de la escala.
+ 
+ Las ecuaciones exteriores incluyen
+ 
+@@ -249,7 +249,7 @@
+ 
+ La secuencia lógica evita una hipótesis circular de paridad. Antes de aplicar el lema se conocen $P>0$ y $L>J$ por las expresiones empaquetadas, y $J\ge W\ge R>\Theta$ por E01–E04; por tanto se satisfacen todas sus cotas. En la construcción de testigos, $R,W,J$ ya se eligen potencias de dos y hacen par a $P$, de modo que también se cumple la hipótesis adicional de la segunda dirección.
+ 
+-La paridad de $P$ no puede eliminarse del argumento constructivo de redondeo: si la cola tuviera signo positivo, el entero impar próximo podría quedar por debajo del cociente y violar el margen superior. El suplemento S2 muestra un ejemplo explícito y conserva la hipótesis necesaria.
++Con $P$ impar, el primer término omitido de la cola es positivo y domina los posteriores; los márgenes fuerzan en cambio un error no positivo. Por tanto el sistema carece de solución en el dominio del lema 5. El ejemplo de S2 ilustra ese signo, sin constituir una instancia del sistema completo.
+ 
+ La secuencia restante es la siguiente. Primero se obtiene $J$ potencia de dos. Como $R\mid W\mid J$, también $R,W$ lo son y $G_w$ es impar. Entonces $L$ es impar y $P$ es par. Restar uno a $L$ borra sólo un bit ausente en $P$, por lo que la disjunción de $L-1$ y $P$ equivale a la de $L$ y $P$.
+ 
+@@ -349,7 +349,7 @@
+ 
+ La relación `H11.Fuente.Emite` se define por el decodificador y la semántica operacional, sin referencia a MOSAICO. El terminal `H23.Terminal.certificado` combina la equivalencia con emisión, el orden del DAG y su coste. La importación literal del JSON comprueba dimensiones, operadores y referencias; el mismo grafo se utiliza para evaluar y contar.
+ 
+-La etapa original registra Lean 4.35.0. La certificación de AM utiliza Lean 4.36.0 y una biblioteca separada. Sus terminales incluyen:
++La etapa histórica original registra Lean 4.35.0. La réplica fría consolidada del núcleo original y de AM utiliza Lean 4.36.0. Los terminales de la distribución científica sellada H100-3 incluyen:
+ 
+ | Declaración | Alcance |
+ |---|---|
+@@ -359,15 +359,16 @@
+ | `H100AM.certificadoAM` | Emisión, 44 sumas, 56 productos y 128 igualdades. |
+ | `H100AM.indice_exacto` | Índice exacto del segundo punto de Pell. |
+ | `H100AMV1E.equivalencia` | Sistema AM↔materialización de su verificador. |
+-| `RevisorClaude.certificado_v1` | Emisión↔existencia positiva para AM-v1, constantes del JSON y recuento. |
++
++Separadamente, el suplemento externo `ComposicionV1Claude.lean`, aportado y compilado por Claude (Anthropic) durante la revisión, demuestra `RevisorClaude.certificado_v1`: emisión equivalente a existencia positiva para AM-v1, constantes del JSON y recuento. Se conserva literalmente su fuente y su espacio de nombres, con crédito explícito. Ese módulo no pertenece al sello científico H100-3 y no se presenta como un terminal original del proyecto. Su disponibilidad y reproducción se describen en §12.
+ 
+ Los terminales semánticos declaran únicamente `propext`, `Classical.choice` y `Quot.sound`. Los contadores y algunas comprobaciones elementales tienen dependencias menores. El control de los bytes usados por el elaborador y el de los tipos comprobados por el kernel son obligaciones complementarias.
+ 
+ La distribución H100-3 documenta 207 módulos del núcleo consolidado: 184 de base y 23 copias reducidas a declaraciones necesarias. Conserva una adaptación explícita de una táctica en `PrefijoHorner`. No se presenta esa consolidación como una recompilación fría de los 300 módulos históricos. Los diez módulos adicionales cuentan con recibos de compilación satisfactorios. La receta distribuida reconstruye los 207 y después los diez desde bibliotecas nuevas.
+ 
+-La revisión externa de Claude documenta una reproducción fría en Linux con Lean 4.36.0: 207 módulos del núcleo y diez adicionales, todos con salida cero. Sus controles verifican 17 terminales; un módulo nuevo, [ComposicionV1Claude.lean](certificados/ComposicionV1Claude.lean), enlaza AM-v1 con la emisión y las constantes de su JSON. Su [registro de compilación](revision/REGISTRO-COMPOSICION-V1.md) documenta salida cero y los tres axiomas estándar para ambos terminales nuevos. El [informe completo](revision/REVISION-CLAUDE-MOSAICO-100-v0.2.md) distingue prueba escrita, compilación y ensayos finitos. La preparación editorial de v0.3 cotejó los recibos, los hashes de las fuentes y los 207 logs; no volvió a ejecutar Lean. No se reclama una recompilación de toda la cadena histórica en Lean 4.35.
+-
+-En esa réplica, dos intentos fallaron por memoria; el tercero terminó con un trabajador y swap. Se observaron unos 15 GB de memoria de trabajo para Circuito y 7.606 s para el núcleo, cifras específicas de ese entorno. 198 de 207 objetos coincidieron byte a byte con los distribuidos en Windows y nueve difirieron, pese a compilar satisfactoriamente las mismas fuentes. La [receta del suplemento](revision/REPRODUCIR-AM-V1.md) precisa versiones, memoria y separación de artefactos.
++La reproducción externa documentada en los materiales técnicos se realizó en Linux con Lean 4.36.0: 207 módulos del núcleo y diez adicionales, todos con salida cero. Un control independiente examina 17 terminales. El suplemento externo AM-v1 documenta también salida cero y los tres axiomas estándar para sus dos terminales. La preparación editorial cotejó recibos, hashes de fuentes y los 207 logs; no volvió a ejecutar Lean. No se reclama una recompilación de toda la cadena histórica en Lean 4.35. Véase §12 para acceder a los datos, fuentes y registros técnicos, separados de los informes editoriales.
++
++En esa réplica, dos intentos fallaron por memoria; el tercero terminó con un trabajador y swap. Se observaron unos 15 GB de memoria de trabajo para Circuito y 7.606 s para el núcleo, cifras específicas de ese entorno. 198 de 207 objetos coincidieron byte a byte con los distribuidos en Windows y nueve difirieron, pese a compilar satisfactoriamente las mismas fuentes. La documentación técnica disponible en §12 precisa versiones, memoria y separación de artefactos.
+ 
+ Tres huellas fijan los objetos matemáticos principales:
+ 
+@@ -389,11 +390,19 @@
+ 
+ Las construcciones comparten codificación posicional, máscaras, relaciones de Pell y lectura de coeficientes. La realización aquí especificada usa un mosaico de ejecución, un producto de tres bandas y un sistema que comparte la escala con la lectura de una paridad binomial. Estas diferencias describen el objeto concreto; no prueban prioridad histórica de cada técnica o de su composición. La fase de construcción se mantuvo documentalmente separada de la consulta posterior a Jones. Ese registro de proceso no prueba ausencia de conocimiento previo ni novedad bibliográfica.
+ 
+-La cota establecida en el modelo fijado es
+-
+-$$m_{\min}\le100.$$
+-
+-No se demuestra $m_{\min}=100$. La principal contribución presentada es la realización explícita y verificable del presupuesto, con parámetros y semántica fijados, datos literales, demostración en ambas direcciones y normalización positiva certificada. La prioridad específica de esa realización y de su certificación requiere una evaluación bibliográfica adicional.
++Definamos $m_{\mathrm{DAG}}$ como el mínimo número de puertas aritméticas entre los verificadores de §2.2 que representan exactamente la relación $\operatorname{Emite}$ de la numeración de §2.1, para todos los parámetros positivos. Se permiten sumas, restas y productos, reutilización y cualquier número finito de testigos positivos y comparaciones. Las constantes enteras fijas de cualquier tamaño son hojas gratuitas; comparaciones y dominio no se cobran.
++
++Definamos $m_{\mathrm{AM}}$ del mismo modo, restringiendo la presentación a relaciones independientes $a+b=c$ o $ab=c$ sobre hojas suministradas, más comparaciones de hojas, con testigos positivos y sin reutilizar resultados calculados entre ecuaciones. Se cuenta una operación por relación aritmética; el número de testigos no se fija en la minimización. Los dos conjuntos son no vacíos por los teoremas 1 y 2, y sus costes son naturales. Por tanto sus mínimos existen y
++
++$$m_{\mathrm{DAG}}\le100,\qquad m_{\mathrm{AM}}\le100.$$
++
++No se determina el mínimo exacto en ninguna de las dos clases. La principal contribución presentada es la realización explícita y verificable del presupuesto, con parámetros y semántica fijados, datos literales, demostración en ambas direcciones y normalización positiva certificada. La prioridad específica de esa realización y de su certificación requiere una evaluación bibliográfica adicional.
++
++## 12. Disponibilidad de datos y código
++
++El objeto científico base es H100-3-REPRODUCIBLE.zip, SHA-256 `3932b8180cb010d785868a067a2a15be0b4bb7d504f20e11d3ab09c7e056ccba`. Contiene las dependencias completas, los JSON, los scripts originales y la receta de compilación. El paquete editorial v0.4 conserva copias de lectura y no lo sustituye. Los datos exactos y sus huellas se enumeran en [DISPONIBILIDAD-DATOS-Y-CODIGO.md](DISPONIBILIDAD-DATOS-Y-CODIGO.md).
++
++El suplemento externo AM-v1 se distribuye con su fuente literal, procedencia, recibo de compilación y procedimiento de reproducción. Se distingue del sello H100-3. Los informes de revisión y respuestas editoriales son documentación de gestión; no se usan como sustitutos de las fuentes y registros técnicos del suplemento.
+ 
+ ## Referencias
+ 
+@@ -571,7 +580,7 @@
+ 
+ SHA-256 de la tabla de 104: `e9097aac3c3b836261921118b437bcf9c32f1c83913be1e21b75b46ffc515a4a`. SHA-256 de la tabla final: `f7dd879d7a3d5f589ddd39e5090afffd3747c7aeeb45dc60d065fd10ffb5809c`.
+ 
+-Desde la raíz del paquete, `python -X utf8 -B H100-2.4/auditores/B/auditar.py` reconstruye la tabla y las constantes, comprueba los 56 lados del sistema y ejecuta los controles de alteraciones.
++Desde la raíz de la extracción científica completa H100-3, `python -X utf8 -B H100-2.4/auditores/B/auditar.py` reconstruye la tabla y las constantes, comprueba los 56 lados del sistema y ejecuta los controles de alteraciones.
+ 
+ 
+ ## Apéndice C. Las cien operaciones del circuito original

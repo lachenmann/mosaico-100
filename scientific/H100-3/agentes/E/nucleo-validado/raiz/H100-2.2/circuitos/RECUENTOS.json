@@ -1,0 +1,897 @@
+[
+  {
+    "archivo": "agentes/A/base/mosaico-pell-159.json",
+    "sha256": "9fb738f99b26234eef25839bbe38465641982d843933e7265e1e70f8ba069b61",
+    "puertas": 159,
+    "operaciones": {
+      "*": 83,
+      "-": 31,
+      "+": 45
+    },
+    "igualdades": 41,
+    "testigos": 60,
+    "testigos_libres": [],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": false
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "agentes/A/mosaico-149.json",
+    "sha256": "4d02ecc021bfefca9c08322ac94351283c043484158e28a9d8e9ba1baf62f24f",
+    "puertas": 149,
+    "operaciones": {
+      "*": 82,
+      "-": 27,
+      "+": 40
+    },
+    "igualdades": 39,
+    "testigos": 60,
+    "testigos_libres": [
+      34,
+      47,
+      50,
+      57
+    ],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "agentes/B/mosaico-compartido.json",
+    "sha256": "e0debc28b0f65b167739163b330e13b82ce4a00db3b36a81f724dd73a3dccd0c",
+    "puertas": 145,
+    "operaciones": {
+      "*": 78,
+      "-": 27,
+      "+": 40
+    },
+    "igualdades": 36,
+    "testigos": 51,
+    "testigos_libres": [],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": false
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "agentes/C/candidato-C.json",
+    "sha256": "cc5d20db2a8e52a102ebbff4a85dd9cdf54cd7cca40624619bd171e64c948712",
+    "puertas": 145,
+    "operaciones": {
+      "*": 73,
+      "-": 26,
+      "+": 46
+    },
+    "igualdades": 39,
+    "testigos": 59,
+    "testigos_libres": [],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 1,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "agentes/A/integracion/integrado-138.json",
+    "sha256": "71a3d5ba0c1b82293c9bb92decebe72b25bbbda75fc933251c48bc0ef7d7a5cb",
+    "puertas": 138,
+    "operaciones": {
+      "*": 76,
+      "-": 24,
+      "+": 38
+    },
+    "igualdades": 34,
+    "testigos": 48,
+    "testigos_libres": [],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": false
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": false
+      }
+    ]
+  },
+  {
+    "archivo": "agentes/A/integracion/integrado-124.json",
+    "sha256": "2ed9b45c79344413e1623269d92584344b572b7f8382a50e326437b517ba5273",
+    "puertas": 124,
+    "operaciones": {
+      "*": 66,
+      "-": 19,
+      "+": 39
+    },
+    "igualdades": 32,
+    "testigos": 47,
+    "testigos_libres": [],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 1,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 3,
+        "cifras": 1,
+        "usada": false
+      }
+    ]
+  },
+  {
+    "archivo": "circuitos/mosaico-119.json",
+    "sha256": "05107d89a309dd7772709c665005b950abbf20f37b69ba1b32f943f5b54d0290",
+    "puertas": 119,
+    "operaciones": {
+      "*": 64,
+      "-": 18,
+      "+": 37
+    },
+    "igualdades": 31,
+    "testigos": 47,
+    "testigos_libres": [
+      43
+    ],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 1,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "circuitos/mosaico-120.json",
+    "sha256": "c4ab466642d56e7f7a68d2287c4b79e8b0f2eb764888d471e9696a5e6d68e07b",
+    "puertas": 120,
+    "operaciones": {
+      "*": 65,
+      "-": 18,
+      "+": 37
+    },
+    "igualdades": 31,
+    "testigos": 47,
+    "testigos_libres": [
+      43
+    ],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 1,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "circuitos/mosaico-133.json",
+    "sha256": "6719ab163047eaba5df4acf121939bbd850ff242239af5cbed3c8a0f975eca2a",
+    "puertas": 133,
+    "operaciones": {
+      "*": 74,
+      "-": 23,
+      "+": 36
+    },
+    "igualdades": 33,
+    "testigos": 48,
+    "testigos_libres": [
+      44
+    ],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": false
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  },
+  {
+    "archivo": "circuitos/mosaico-134.json",
+    "sha256": "908d9f272d7a92f8aa83f1a417a6ff351035324a5995013c459ca4f2375e3e7c",
+    "puertas": 134,
+    "operaciones": {
+      "*": 75,
+      "-": 23,
+      "+": 36
+    },
+    "igualdades": 33,
+    "testigos": 48,
+    "testigos_libres": [
+      44
+    ],
+    "constantes": [
+      {
+        "indice": 0,
+        "bits": 1,
+        "cifras": 1,
+        "usada": false
+      },
+      {
+        "indice": 1,
+        "bits": 1,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 2,
+        "bits": 2,
+        "cifras": 1,
+        "usada": true
+      },
+      {
+        "indice": 3,
+        "bits": 153517,
+        "cifras": 46213,
+        "usada": true
+      },
+      {
+        "indice": 4,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 5,
+        "bits": 25565,
+        "cifras": 7696,
+        "usada": true
+      },
+      {
+        "indice": 6,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 7,
+        "bits": 75945,
+        "cifras": 22862,
+        "usada": true
+      },
+      {
+        "indice": 8,
+        "bits": 127912,
+        "cifras": 38506,
+        "usada": true
+      },
+      {
+        "indice": 9,
+        "bits": 127909,
+        "cifras": 38505,
+        "usada": true
+      },
+      {
+        "indice": 10,
+        "bits": 127930,
+        "cifras": 38511,
+        "usada": true
+      },
+      {
+        "indice": 11,
+        "bits": 127917,
+        "cifras": 38507,
+        "usada": true
+      },
+      {
+        "indice": 12,
+        "bits": 3,
+        "cifras": 1,
+        "usada": true
+      }
+    ]
+  }
+]
