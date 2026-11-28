@@ -1,0 +1,25 @@
+% !TeX program = xelatex
+% Compile from this directory with XeLaTeX (two passes).
+\documentclass[11pt,a4paper]{article}
+\input{../shared/preamble.tex}
+\hypersetup{pdftitle={Un verificador diofántico universal de cien operaciones aritméticas mediante mosaicos},pdfauthor={A. Peña},pdflang={es}}
+\title{Un verificador diofántico universal de cien operaciones aritméticas mediante mosaicos}
+\author{A.\ Peña\\\small Investigador independiente}
+\date{Borrador LaTeX -- 28 de noviembre de 2026\\\small Español de referencia v0.4}
+\renewcommand{\abstractname}{Resumen}
+\begin{document}
+\maketitle
+\phantomsection\label{main-start}
+\begin{abstract}
+\input{abstract.tex}
+\end{abstract}
+\input{body.tex}
+\clearpage
+% Mathematical supplements S1--S6 follow.
+\input{supplements/S1.tex}
+\input{supplements/S2.tex}
+\input{supplements/S3.tex}
+\input{supplements/S4.tex}
+\input{supplements/S5.tex}
+\input{supplements/S6.tex}
+\end{document}

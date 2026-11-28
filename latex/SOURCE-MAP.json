@@ -1,0 +1,141 @@
+{
+  "generated_sha256": {
+    "es/abstract.tex": "79656c0503f5f7b7777e2c99fa91b4e381a402959d8c91b184a07c55102992e5",
+    "es/body.tex": "80c26fe3b5a8a53087b42374eeed87872ad13062b2295c1308bfb787578f6b4b",
+    "es/supplements/S1.tex": "7525f0282717ff13e6f651f50ff23ad75b9fbaf5d304ccb82fc2a5b47bf7e575",
+    "es/supplements/S2.tex": "966de5e848f033532b15c10b8e5c0edbcb5233e13f891727f59369655f40c93c",
+    "es/supplements/S3.tex": "491ee14deab22d734a488e2a947c06e478bb88c5b395adf33b50af03bd2adcd9",
+    "es/supplements/S4.tex": "7856be2a700f9e631c6a6c00f99397ef4bbcd4c6ee98fa2d8fe293f2cd5fdda5",
+    "es/supplements/S5.tex": "1852ebf6ecde508a5a1f602fd256f513dddf9d2c426cf564c9a30e7a1f5054ad",
+    "es/supplements/S6.tex": "f1de3538fb385182edd9e0f50238d053aefd0aa83a8923a4efda6635cf7ea774",
+    "es/main.tex": "0e57df6f318b4528f2f7fa150bd4109c504ecb4dda237211f525378bb9e702ea",
+    "en/abstract.tex": "0dd8913e8f8ac8f531923628f676f549e5491c3990f1021f9af51e06f7b4c78e",
+    "en/body.tex": "02ea040164a4b2bcbbde1f7346e295f9dbc284c641b0358b5013ded77b918ac2",
+    "en/supplements/S1.tex": "e0b2934bb63ba0fabf30c1370285e015b3f3cea6efb9b13996a7553fa2fdded0",
+    "en/supplements/S2.tex": "8fa504d7f1b0247ff52b1245e4b1a8fa97ca1ffaeb7e3619b8c1c6d8b4a1a4a9",
+    "en/supplements/S3.tex": "26144699f64a4f67a3a0e5e10ab09a73d201e14059c4c9e8a435385e1eff48ed",
+    "en/supplements/S4.tex": "1499b39d964dee3c22e408670b4794a7c4e03063ebe382cbce5ed5a19fbd6184",
+    "en/supplements/S5.tex": "33a6ecafc62135607b95d99ec483b6fcd3ba7f614d30f7ed2f8ea0ba29ec7483",
+    "en/supplements/S6.tex": "9a4af696d63ef90793e1388a4eb9ceab1c5cdfa5f535d66c7855edd9ef8215fc",
+    "en/main.tex": "b015d263c26219c9c4e2651c878d018f93d66c0057b66218b0c332432c812c84"
+  },
+  "layout_sha256": "1bfe9f76f713d7d28fe1f40c49f30d0e9771174fea9362eaebcea9b59037e900",
+  "preamble_sha256": "d206721eda3378c00891a40d4a4ad60d2abaa8e9e20bb8aca478f0be03126f91",
+  "date": "2026-11-28",
+  "pandoc": "pandoc 3.1.11.1",
+  "scope": "Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.",
+  "sources": [
+    {
+      "source": "es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md",
+      "source_sha256": "ea86d934c8e974d5c48b7ea17bf58c126e28536606f1a7948f33e2437a0b6c0a",
+      "output": "es/abstract.tex",
+      "math_expressions": 3,
+      "math_sha256": "4a3ec73fd86af92b13ddedda52a68be9acf9b0c70703b24d711921d8e626080c"
+    },
+    {
+      "source": "es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md",
+      "source_sha256": "ea86d934c8e974d5c48b7ea17bf58c126e28536606f1a7948f33e2437a0b6c0a",
+      "output": "es/body.tex",
+      "math_expressions": 631,
+      "math_sha256": "3054506ee89b18d8d763f7f4c5ac583c32e3889da9d7bec6200cac0fd69fe22a"
+    },
+    {
+      "source": "es/v0.4/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "source_sha256": "69217ca5c2182d47f77b15a0587362c33319b7c6ba68ab1d0495c130a645dc5f",
+      "output": "es/supplements/S1.tex",
+      "math_expressions": 373,
+      "math_sha256": "47f675d9ab9760b32e5c558374fd5393bc4f76a17f22ad7302e71cd4e8c730bc"
+    },
+    {
+      "source": "es/v0.4/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "source_sha256": "9f64974246199f0dc1b81db50f1c3b4851041ccd2fb3129518533fd8f3fa0513",
+      "output": "es/supplements/S2.tex",
+      "math_expressions": 370,
+      "math_sha256": "eda2f5f352ef924ef7d8dbd87a4f284033268e9f6a7712f7e0a9fbf1b0d268ba"
+    },
+    {
+      "source": "es/v0.4/apendices/S3-PUENTE-EFECTIVO.md",
+      "source_sha256": "8d331c41addf73e0bea7be3472384a78a752600d9d75dc148d2dd32cd6a6e21a",
+      "output": "es/supplements/S3.tex",
+      "math_expressions": 83,
+      "math_sha256": "926f7a40f64c0e6b88cce79dd21ed87df47bd6a0ecbed6012cae8023b17c168f"
+    },
+    {
+      "source": "es/v0.4/apendices/S4-ROM.md",
+      "source_sha256": "a39cb53158be474d04743a89e2e5ff5873dd035efad86b6423ef36ca6366cfd2",
+      "output": "es/supplements/S4.tex",
+      "math_expressions": 0,
+      "math_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "es/v0.4/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "source_sha256": "e1f10ba270403a8e5a1c5b22e0be80e96a3930e23e05674306a92f7d03ea8c57",
+      "output": "es/supplements/S5.tex",
+      "math_expressions": 13,
+      "math_sha256": "3ddcb84954c836ec6bb76850e3fb1fd738d3a453da6f80b125d0b304aaba0ef7"
+    },
+    {
+      "source": "es/v0.4/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "source_sha256": "42a3f910c487663703e9722f5c7b6115472a4ac78d057a47f73c9b980409011b",
+      "output": "es/supplements/S6.tex",
+      "math_expressions": 32,
+      "math_sha256": "caf4dc6f82877855ecd56b79df9e657b737345fe0400ae0b5d45add416a5425e"
+    },
+    {
+      "source": "en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "source_sha256": "fb301abd26d51a94a7af447f96ee8bcce3d530a1f4d4a6b18c0648145ece4422",
+      "output": "en/abstract.tex",
+      "math_expressions": 3,
+      "math_sha256": "4a3ec73fd86af92b13ddedda52a68be9acf9b0c70703b24d711921d8e626080c"
+    },
+    {
+      "source": "en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "source_sha256": "fb301abd26d51a94a7af447f96ee8bcce3d530a1f4d4a6b18c0648145ece4422",
+      "output": "en/body.tex",
+      "math_expressions": 631,
+      "math_sha256": "72e9fcc70bf246c54d57ae7f3a5fe663babe02fe4ea0479336829bc94e790b46"
+    },
+    {
+      "source": "en/v0.2/apendices/S1-SIMULACION-Y-MOSAICOS.md",
+      "source_sha256": "209ddf15e3661c8008baaa5a30c7edc3a4f788c74b5b4e816353dac8735e106e",
+      "output": "en/supplements/S1.tex",
+      "math_expressions": 373,
+      "math_sha256": "eead38f42140faf34c52d3a096bba148429500e7ec065424b0293de72edfa910"
+    },
+    {
+      "source": "en/v0.2/apendices/S2-PELL-Y-COEFICIENTES.md",
+      "source_sha256": "a336379631a87afe077a4d9b7d1d8bfc3ed75cd9aa062395c26f2c861d018793",
+      "output": "en/supplements/S2.tex",
+      "math_expressions": 370,
+      "math_sha256": "bb335fb2e9fde720d1644e02f148821e7ceeae31aca01323e5918cf8facc0c31"
+    },
+    {
+      "source": "en/v0.2/apendices/S3-PUENTE-EFECTIVO.md",
+      "source_sha256": "394eb2f2d89fbd2a9e1d7302e4ae973c7716b0a20f473aab8030d782c2906356",
+      "output": "en/supplements/S3.tex",
+      "math_expressions": 83,
+      "math_sha256": "04d93655617786e3e7f0a0804f3edb90940d3f43dc8e7468347a4e351902ecb0"
+    },
+    {
+      "source": "en/v0.2/apendices/S4-ROM.md",
+      "source_sha256": "2083536cd3d442c559214b8d23cb5e21b6b698ed04727545558c7caec4340871",
+      "output": "en/supplements/S4.tex",
+      "math_expressions": 0,
+      "math_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "source": "en/v0.2/apendices/S5-COMPILADOR-DE-CINTA.md",
+      "source_sha256": "2d9e0576bcfa1583b3fd2a6b98e8ccbf81bb7264432c285b0d3e8c7fc386fa57",
+      "output": "en/supplements/S5.tex",
+      "math_expressions": 13,
+      "math_sha256": "3ddcb84954c836ec6bb76850e3fb1fd738d3a453da6f80b125d0b304aaba0ef7"
+    },
+    {
+      "source": "en/v0.2/apendices/S6-MAPA-DE-DEMOSTRACION.md",
+      "source_sha256": "a5c6161e2346290989bf9f0f5a5139f139d4443be0fb5c21a82110baa9c865b4",
+      "output": "en/supplements/S6.tex",
+      "math_expressions": 32,
+      "math_sha256": "caf4dc6f82877855ecd56b79df9e657b737345fe0400ae0b5d45add416a5425e"
+    }
+  ]
+}

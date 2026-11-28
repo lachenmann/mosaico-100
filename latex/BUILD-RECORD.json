@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-28",
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "source_baseline_commit": "62905e484f5d426767546601107607da051ffe60",
+  "scope": "Typesetting compilation only. No Lean execution or new mathematical certification. PDF bytes include compilation metadata and need not match across rebuilds.",
+  "documents": [
+    {
+      "language": "es",
+      "pdf": "build/latex/es/mosaico-100-es.pdf",
+      "pages": 56,
+      "sha256": "4d84573aaf64a0e411afaf7b2fda810632bbf117f785461b64e3b53b1c30f26d",
+      "passes": 2,
+      "exit_code": 0,
+      "diagnostics": {
+        "overfull_boxes": 0,
+        "missing_glyphs": 0,
+        "undefined_references": 0,
+        "duplicate_labels": 0
+      },
+      "visual_review": "Title, mathematics, witness table, landscape constants/gates and proof-map pages inspected."
+    },
+    {
+      "language": "en",
+      "pdf": "build/latex/en/mosaico-100-en.pdf",
+      "pages": 54,
+      "sha256": "7173091d0a0bdb77cadbf15814c1db79b2c5f3a894536104a5a07a0b0995045f",
+      "passes": 2,
+      "exit_code": 0,
+      "diagnostics": {
+        "overfull_boxes": 0,
+        "missing_glyphs": 0,
+        "undefined_references": 0,
+        "duplicate_labels": 0
+      },
+      "visual_review": "Title, mathematics, witness table, landscape constants/gates and proof-map pages inspected."
+    }
+  ]
+}

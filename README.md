@@ -24,6 +24,14 @@ Para e,p positivos, el programa de código e emite p si y sólo si existe una as
 
 El español y el inglés importados mantienen sus bytes y manifiestos. Los JSON, las fuentes del núcleo y el suplemento externo AM-v1 conservan su procedencia. El repositorio incluye una selección suficiente de fuentes e insumos para la receta fría del núcleo de 207 módulos, los diez adicionales y el suplemento, sin objetos .olean precompilados. Esa selección no es el ZIP científico completo de 2.175 archivos ni una reproducción de toda la cadena histórica de 300 módulos.
 
+## Borradores LaTeX
+
+[Fuentes y receta de compilación](latex/README.md): español e inglés, con referencias, apéndices y suplementos. Compilación con XeLaTeX:
+
+```powershell
+python -X utf8 -B tools/compilar_latex.py
+```
+
 ## Comprobación local
 
 Python 3.11 o posterior:
