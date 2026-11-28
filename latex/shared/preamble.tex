@@ -3,7 +3,7 @@
 \usepackage{fontspec}
 \setmainfont{Latin Modern Roman}
 \setsansfont{Latin Modern Sans}
-\setmonofont{DejaVu Sans Mono}[Scale=0.82]
+\IfFontExistsTF{DejaVu Sans Mono}{\setmonofont{DejaVu Sans Mono}[Scale=0.82]}{\setmonofont{Latin Modern Mono}[Scale=0.85]}
 \usepackage{amsmath,amssymb,mathtools}
 \usepackage{graphicx,longtable,booktabs,array,calc}
 \usepackage{pdflscape}

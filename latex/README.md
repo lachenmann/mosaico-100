@@ -22,7 +22,7 @@ Produce build/latex/es/mosaico-100-es.pdf y build/latex/en/mosaico-100-en.pdf, c
 
 Alternativamente, abra latex/es/main.tex o latex/en/main.tex en TeXstudio y seleccione XeLaTeX. El comentario inicial indica ese motor. Compile desde la carpeta del archivo principal, dos veces. Los archivos auxiliares y PDF locales no se incorporan a Git.
 
-El estilo usa los paquetes fontspec, amsmath, amssymb, mathtools, graphicx, longtable, booktabs, array, calc, pdflscape, etoolbox, fvextra, xcolor, xurl, hyperref, bookmark y newunicodechar. Fuentes: Latin Modern y DejaVu Sans Mono. No se necesita BibTeX: se preserva la bibliografía numerada del manuscrito. Los borradores no están adaptados todavía a una plantilla editorial específica.
+El estilo usa los paquetes fontspec, amsmath, amssymb, mathtools, graphicx, longtable, booktabs, array, calc, pdflscape, etoolbox, fvextra, xcolor, xurl, hyperref, bookmark y newunicodechar. Fuentes: Latin Modern; para código se usa DejaVu Sans Mono si está instalada y, en otro caso, Latin Modern Mono. No se necesita BibTeX: se preserva la bibliografía numerada del manuscrito. Los borradores no están adaptados todavía a una plantilla editorial específica.
 
 ## Regenerar desde Markdown
 

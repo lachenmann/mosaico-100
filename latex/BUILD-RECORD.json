@@ -8,7 +8,7 @@
       "language": "es",
       "pdf": "build/latex/es/mosaico-100-es.pdf",
       "pages": 56,
-      "sha256": "4d84573aaf64a0e411afaf7b2fda810632bbf117f785461b64e3b53b1c30f26d",
+      "sha256": "45fbfc78dd0b8d928d6b2ef2dd375f2d3eb59acdfc8122e8df9da7b71f7e73cf",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {
@@ -23,7 +23,7 @@
       "language": "en",
       "pdf": "build/latex/en/mosaico-100-en.pdf",
       "pages": 54,
-      "sha256": "7173091d0a0bdb77cadbf15814c1db79b2c5f3a894536104a5a07a0b0995045f",
+      "sha256": "fe3c69ef7a02c1cf4d1e0ac422c1ac01e24b905676bb644791e74c5a4d32dc36",
       "passes": 2,
       "exit_code": 0,
       "diagnostics": {

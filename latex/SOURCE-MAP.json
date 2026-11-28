@@ -20,7 +20,7 @@
     "en/main.tex": "b015d263c26219c9c4e2651c878d018f93d66c0057b66218b0c332432c812c84"
   },
   "layout_sha256": "1bfe9f76f713d7d28fe1f40c49f30d0e9771174fea9362eaebcea9b59037e900",
-  "preamble_sha256": "d206721eda3378c00891a40d4a4ad60d2abaa8e9e20bb8aca478f0be03126f91",
+  "preamble_sha256": "ce873e2e6f5aa845c4bfc1bc6ba14e8cb867872690d53ff2a36991b46dd8a6b5",
   "date": "2026-11-28",
   "pandoc": "pandoc 3.1.11.1",
   "scope": "Math nodes checked byte for byte through the Pandoc LaTeX writer. No Lean execution.",
