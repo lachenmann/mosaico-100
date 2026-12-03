@@ -2,7 +2,7 @@
 title: "¿Puede cualquier teorema demostrarse con 100 operaciones? De Jones a MOSAICO-100"
 content-id: MA-ART-0013
 version: "2.0"
-status: canonical-draft
+status: canonical-ready
 author: "A. Peña"
 affiliation: "Investigador independiente"
 date-created: 2026-10-03
@@ -18,7 +18,7 @@ Una demostración puede ocupar cientos de páginas. ¿Cómo podría comprobarse 
 
 La primera versión de este artículo presentaba S126, una construcción de 126 operaciones. Esta actualización incorpora **MOSAICO-100**: sus ecuaciones, el recuento preciso, la verificación formal y los límites del resultado. La cota histórica de cien operaciones se atribuye a James P. Jones. Nuestro trabajo ofrece una construcción independiente con sus artefactos y fuentes de reproducción; no establece una nueva prioridad histórica ni determina el mínimo posible.
 
-**Lectura técnica:** [paper en español](https://github.com/lachenmann/mosaico-100/blob/main/es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md) · [English manuscript](https://github.com/lachenmann/mosaico-100/blob/main/en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md) · [repositorio y reproducción](https://github.com/lachenmann/mosaico-100) · [PDF y fuentes LaTeX](https://github.com/lachenmann/mosaico-100/tree/main/paper).
+**Lectura técnica:** [paper en español — PDF](https://github.com/lachenmann/mosaico-100/blob/main/paper/mosaico-100-es.pdf) · [English paper — PDF](https://github.com/lachenmann/mosaico-100/blob/main/paper/mosaico-100-en.pdf) · [repositorio y reproducción](https://github.com/lachenmann/mosaico-100) · [PDF y fuentes LaTeX](https://github.com/lachenmann/mosaico-100/tree/main/paper).
 
 Los manuscritos son borradores previos al envío, acompañados por sus suplementos. La disponibilidad pública de una prueba formal no equivale a arbitraje académico.
 
@@ -228,7 +228,7 @@ El [repositorio MOSAICO-100](https://github.com/lachenmann/mosaico-100) reúne l
 
 Quien quiera comprobar los artefactos puede comenzar por `REPRODUCIR.md`. Allí se distingue la verificación de integridad de la recompilación formal y se indican los requisitos.
 
-El texto original del paper y esta divulgación se distribuyen bajo **GNU Free Documentation License 1.3 o posterior, sin secciones invariantes ni textos de cubierta**. Las fuentes bibliográficas y los componentes de terceros conservan sus derechos y procedencia. El repositorio especifica el alcance de las licencias por tipo de material.
+El texto original del paper y esta divulgación se distribuyen bajo **GNU Free Documentation License 1.3 o posterior, sin secciones invariantes ni textos de cubierta**. Las fuentes bibliográficas y los componentes de terceros conservan sus derechos y procedencia. El código original Lean, Python y Lua se distribuye bajo GNU GPLv3. El repositorio especifica el alcance de las licencias por tipo de material.
 
 <a id="apendice-a"></a>
 
@@ -247,6 +247,7 @@ El certificado S126-REPRO v1.0 pertenece a la etapa anterior y se conserva como 
 - A. Peña, *MOSAICO-100*, manuscrito español v0.4, apéndices y suplementos S1–S6; primera traducción inglesa v0.2. [Manuscritos y código](https://github.com/lachenmann/mosaico-100).
 - [Disponibilidad de datos y código](https://github.com/lachenmann/mosaico-100/blob/main/es/v0.4/DISPONIBILIDAD-DATOS-Y-CODIGO.md) y [acta de reproducción local Windows](https://github.com/lachenmann/mosaico-100/blob/main/ACTA-REPLICA-WINDOWS-v0.4.md). La presente actualización es editorial; no documenta una nueva ejecución de Lean.
 
-**Historial:** v1.2, 6 de octubre de 2026: exposición de Jones y S126. v2.0, 28 de noviembre de 2026: nueva exposición centrada en MOSAICO-100, conservando `MA-ART-0013` y la dirección web del artículo. Borrador para revisión antes de publicación.
+**Historial:** v1.2, 6 de octubre de 2026: exposición de Jones y S126. v2.0, 28 de noviembre de 2026: nueva exposición centrada en MOSAICO-100, conservando `MA-ART-0013` y la dirección web del artículo. Revisión editorial de publicación: 2 de diciembre de 2026.
 
 Copyright © 2026 A. Peña. Se permite copiar, distribuir y modificar este documento bajo GNU FDL 1.3 o posterior, sin secciones invariantes, sin textos de cubierta delantera y sin textos de cubierta trasera. [Texto completo de la licencia](https://github.com/lachenmann/mosaico-100/blob/main/COPYING.FDL).
+

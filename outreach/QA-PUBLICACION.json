@@ -1,0 +1,47 @@
+{
+  "math_nodes": 18,
+  "internal_links": 16,
+  "public_links": [
+    {
+      "url": "https://github.com/lachenmann/mosaico-100",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/ACTA-REPLICA-WINDOWS-v0.4.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/COPYING.FDL",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/es/v0.4/DISPONIBILIDAD-DATOS-Y-CODIGO.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/paper/mosaico-100-en.pdf",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/blob/main/paper/mosaico-100-es.pdf",
+      "status": 200
+    },
+    {
+      "url": "https://github.com/lachenmann/mosaico-100/tree/main/paper",
+      "status": 200
+    }
+  ],
+  "Lean_executed": false,
+  "revision": "2026-12-02",
+  "pr": 357,
+  "commit": "89b65688a940d178ee940b3d310a618010ae7709",
+  "scope": "Editorial equivalence and public links. No Lean execution."
+}
