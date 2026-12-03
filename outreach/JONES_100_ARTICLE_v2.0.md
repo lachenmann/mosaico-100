@@ -2,7 +2,7 @@
 title: "¿Puede cualquier teorema demostrarse con 100 operaciones? De Jones a MOSAICO-100"
 content-id: MA-ART-0013
 version: "2.0"
-status: canonical-ready
+status: published
 author: "A. Peña"
 affiliation: "Investigador independiente"
 date-created: 2026-10-03

@@ -14,7 +14,7 @@ Para e,p positivos, el programa de código e emite p si y sólo si existe una as
 ## Lectura
 
 - [PDF español](paper/mosaico-100-es.pdf) · [English PDF](paper/mosaico-100-en.pdf).
-- [Borrador de divulgación para MA](outreach/JONES_100_ARTICLE_v2.0.md).
+- [Divulgación publicada en Matemática Abierta](https://matematicaabierta.cl/blog/jones-100-operaciones.html) · [fuente y comprobaciones](outreach/README.md).
 
 - [Español v0.4, texto de referencia](es/v0.4/MOSAICO-100-MANUSCRITO-v0.4.md).
 - [English v0.2, manuscript and six supplements](en/v0.2/MOSAICO-100-MANUSCRIPT-en-v0.2.md).

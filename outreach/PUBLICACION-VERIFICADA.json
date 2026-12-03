@@ -1,0 +1,36 @@
+{
+  "review_date": "2026-12-02",
+  "merge_commit": "abc816d48b67931720a7d0fce3f3e8285ce5a8b4",
+  "quarto_check": {
+    "run": 47009341534,
+    "number": 1082,
+    "conclusion": "success"
+  },
+  "quarto_publish": {
+    "run": 47013582437,
+    "number": 888,
+    "conclusion": "success"
+  },
+  "pages_deploy": {
+    "run": 47015708374,
+    "conclusion": "success"
+  },
+  "public_verification": {
+    "article": {
+      "url": "https://matematicaabierta.cl/blog/jones-100-operaciones.html",
+      "status": 200,
+      "html_sha256": "0cfc9ee545d51240c918bd11b3655caa261e6a47007b98f0fe5f6b5a5bd4a277",
+      "math_nodes": 18,
+      "new_title": true
+    },
+    "index": {
+      "url": "https://matematicaabierta.cl/blog/index.html",
+      "status": 200,
+      "html_sha256": "1716b8568d4e4faf414c4f0faba0f5d63f201d00eea093bb40cc1a29a760254f",
+      "math_nodes": 0,
+      "new_title": true
+    }
+  },
+  "Lean_executed": false,
+  "gh_pages_commit": "6fbb1a3a8004ce5942f01057d6da15872549c760"
+}
