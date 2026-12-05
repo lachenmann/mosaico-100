@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "reference_commit": "0f48c26fcce143447b419c06d24ac574ebcee1b9",
+  "scope": "Dual licensing notices and deposit cover date only. No changes to sealed sources, historic PDFs, code or Lean checks.",
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "documents": [
+    {
+      "language": "es",
+      "pdf": "paper/dual/mosaico-100-es.pdf",
+      "pages": 64,
+      "sha256": "50582621ab774c381831d210885bf5965cc7c6db3226c0acdddf665581333f16",
+      "passes": 2,
+      "orientation": "portrait",
+      "same_raster_as_same_toolchain_baseline_pages": 63,
+      "text_from_abstract_through_end_matches_same_toolchain_baseline": true
+    },
+    {
+      "language": "en",
+      "pdf": "paper/dual/mosaico-100-en.pdf",
+      "pages": 61,
+      "sha256": "5838d80a2601f911129c5a7c545eca4b42d680d5baf7f05e3e4fa2097eda792e",
+      "passes": 2,
+      "orientation": "portrait",
+      "same_raster_as_same_toolchain_baseline_pages": 60,
+      "text_from_abstract_through_end_matches_same_toolchain_baseline": true
+    }
+  ]
+}
