@@ -1,0 +1,5 @@
+'H100.H2B.indice27_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.guarda_correcta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.guarda_completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.puerto_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.calendario' depends on axioms: [propext, Classical.choice, Quot.sound]

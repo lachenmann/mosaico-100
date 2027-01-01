@@ -1,0 +1,5 @@
+'E25.Ventanas.cotas' depends on axioms: [propext, Quot.sound]
+'E25.Ventanas.cubre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Ventanas.inicio' depends on axioms: [propext, Quot.sound]
+'E25.Ventanas.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Ventanas.cuarentaDos' depends on axioms: [propext, Classical.choice, Quot.sound]

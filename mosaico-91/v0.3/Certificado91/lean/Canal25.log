@@ -1,0 +1,6 @@
+'E25.Canal.altas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Canal.evalua' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Canal.nada' depends on axioms: [propext]
+'E25.Canal.todos' depends on axioms: [propext]
+'E25.Canal.libre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Canal.centroBruto' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Etapa15.Puerto.interfaz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Etapa15.Puerto.dato_par' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,187 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage{ma-articulo}
+\hypersetup{pdftitle={MOSAICO-91. Concordancia de las 91 ecuaciones},pdfauthor={A. Peña}}
+\title[Concordancia de las 91 ecuaciones]{MOSAICO-91. Concordancia de las 91 ecuaciones}
+\author{A. Peña}
+\date{1 de enero de 2027}
+\thanks{Matemática Abierta. Suplemento de \emph{Un sistema diofántico universal de 91 operaciones}, v0.3.}
+\begin{document}
+\begin{abstract}
+Esta concordancia vincula cada ecuación del artículo con su rótulo histórico y su posición en el certificado de Lean. Las tres versiones de MOSAICO-91 conservan los operandos, el resultado y el orden de las filas.
+\end{abstract}
+\maketitle
+
+\section{Cómo se lee la tabla}
+La primera columna identifica las ecuaciones E001 a E091 de las versiones 0.2 y 0.3. La segunda conserva los rótulos de la versión 0.1 en \MAcodigo{Coste27.lean}. La tercera cuenta las posiciones de la lista de Lean a partir de cero.
+
+E001 y E002 conservan sus números. Para buscar una fila posterior en la columna histórica se suma una unidad a su número. Así, E003 corresponde a A004 y E091 a A092. Los nombres de las incógnitas permanecen iguales.
+
+\subsection*{Por qué falta A003}
+El paso de 92 a 91 operaciones sustituyó $(e+p)^2+p$ por $ep^2$. Cambiaron las filas A002 y A004 y se suprimieron A003 y su testigo $y_{42}$. Fue preciso adaptar las constantes del receptor. La primera edición conservó los rótulos originales. Las tres ediciones de 91 filas contienen las dos ecuaciones
+\[
+ p\cdot p=y_{41},\qquad e\cdot y_{41}=y_{43}.
+\]
+La correspondencia de las páginas siguientes se limita a las ediciones de 91 operaciones.
+
+\section{Recuento y comprobación}
+\begin{center}
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Bloque & Filas & Sumas & Productos & Total\\
+\midrule
+Prefijo & E001--E033 & 16 & 17 & 33\\
+Terminal & E034--E091 & 22 & 36 & 58\\
+\midrule
+Sistema & E001--E091 & 38 & 53 & 91\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Los dos bloques comparten únicamente los testigos $y_4,y_{58},y_{65}$. El archivo \MAcodigo{Concordancia91.csv} separa los operandos y el resultado. La nota \MAcodigo{Comparacion29.md} documenta la comparación con la lista de cien operaciones.
+
+\MAcodigo{E29.rotulos} comprueba la sucesión de etiquetas. \MAcodigo{E29.empareja}, \MAcodigo{E29.sinHueco} y \MAcodigo{E29.inversa} establecen la correspondencia en ambos sentidos. \MAcodigo{E29.identidad} recupera la lista de \MAcodigo{Coste27} y \MAcodigo{E29.coincide} conserva el predicado para todos los parámetros.
+
+El teorema \MAcodigo{E32.Apendice.literalC} identifica la conjunción escrita en Lean con la prueba de la lista para cada asignación.
+\clearpage
+\section{Prefijo}
+\noindent E001 a E033.\quad 33 filas, 16 sumas y 17 productos.
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llrll@{}}
+\toprule
+Artículo & Histórico & Índice Lean & Operación & Ecuación \\
+\midrule
+E001 & A001 & 0 & suma & $\Theta+y_{5}=y_{2}$ \\
+E002 & A002 & 1 & producto & $p\cdot p=y_{41}$ \\
+E003 & A004 & 2 & producto & $e\cdot y_{41}=y_{43}$ \\
+E004 & A005 & 3 & suma & $y_{43}+y_{6}=y_{2}$ \\
+E005 & A006 & 4 & producto & $y_{2}\cdot y_{7}=y_{3}$ \\
+\addlinespace[2.9pt]
+E006 & A007 & 5 & producto & $y_{3}\cdot y_{8}=y_{4}$ \\
+E007 & A008 & 6 & producto & $y_{9}\cdot y_{2}=y_{44}$ \\
+E008 & A009 & 7 & suma & $y_{44}+1=y_{45}$ \\
+E009 & A010 & 8 & suma & $y_{9}+y_{4}=y_{45}$ \\
+E010 & A011 & 9 & suma & $2+y_{46}=y_{2}$ \\
+\addlinespace[2.9pt]
+E011 & A012 & 10 & producto & $y_{46}\cdot y_{10}=y_{47}$ \\
+E012 & A013 & 11 & suma & $y_{13}+y_{43}=y_{48}$ \\
+E013 & A014 & 12 & suma & $y_{10}+y_{11}=y_{7}$ \\
+E014 & A015 & 13 & suma & $y_{12}+y_{13}=y_{49}$ \\
+E015 & A016 & 14 & producto & $K\cdot y_{9}=y_{49}$ \\
+\addlinespace[2.9pt]
+E016 & A017 & 15 & producto & $y_{3}\cdot S=y_{50}$ \\
+E017 & A018 & 16 & producto & $y_{2}\cdot E=y_{51}$ \\
+E018 & A019 & 17 & suma & $U+y_{51}=y_{52}$ \\
+E019 & A020 & 18 & suma & $y_{52}+y_{50}=y_{53}$ \\
+E020 & A021 & 19 & producto & $y_{12}\cdot y_{53}=y_{14}$ \\
+\addlinespace[2.9pt]
+E021 & A022 & 20 & producto & $y_{5}\cdot y_{45}=y_{54}$ \\
+E022 & A023 & 21 & producto & $y_{4}\cdot y_{14}=y_{55}$ \\
+E023 & A024 & 22 & suma & $y_{55}+y_{9}=y_{56}$ \\
+E024 & A025 & 23 & producto & $y_{4}\cdot y_{56}=y_{57}$ \\
+E025 & A026 & 24 & suma & $y_{57}+y_{12}=y_{58}$ \\
+\addlinespace[2.9pt]
+E026 & A027 & 25 & producto & $y_{4}\cdot y_{54}=y_{59}$ \\
+E027 & A028 & 26 & suma & $y_{59}+y_{10}=y_{60}$ \\
+E028 & A029 & 27 & producto & $y_{4}\cdot y_{60}=y_{61}$ \\
+E029 & A030 & 28 & suma & $y_{61}+y_{13}=y_{62}$ \\
+E030 & A031 & 29 & producto & $y_{3}\cdot y_{40}=y_{63}$ \\
+\addlinespace[2.9pt]
+E031 & A032 & 30 & suma & $y_{63}+y_{47}=y_{48}$ \\
+E032 & A033 & 31 & producto & $2\cdot y_{62}=y_{64}$ \\
+E033 & A034 & 32 & suma & $y_{58}+y_{64}=y_{65}$ \\
+\bottomrule
+\end{tabular*}
+\end{center}
+\clearpage
+\section{Bloque terminal I}
+\noindent E034 a E062.\quad 29 filas, 9 sumas y 20 productos.
+\begin{center}
+\renewcommand{\arraystretch}{1.31}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llrll@{}}
+\toprule
+Artículo & Histórico & Índice Lean & Operación & Ecuación \\
+\midrule
+E034 & A035 & 33 & suma & $2+y_{65}=y_{66}$ \\
+E035 & A036 & 34 & producto & $y_{65}\cdot y_{66}=y_{67}$ \\
+E036 & A037 & 35 & producto & $y_{15}\cdot y_{15}=y_{68}$ \\
+E037 & A038 & 36 & producto & $y_{16}\cdot y_{16}=y_{69}$ \\
+E038 & A039 & 37 & producto & $y_{67}\cdot y_{69}=y_{70}$ \\
+\addlinespace[2.9pt]
+E039 & A040 & 38 & producto & $y_{4}\cdot y_{17}=y_{71}$ \\
+E040 & A041 & 39 & producto & $y_{65}\cdot y_{71}=y_{16}$ \\
+E041 & A042 & 40 & suma & $1+y_{70}=y_{68}$ \\
+E042 & A043 & 41 & producto & $y_{18}\cdot y_{18}=y_{72}$ \\
+E043 & A044 & 42 & producto & $y_{19}\cdot y_{19}=y_{73}$ \\
+\addlinespace[2.9pt]
+E044 & A045 & 43 & producto & $y_{70}\cdot y_{73}=y_{74}$ \\
+E045 & A046 & 44 & suma & $1+y_{74}=y_{72}$ \\
+E046 & A047 & 45 & producto & $y_{65}\cdot y_{20}=y_{19}$ \\
+E047 & A048 & 46 & suma & $y_{15}+y_{19}=y_{75}$ \\
+E048 & A049 & 47 & producto & $y_{75}\cdot y_{75}=y_{76}$ \\
+\addlinespace[2.9pt]
+E049 & A050 & 48 & suma & $1+y_{77}=y_{76}$ \\
+E050 & A051 & 49 & producto & $y_{21}\cdot y_{21}=y_{78}$ \\
+E051 & A052 & 50 & producto & $y_{22}\cdot y_{22}=y_{79}$ \\
+E052 & A053 & 51 & producto & $y_{77}\cdot y_{79}=y_{80}$ \\
+E053 & A054 & 52 & suma & $1+y_{80}=y_{78}$ \\
+\addlinespace[2.9pt]
+E054 & A055 & 53 & producto & $y_{19}\cdot y_{23}=y_{22}$ \\
+E055 & A056 & 54 & producto & $y_{24}\cdot y_{24}=y_{81}$ \\
+E056 & A057 & 55 & producto & $y_{25}\cdot y_{25}=y_{82}$ \\
+E057 & A058 & 56 & producto & $y_{77}\cdot y_{82}=y_{83}$ \\
+E058 & A059 & 57 & suma & $1+y_{83}=y_{81}$ \\
+\addlinespace[2.9pt]
+E059 & A060 & 58 & suma & $1+y_{84}=y_{75}$ \\
+E060 & A061 & 59 & producto & $y_{84}\cdot y_{83}=y_{85}$ \\
+E061 & A062 & 60 & suma & $2+y_{86}=y_{85}$ \\
+E062 & A063 & 61 & producto & $y_{85}\cdot y_{86}=y_{87}$ \\
+\bottomrule
+\end{tabular*}
+\end{center}
+\clearpage
+\section{Bloque terminal II}
+\noindent E063 a E091.\quad 29 filas, 13 sumas y 16 productos.
+\begin{center}
+\renewcommand{\arraystretch}{1.31}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}llrll@{}}
+\toprule
+Artículo & Histórico & Índice Lean & Operación & Ecuación \\
+\midrule
+E063 & A064 & 62 & producto & $y_{26}\cdot y_{26}=y_{88}$ \\
+E064 & A065 & 63 & producto & $y_{27}\cdot y_{27}=y_{89}$ \\
+E065 & A066 & 64 & producto & $y_{87}\cdot y_{89}=y_{90}$ \\
+E066 & A067 & 65 & suma & $1+y_{90}=y_{88}$ \\
+E067 & A068 & 66 & producto & $y_{79}\cdot y_{28}=y_{25}$ \\
+\addlinespace[2.9pt]
+E068 & A069 & 67 & producto & $y_{24}\cdot y_{29}=y_{91}$ \\
+E069 & A070 & 68 & suma & $y_{91}+y_{22}=y_{27}$ \\
+E070 & A071 & 69 & producto & $y_{22}\cdot y_{30}=y_{92}$ \\
+E071 & A072 & 70 & suma & $y_{65}+y_{92}=y_{27}$ \\
+E072 & A073 & 71 & producto & $y_{31}\cdot y_{31}=y_{93}$ \\
+\addlinespace[2.9pt]
+E073 & A074 & 72 & producto & $y_{32}\cdot y_{32}=y_{94}$ \\
+E074 & A075 & 73 & producto & $y_{77}\cdot y_{94}=y_{95}$ \\
+E075 & A076 & 74 & suma & $1+y_{95}=y_{93}$ \\
+E076 & A077 & 75 & producto & $y_{65}\cdot y_{33}=y_{96}$ \\
+E077 & A078 & 76 & suma & $y_{58}+y_{96}=y_{32}$ \\
+\addlinespace[2.9pt]
+E078 & A079 & 77 & suma & $y_{32}+y_{34}=y_{21}$ \\
+E079 & A080 & 78 & suma & $y_{15}+y_{97}=y_{19}$ \\
+E080 & A081 & 79 & producto & $y_{97}\cdot y_{97}=y_{98}$ \\
+E081 & A082 & 80 & suma & $y_{98}+y_{99}=y_{77}$ \\
+E082 & A083 & 81 & producto & $y_{97}\cdot y_{32}=y_{100}$ \\
+\addlinespace[2.9pt]
+E083 & A084 & 82 & suma & $y_{100}+y_{101}=y_{31}$ \\
+E084 & A085 & 83 & producto & $y_{99}\cdot y_{36}=y_{102}$ \\
+E085 & A086 & 84 & producto & $y_{4}\cdot y_{35}=y_{103}$ \\
+E086 & A087 & 85 & suma & $y_{102}+y_{103}=y_{101}$ \\
+E087 & A088 & 86 & producto & $4\cdot y_{37}=y_{104}$ \\
+\addlinespace[2.9pt]
+E088 & A089 & 87 & suma & $3+y_{105}=y_{104}$ \\
+E089 & A090 & 88 & producto & $y_{105}\cdot y_{103}=y_{106}$ \\
+E090 & A091 & 89 & suma & $y_{106}+y_{38}=y_{99}$ \\
+E091 & A092 & 90 & suma & $y_{38}+y_{39}=y_{103}$ \\
+\bottomrule
+\end{tabular*}
+\end{center}
+\end{document}

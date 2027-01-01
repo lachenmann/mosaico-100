@@ -1,0 +1,6 @@
+'E22.Marca.fuerza' depends on axioms: [propext, Quot.sound]
+'E22.Marca.separaFiltro' depends on axioms: [propext, Quot.sound]
+'E22.Marca.inicio' depends on axioms: [propext, Quot.sound]
+'E22.Marca.quita' depends on axioms: [propext, Quot.sound]
+'E22.Marca.siguiente' depends on axioms: [propext]
+'E22.Marca.alinea' depends on axioms: [propext, Quot.sound]

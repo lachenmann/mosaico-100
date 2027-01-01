@@ -1,0 +1,5 @@
+'E26.Telescopio.suma' depends on axioms: [propext, Quot.sound]
+'E26.Telescopio.junta' depends on axioms: [propext, Quot.sound]
+'E26.Telescopio.unosCota' depends on axioms: [propext, Quot.sound]
+'E26.Telescopio.cota' depends on axioms: [propext, Quot.sound]
+'E26.Telescopio.todos' depends on axioms: [propext, Classical.choice, Quot.sound]

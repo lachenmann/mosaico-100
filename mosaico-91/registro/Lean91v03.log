@@ -1,0 +1,218 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+1 Contrato92
+2 Alinea16
+3 Fichas17
+4 ahorro15puerto
+5 Fuente
+6 Pareja15
+7 Interprete
+8 Lectura96
+9 InterpreteMemoria
+10 Arrastre25
+11 EXP01
+12 Calendario
+13 Bloques
+14 Orden15
+15 Tabla27
+16 Lenguaje27
+17 UnivMaquina
+18 Cinta18
+19 CarreraPrograma
+20 B4
+21 Lector16
+22 ComposicionPasos
+23 Vuelta96
+24 InterpreteSalida
+25 Ventanas25
+26 InterpretePilas
+27 Marco
+28 Huecos27
+29 Tipos27
+30 UnivTraza
+31 UnivCodigo
+32 Camino19
+33 Listado18
+34 Digitos96
+35 B2Pell
+36 Calendario22
+37 CintaBloques
+38 MaquinaBanco
+39 UnivRegistro
+40 Barrido19
+41 Dispersa21
+42 Enlace96
+43 B2Corte
+44 CintaRutinas
+45 MaquinaMovimientos
+46 Directa21
+47 Contadores19
+48 Cola103
+49 Lectura92
+50 B2Nucleo
+51 CintaPilas
+52 MaquinaTransporte
+53 Vuelta92
+54 CintaMaquina
+55 B22Indices
+56 MaquinaDestinos
+57 MaquinaCabecera
+58 MaquinaCampos
+59 Puente16
+60 CintaUniversal
+61 Enlace92
+62 B22Residuos
+63 InterpreteAcceso
+64 MaquinaInstruccion
+65 Puente18
+66 Sistema
+67 B22Puerto
+68 MaquinaRestauracion
+69 MaquinaLista
+70 Carga19
+71 B22Guarda
+72 MaquinaDespacho
+73 B22Literal32
+74 CarreraPasadas
+75 Pell117
+76 Puente19
+77 B22Nuevo
+78 MaquinaSimulacion
+79 Control20
+80 B22LiteralNuevo
+81 B22Ahorros
+82 Bucles20
+83 B22Desempate
+84 Ensayo20
+85 B22Quinto
+86 Diagonal20
+87 Eqs117
+88 Paridad116
+89 Ecuaciones102
+90 Ajuste117
+91 Ida27
+92 Certificado117
+93 Vuelta27
+94 Terminal27
+95 Puerto103
+96 Puerto102
+97 Paridad
+98 Tabla21
+99 Simula21
+100 Universal21
+101 Concreta21
+102 Conteo21
+103 Borde21
+104 Cifras22
+105 Selector22
+106 Semilla22
+107 Armonia22
+108 Marca22
+109 Puerto22
+110 Sub23
+111 Fiel23
+112 Mascara23
+113 Marca23
+114 Escala23
+115 Puerto23
+116 Digitos24
+117 Forma24
+118 Filas24
+119 Control24
+120 Color24
+121 Enlace24
+122 Corto24
+123 Puerta24
+124 Peso25
+125 Cajas25
+126 Producto25
+127 Maximo25
+128 Canal25
+129 Diseno25
+130 Integra25
+131 Plan26
+132 Telescopio26
+133 Paredes26
+134 Tramos26
+135 Cotas26
+136 Realiza26
+137 Salida26
+138 Constantes26
+139 Tramo26
+140 Puerto26
+141 Cambio27
+142 Historico27
+143 Coste27
+144 Nucleo27
+145 Mapa27
+'E27.Resultado.reconoce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.porMaquina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.universal91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.formato91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.coste91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.mejora' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.cota91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Resultado.vacio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+146 Resultado27
+Cota 91 verificada. Módulos locales 146 consultas 454
+11 ninguno
+36 propext
+248 propext, Classical.choice, Quot.sound
+159 propext, Quot.sound
+'E28.especificacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.datoPar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.transporta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.prefijoAdmitido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.imagenTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'E28.Unicidad.qImpar' depends on axioms: [propext, Quot.sound]
+'E28.Unicidad.unico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.Unicidad.proporcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.Unicidad.seccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.Unicidad.reduce' depends on axioms: [propext, Quot.sound]
+'E28.Unicidad.par' depends on axioms: [propext, Quot.sound]
+'E28.Unicidad.impar' depends on axioms: [propext, Quot.sound]
+
+'E28.soloPares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.vaciaImpar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.clasifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E28.dilata' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'E29.rotulos' does not depend on any axioms
+'E29.empareja' does not depend on any axioms
+'E29.sinHueco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.inversa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.identidad' does not depend on any axioms
+'E29.cuenta' does not depend on any axioms
+'E29.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.porSecciones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.imagen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'E29.paso_correcto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.recorrido_correcto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.presupuesto' does not depend on any axioms
+'E29.certificado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.busca_correcta' depends on axioms: [propext, Quot.sound]
+'E29.busca_completa' depends on axioms: [propext]
+'E29.paraTeoria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E29.recuperacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'E32.Apendice.literalC' depends on axioms: [propext, Quot.sound]
+'E32.Apendice.literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.verifica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.concreto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.bitsAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Apendice.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'E32.Canal.acotado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Canal.unico' depends on axioms: [propext, Quot.sound]
+'E32.Canal.afin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E32.Canal.simetrico' does not depend on any axioms
+'E32.Canal.una' does not depend on any axioms
+
+MOSAICO-91 v0.3. 153 módulos y 501 consultas verificadas.

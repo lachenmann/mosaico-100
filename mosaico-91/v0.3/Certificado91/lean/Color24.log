@@ -1,0 +1,4 @@
+'E24.Color.tabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Color.bajoCero' does not depend on any axioms
+'E24.Color.leeBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Color.distingue' depends on axioms: [propext, Classical.choice, Quot.sound]

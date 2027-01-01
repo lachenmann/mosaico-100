@@ -1,0 +1,3 @@
+'FJ10.Univ.compila' depends on axioms: [propext, Quot.sound]
+'FJ10.Univ.inversa' depends on axioms: [propext, Quot.sound]
+'FJ10.Univ.secciones' depends on axioms: [propext, Quot.sound]

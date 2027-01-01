@@ -1,0 +1,7 @@
+'E22.Armonia.proyeccion' depends on axioms: [propext, Quot.sound]
+'E22.Armonia.acorta' depends on axioms: [propext, Quot.sound]
+'E22.Armonia.acopla' depends on axioms: [propext, Quot.sound]
+'E22.Armonia.par' depends on axioms: [propext, Quot.sound]
+'E22.Armonia.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Armonia.escritura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Armonia.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

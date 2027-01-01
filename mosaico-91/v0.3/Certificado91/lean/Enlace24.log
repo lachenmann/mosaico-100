@@ -1,0 +1,5 @@
+'E24.Enlace.diferente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Enlace.compara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Enlace.sentido' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Enlace.datos' depends on axioms: [propext, Quot.sound]
+'E24.Enlace.centro' depends on axioms: [propext, Classical.choice, Quot.sound]

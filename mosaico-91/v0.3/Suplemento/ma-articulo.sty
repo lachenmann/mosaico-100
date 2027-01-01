@@ -1,0 +1,37 @@
+% MA-Artículo v1.0 · Matemática Abierta · 2027-01-01
+% Usar con \documentclass[11pt,reqno]{amsart} y pdfLaTeX.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{ma-articulo}[2027/01/01 v1.0 Matematica Abierta]
+\RequirePackage[letterpaper,textwidth=6.35in,textheight=9in,centering,headheight=15pt,headsep=18pt]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[spanish,es-noshorthands,es-noquoting]{babel}
+\RequirePackage{amssymb,mathpazo,microtype,booktabs,xcolor,courier}
+\RequirePackage[bookmarksnumbered,unicode]{hyperref}
+\definecolor{maenlace}{HTML}{075B60}
+\hypersetup{colorlinks=true,linkcolor=maenlace,citecolor=maenlace,urlcolor=maenlace,pdflang=es}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\allowdisplaybreaks[1]
+\newtheorem{teorema}{Teorema}
+\newtheorem{lema}[teorema]{Lema}
+\newtheorem{proposicion}[teorema]{Proposición}
+\newtheorem{corolario}[teorema]{Corolario}
+\newtheorem*{proposicion*}{Proposición}
+\theoremstyle{definition}
+\newtheorem{definicion}[teorema]{Definición}
+\newtheorem{ejemplo}[teorema]{Ejemplo}
+\theoremstyle{remark}
+\newtheorem*{observacion}{Observación}
+\addto\captionsspanish{%
+  \renewcommand{\abstractname}{Resumen}%
+  \renewcommand{\proofname}{Demostración}%
+  \renewcommand{\refname}{Referencias}%
+  \renewcommand{\datename}{\textit{Fecha.}}%
+  \renewcommand{\keywordsname}{Palabras clave}%
+  \renewcommand{\subjclassname}{Clasificación matemática 2020}%
+}
+\newcommand{\MAingles}[1]{\par\vskip 5pt\noindent\textsc{Abstract.}\enspace
+  {\lefthyphenmin=2\righthyphenmin=3\language=0 #1}}
+\newcommand{\MAcodigo}[1]{{\normalfont\fontsize{9.2}{11}\selectfont\ttfamily #1}}
+\endinput

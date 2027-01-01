@@ -1,0 +1,3 @@
+'H11.Calendario.factorDeDos' depends on axioms: [propext, Quot.sound]
+'H11.Calendario.periodo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H11.Calendario.calendarioReal' depends on axioms: [propext, Classical.choice, Quot.sound]

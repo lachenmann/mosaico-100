@@ -1,0 +1,6 @@
+'E23.Mascara.tramo' depends on axioms: [propext]
+'E23.Mascara.tam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Mascara.grande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Mascara.descompone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Mascara.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Mascara.recorta' depends on axioms: [propext, Classical.choice, Quot.sound]

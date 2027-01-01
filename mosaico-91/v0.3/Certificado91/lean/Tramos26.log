@@ -1,0 +1,4 @@
+'E26.Tramos.primeras' depends on axioms: [propext, Quot.sound]
+'E26.Tramos.segunda' depends on axioms: [propext, Quot.sound]
+'E26.Tramos.finales' depends on axioms: [propext, Quot.sound]
+'E26.Tramos.protege' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'E22.Puerto.dos' depends on axioms: [propext, Quot.sound]
+'E22.Puerto.fraccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Puerto.escala' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Puerto.elimina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Puerto.realiza' depends on axioms: [propext, Quot.sound]
+'E22.Puerto.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]

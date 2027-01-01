@@ -1,0 +1,6 @@
+'E23.Bordes.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Bordes.paquete' depends on axioms: [propext, Quot.sound]
+'E23.Bordes.residuo' depends on axioms: [propext, Quot.sound]
+'E23.Bordes.marca' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Bordes.prueba' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Bordes.ajuste' depends on axioms: [propext, Classical.choice, Quot.sound]

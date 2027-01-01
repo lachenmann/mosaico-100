@@ -1,0 +1,4 @@
+'E26.Puerto.grafo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Puerto.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Puerto.treintaTres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Puerto.bits' depends on axioms: [propext, Classical.choice, Quot.sound]

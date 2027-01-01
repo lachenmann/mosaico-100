@@ -1,0 +1,7 @@
+'E25.Arrastre.lee' depends on axioms: [propext]
+'E25.Arrastre.normal' depends on axioms: [propext, Quot.sound]
+'E25.Arrastre.cota' depends on axioms: [propext, Quot.sound]
+'E25.Arrastre.protege' depends on axioms: [propext, Quot.sound]
+'E25.Arrastre.descompone' depends on axioms: [propext, Quot.sound]
+'E25.Arrastre.leeGrande' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Arrastre.leeChica' depends on axioms: [propext, Classical.choice, Quot.sound]

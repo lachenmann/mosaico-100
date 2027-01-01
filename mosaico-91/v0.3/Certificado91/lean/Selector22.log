@@ -1,0 +1,6 @@
+'E22.Selector.desarma' depends on axioms: [propext, Quot.sound]
+'E22.Selector.arma' depends on axioms: [propext]
+'E22.Selector.paso' depends on axioms: [propext, Quot.sound]
+'E22.Selector.borde' depends on axioms: [propext, Quot.sound]
+'E22.Selector.corre' depends on axioms: [propext, Quot.sound]
+'E22.Selector.raster' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,13 @@
+La tabla original coincide.
+El cotejo detectó que E003 usa p en vez de e.
+La igualdad por definición de la tabla alterada falla en Lean.
+
+Apendice32.lean:105:111: error: Tactic `rfl` failed: The left-hand side
+  tablaC c e p v
+is not definitionally equal to the right-hand side
+  E27.Formal.prueba (E27.Formal.valorN (E27.Formal.sistema c) e p v) E27.Formal.filas
+
+c : E22.Armonia.Clave
+e p : Nat
+v : Fin 104 → { n // 0 < n }
+⊢ tablaC c e p v ↔ E27.Formal.prueba (E27.Formal.valorN (

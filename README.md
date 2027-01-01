@@ -2,6 +2,18 @@
 
 **A. Peña · Investigador independiente / Independent researcher**
 
+## MOSAICO-91 · Prepublicación v0.3
+
+**1 de enero de 2027 · [Guía de lectura y reproducción](mosaico-91/README.md)**
+
+MOSAICO-91 reduce de 100 a **91 operaciones** el coste de verificar una asignación en el modelo AM de igualdades simultáneas. La construcción usa 38 sumas, 53 productos, 104 testigos positivos y nueve constantes fijas. Cambian la numeración de los programas y las constantes. La cota excluye las comparaciones, la búsqueda de testigos y el tamaño de los enteros. La optimalidad sigue abierta.
+
+[Artículo](mosaico-91/v0.3/MOSAICO-91-Manuscrito-v03-AMS.pdf) · [Suplemento](mosaico-91/v0.3/MOSAICO-91-Suplemento-v03-AMS.pdf) · [Código Lean](mosaico-91/v0.3/Certificado91/) · [Paquete reproducible](mosaico-91/MOSAICO-91-Prepublicacion-v03-AMS.zip)
+
+El desarrollo queda en pausa tras el depósito de esta versión. Los apartados siguientes documentan MOSAICO-100 y conservan sus referencias originales.
+
+## MOSAICO-100 · Construcción de referencia
+
 Un verificador diofántico universal de cien operaciones aritméticas mediante mosaicos, con certificados Lean y manuscritos en español e inglés.
 
 | Presentación | Testigos positivos | Igualdades | Sumas | Restas | Productos |

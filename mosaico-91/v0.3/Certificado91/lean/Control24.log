@@ -1,0 +1,2 @@
+'E24.Control.sumaUnica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Control.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]

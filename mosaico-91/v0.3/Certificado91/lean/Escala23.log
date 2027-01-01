@@ -1,0 +1,5 @@
+'E23.Escala.base17' depends on axioms: [propext]
+'E23.Escala.banda' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Escala.proporciones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Escala.senales' depends on axioms: [propext, Quot.sound]
+'E23.Escala.producto' depends on axioms: [propext]

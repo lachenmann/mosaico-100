@@ -1,0 +1,2 @@
+'E27.Terminal.orden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Terminal.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]

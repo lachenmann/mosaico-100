@@ -1,0 +1,1 @@
+'E25.Diseno.centros' depends on axioms: [propext, Classical.choice, Quot.sound]

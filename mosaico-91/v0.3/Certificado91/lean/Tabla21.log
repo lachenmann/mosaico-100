@@ -1,0 +1,6 @@
+'E21.Tabla.cotas' does not depend on any axioms
+'E21.Tabla.codigo' depends on axioms: [propext]
+'E21.Tabla.distinto' depends on axioms: [propext, Quot.sound]
+'E21.Tabla.sube' depends on axioms: [propext, Quot.sound]
+'E21.Tabla.baja' depends on axioms: [propext, Quot.sound]
+'E21.Tabla.inicio' does not depend on any axioms

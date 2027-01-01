@@ -1,0 +1,5 @@
+'E21.Borde.equiv' does not depend on any axioms
+'E21.Borde.tejado' depends on axioms: [propext, Quot.sound]
+'E21.Borde.forma' depends on axioms: [propext, Quot.sound]
+'E21.Borde.representacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E21.Borde.testigo' depends on axioms: [propext, Classical.choice, Quot.sound]

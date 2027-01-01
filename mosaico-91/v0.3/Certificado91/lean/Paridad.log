@@ -1,0 +1,4 @@
+'Mosaico97.paridad_transporte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mosaico97.paridad_margenes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mosaico97.paridad_puerto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mosaico97.puerto_iff_par' depends on axioms: [propext, Classical.choice, Quot.sound]

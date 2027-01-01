@@ -1,0 +1,5 @@
+'E26.Salida.cotas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Salida.mascara' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Salida.obligada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Salida.lista' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Salida.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]

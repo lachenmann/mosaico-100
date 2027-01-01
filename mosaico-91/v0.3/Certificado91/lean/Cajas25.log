@@ -1,0 +1,7 @@
+'E25.Cajas.cotaPref' depends on axioms: [propext, Quot.sound]
+'E25.Cajas.agrega' depends on axioms: [propext, Quot.sound]
+'E25.Cajas.expansion' depends on axioms: [propext, Quot.sound]
+'E25.Cajas.columnas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Cajas.mascara' depends on axioms: [propext, Quot.sound]
+'E25.Cajas.rango' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Cajas.constantes' does not depend on any axioms

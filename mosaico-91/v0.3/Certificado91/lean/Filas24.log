@@ -1,0 +1,6 @@
+'E24.Filas.par' depends on axioms: [propext, Quot.sound]
+'E24.Filas.ordinaria' depends on axioms: [propext, Quot.sound]
+'E24.Filas.seleccion' depends on axioms: [propext, Quot.sound]
+'E24.Filas.antes' depends on axioms: [propext, Quot.sound]
+'E24.Filas.origen' depends on axioms: [propext, Quot.sound]
+'E24.Filas.vacia' depends on axioms: [propext]

@@ -1,0 +1,5 @@
+'E23.Sub.alto' depends on axioms: [propext, Quot.sound]
+'E23.Sub.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Sub.origen' depends on axioms: [propext, Quot.sound]
+'E23.Sub.ficha' depends on axioms: [propext, Quot.sound]
+'E23.Sub.indice' depends on axioms: [propext, Classical.choice, Quot.sound]

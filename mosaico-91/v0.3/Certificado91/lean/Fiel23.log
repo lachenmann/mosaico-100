@@ -1,0 +1,5 @@
+'E23.Fiel.lectura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Fiel.correcta' depends on axioms: [propext]
+'E23.Fiel.completa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E23.Fiel.semillaUnica' depends on axioms: [propext, Quot.sound]
+'E23.Fiel.construye' depends on axioms: [propext, Classical.choice, Quot.sound]

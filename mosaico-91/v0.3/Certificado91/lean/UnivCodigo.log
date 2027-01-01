@@ -1,0 +1,1 @@
+'FJ10.Univ.serializa' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,4 @@
+'E26.Cotas.celdas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Cotas.borde' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Cotas.perfil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Cotas.columnas' depends on axioms: [propext, Classical.choice, Quot.sound]

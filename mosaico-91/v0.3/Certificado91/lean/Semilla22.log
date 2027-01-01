@@ -1,0 +1,5 @@
+'E22.Semilla.resto' depends on axioms: [propext, Quot.sound]
+'E22.Semilla.valor' depends on axioms: [propext]
+'E22.Semilla.origen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E22.Semilla.positivo' depends on axioms: [propext, Quot.sound]
+'E22.Semilla.paridad' depends on axioms: [propext, Classical.choice, Quot.sound]

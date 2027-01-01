@@ -1,0 +1,5 @@
+'E25.Producto.prefConv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Producto.producto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Producto.suma' depends on axioms: [propext, Quot.sound]
+'E25.Producto.impulso' depends on axioms: [propext, Quot.sound]
+'E25.Producto.expansionTotal' depends on axioms: [propext, Classical.choice, Quot.sound]

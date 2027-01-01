@@ -1,0 +1,1 @@
+'E27.Terminal.levanta' depends on axioms: [propext, Classical.choice, Quot.sound]

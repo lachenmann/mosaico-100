@@ -1,0 +1,5 @@
+'E24.Corto.reales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Corto.tam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Corto.separa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Corto.paleta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E24.Corto.neutro' depends on axioms: [propext, Classical.choice, Quot.sound]

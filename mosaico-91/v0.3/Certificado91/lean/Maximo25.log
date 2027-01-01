@@ -1,0 +1,3 @@
+'E25.Maximo.mono' depends on axioms: [propext, Quot.sound]
+'E25.Maximo.maximo' depends on axioms: [propext, Quot.sound]
+'E25.Maximo.seguridad' depends on axioms: [propext, Quot.sound]

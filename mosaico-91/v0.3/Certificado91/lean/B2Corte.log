@@ -1,0 +1,4 @@
+'H100.H2B.corte_paridad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.forbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.redondeo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H100.H2B.principal' depends on axioms: [propext, Classical.choice, Quot.sound]

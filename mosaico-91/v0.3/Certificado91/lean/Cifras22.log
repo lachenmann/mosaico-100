@@ -1,0 +1,6 @@
+'E22.Cifras.separa2' depends on axioms: [propext, Quot.sound]
+'E22.Cifras.sinAcarreo' depends on axioms: [propext, Quot.sound]
+'E22.Cifras.escribe' depends on axioms: [propext, Quot.sound]
+'E22.Cifras.lee' depends on axioms: [propext, Quot.sound]
+'E22.Cifras.concat' depends on axioms: [propext]
+'E22.Cifras.desplaza' depends on axioms: [propext]

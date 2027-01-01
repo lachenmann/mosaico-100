@@ -1,0 +1,7 @@
+'E25.Peso.leePar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.oeste' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.norte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.cuatro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.todos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.empaqueta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E25.Peso.centra' depends on axioms: [propext, Classical.choice, Quot.sound]

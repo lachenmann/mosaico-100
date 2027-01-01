@@ -1,0 +1,4 @@
+OK - Coinciden todos los indices y operaciones del archivo externo.
+origen {"hilos": 159, "testigos": 145, "igualdades": 128, "pares": 28}
+cociente {"clases": 131, "testigos": 117, "inactivas": [28, 32, 33, 42], "testigos_activos": 113, "sumas": 44, "productos": 56, "filas": 100}
+OK - Sustitucion y componentes conexas coinciden en los 159 hilos.

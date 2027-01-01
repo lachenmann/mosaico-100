@@ -1,0 +1,16 @@
+Resultado27 importa directa o indirectamente 145 módulos locales y Std.
+Total del cierre incluido Resultado27 146
+SHA-256 del cierre normalizado de795a14457e2c81ac69e9fb8ce04d8a3b3b39d615f4c8cdb82f092a6332562e
+No se detectaron las palabras vigiladas en el cierre. Este control es textual.
+Se detectaron las cláusulas esperadas de CE, universalidad, admisión y coste.
+91 filas en orden, 38 sumas y 53 productos. Coincidencia con la tabla sin leer comentarios Lean.
+115 identificadores utilizados. e sólo en A004, p sólo en A002, y41 sólo en ambas.
+Prefijo comparado con Datos, izq, der y m=a+2b
+Eliminadas 22 incógnitas. Igualdades recuperadas 11
+Filas residuales en el orden del modelo A001 A005 A006 A007 A009 A014 A016 A032 A026 A030 A034
+Terminal comparada con Eqs102. Campos inactivos de Datos29 en 11, 15, 16 y 25.
+Eliminadas 41 incógnitas. Igualdades recuperadas 17
+Filas residuales en el orden del modelo A039 A041 A046 A047 A054 A055 A059 A067 A068 A070 A072 A076 A078 A079 A084 A091 A092
+63 expresiones positivas por coeficientes si y2>=17, y15>=2, y19>y15 y las demás variables son positivas.
+Resultado algebraico 91 = 63 despejes + 28 igualdades.
+Este cálculo no comprueba por sí solo la universalidad ni las pruebas Lean.

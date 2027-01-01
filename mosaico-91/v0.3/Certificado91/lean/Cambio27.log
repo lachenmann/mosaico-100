@@ -1,0 +1,4 @@
+'E27.Cambio.bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Cambio.ajusta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Cambio.cambio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E27.Cambio.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]

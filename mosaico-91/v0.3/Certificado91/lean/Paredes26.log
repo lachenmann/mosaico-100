@@ -1,0 +1,4 @@
+'E26.Pared.hueco' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Pared.colorNulo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Pared.direcciones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E26.Pared.evaluaFila' depends on axioms: [propext, Classical.choice, Quot.sound]

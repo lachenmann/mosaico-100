@@ -1,0 +1,3 @@
+'E21.Conteo.barrido' depends on axioms: [propext]
+'E21.Conteo.formula' depends on axioms: [propext, Quot.sound]
+'E21.Conteo.cantidad' depends on axioms: [propext, Quot.sound]

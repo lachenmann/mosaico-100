@@ -1,0 +1,6 @@
+A001–A034 sin A003 33 filas, 16 sumas, 17 productos
+A035–A092 58 filas, 22 sumas, 36 productos
+Sistema 91 filas, 38 sumas, 53 productos
+Incógnitas positivas 38 + 66 = 104
+Intersección de incógnitas entre bloques ['y4', 'y58', 'y65']
+Los dos operandos y el resultado de cada fila coinciden con la tabla.
