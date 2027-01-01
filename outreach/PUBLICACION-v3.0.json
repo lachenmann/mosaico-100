@@ -1,0 +1,66 @@
+{
+  "content_id": "MA-ART-0013",
+  "edition": "3.0",
+  "review_date": "2027-01-01",
+  "source_sha256": "1d07c2d5f646c8ecead2aa573d48834e2108113d6b0bd1152cd2a955febd5360",
+  "scientific_deposit": "4127cef879b417cab8ff20e092f8dceeccbe5284",
+  "web_repo": "lachenmann/matematica-abierta",
+  "web_pr": 413,
+  "web_merge": "a9d38cb3bc82002e7ee83a11ee3e9e4ff360eff1",
+  "web_source_git_blob": "21ef16f7d5c9f6c2c514fa902a90d1d32c97028d",
+  "workflows": [
+    {
+      "name": "FDA web publication QA",
+      "number": 91,
+      "id": 53092375218,
+      "conclusion": "success"
+    },
+    {
+      "name": "Quarto Check",
+      "number": 1160,
+      "id": 53092375162,
+      "conclusion": "success"
+    },
+    {
+      "name": "Quarto Publish",
+      "number": 936,
+      "id": 53095904028,
+      "conclusion": "success"
+    },
+    {
+      "name": "pages build and deployment",
+      "number": 498,
+      "id": 53097806783,
+      "conclusion": "success"
+    }
+  ],
+  "pages_commit": "bb56ade32cf10dc7e3033a33ccc502587f1139da",
+  "rendered_article_git_blob": "6b4617c7e2cbbe4cc7100e3a3096cd21ab640d92",
+  "rendered_index_git_blob": "c6f8884c619d7c923a695de7ee88e9867d702e7d",
+  "rendered_html_checks": {
+    "ok": true,
+    "title": "¿Bastan 91 operaciones para comprobar que existe una demostración? De Jones a MOSAICO-91 – Matemática Abierta",
+    "math_nodes": 53,
+    "exact": true,
+    "anchors": 22,
+    "num_sections": 16,
+    "github_links": 18,
+    "missing_links": [],
+    "table": true,
+    "historical_sheet": true,
+    "scroll": true,
+    "s126": true,
+    "idx": true,
+    "ficha": true
+  },
+  "public_readback": {
+    "article": "https://matematicaabierta.cl/blog/jones-100-operaciones.html",
+    "index": "https://matematicaabierta.cl/blog/index.html",
+    "matches": [
+      "Título actualizado del artículo y entrada MA-ART-0013 del índice",
+      "Ejemplo de las dos representaciones de 360",
+      "Registro de 153 módulos y 501 consultas de axiomas"
+    ]
+  },
+  "scope": "Se cotejaron las expresiones de la fuente Markdown, la edición Quarto y el HTML de GitHub Pages. El control editorial no vuelve a ejecutar Lean."
+}
